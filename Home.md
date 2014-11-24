@@ -26,3 +26,15 @@ Baresip is a portable and modular SIP User-Agent with audio and video support.
 * Portable C89 and C99 source code
 
 
+#### Supported platforms:
+
+* Linux
+* FreeBSD
+* OpenBSD
+* NetBSD
+* Solaris
+* Windows
+* Apple Mac OS X and iOS
+* Android
+
+
