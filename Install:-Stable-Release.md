@@ -1,4 +1,4 @@
-# Compile and Install Baresip (stable)
+# How-To Install Baresip (stable)
 
 ## Download And Install from Creytiv.com
 To build baresip core and the modules we are using GNU Make. External dependencies are automatically detected by the makefile. **libre** and **librem** must be installed first.
