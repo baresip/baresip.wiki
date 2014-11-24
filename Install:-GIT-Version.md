@@ -1,4 +1,4 @@
-# Compile and Install Baresip (GIT)
+# How-To Install Baresip (GIT)
 
 ## Download And Install from GIT
 To build baresip core and the modules we are using GNU Make. External dependencies are automatically detected by the makefile. **libre** and **librem** must be installed first. 
