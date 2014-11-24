@@ -5,7 +5,7 @@ baresip is ready.
 ```
 
 
-## Basic Call Commands
+## Basic Call: Outbound
 
 ### [ d .. ] 
 #### DIAL: 
@@ -22,7 +22,24 @@ audio rx pipeline:        alsa <--- vumeter <--- PCMA
 baresip@domain.com: Call established: sip:user@domain.com
 ```
 
-----
+## Basic Call: Inbound
+
+### [ D ] or [ ENTER ]
+#### ANSWER INCOMING: 
+```
+sip:baresip@domain.com: Incoming call from:  sip:user@domain.com - (press ENTER or D to accept)
+```
+``D``
+```
+answering call from sip:user@domain.com with 200
+audio: Set audio decoder: PCMA 8000Hz 1ch
+audio: Set audio encoder: PCMA 8000Hz 1ch
+audio tx pipeline:        alsa ---> vumeter ---> PCMA
+audio rx pipeline:        alsa <--- vumeter <--- PCMA
+```
+
+
+## Basic Call: Commands
 
 ### [ 1-9*# ]
 ##### SEND DTMF:
@@ -118,6 +135,8 @@ sip:baresip@domain.com: Call with sip:user@domain.com terminated (duration: 20 s
 ```
 
 ----
+
+## Basic Call: Help Menu
 
 ### [ h ]
 ##### HELP MENU:
