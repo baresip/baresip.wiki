@@ -1,6 +1,28 @@
-Welcome to the baresip wiki!
+## Welcome to the Baresip wiki!
+The available guides and documents are listed in the Wiki **sidebar**.
 
-here we want to add some nice documents
+Please join our subscription-only [mailing-list](http://lists.creytiv.com/mailman/listinfo/re-devel) for discussions and updates.
 
-- how to build baresip
-- how to use baresip
+## About Baresip
+Baresip is a portable and modular SIP User-Agent with audio and video support.
+
+#### Features:
+
+* Audio codecs: *AMR, BV32, Celt, G.711, G.722, G.722.1, G.726, GSM, iLBC, iSAC, L16, OPUS, Silk, Speex*
+* Video codecs: *H.263, H.264, MPEG4, VP8*
+* Audio drivers: *Alsa, Coreaudio, Gstreamer, Symbian MDA, OpenSLES, OSS, Portaudio, Windows wave*
+* Video sources: *FFmpeg avformat, MacOSX qtcapture, MacOSX quicktime, Video4Linux and Video4Linux2, X11 Grabber*
+* Video output modules: *OpenGL, SDL/SDL2, X11, DirectFB*
+* NAT Traversal modules: *STUN, TURN, ICE, NAT-PMP*
+* Media encryption modules: *SRTP, DTLS-SRTP, ZRTP*
+
+#### Design goals
+
+* Minimalistic and modular VoIP client
+* SIP, SDP, RTP/RTCP, STUN/TURN/ICE
+* IPv4 and IPv6 support
+* RFC-compliancy
+* Robust, fast, low footprint
+* Portable C89 and C99 source code
+
+
