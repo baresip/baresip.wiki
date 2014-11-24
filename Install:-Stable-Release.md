@@ -1,0 +1,63 @@
+# Compile and Install Baresip (stable)
+
+## Download And Install from Creytiv.com
+To build baresip core and the modules we are using GNU Make. External dependencies are automatically detected by the makefile. **libre** and **librem** must be installed first.
+
+### 1. LIBRE
+
+*Libre is a portable and generic library for real-time communications with async IO support and a complete SIP stack with support for SDP, RTP/RTCP, STUN/TURN/ICE, BFCP and DNS Client.*
+
+Download & Unpack the latest stable package from http://creytiv.com/pub/
+
+*Example: re-0.4.10.tar.gz*
+
+```
+  $ cd re
+  $ make
+  $ sudo make install
+```
+
+----
+
+### 2. LIBREM
+*Librem is a portable and generic library for real-time audio and video processing.*
+
+Download & Unpack the latest stable package from http://creytiv.com/pub/
+
+*Example: rem-0.4.6.tar.gz*
+
+```
+  $ cd rem
+  $ make
+  $ sudo make install
+```
+
+----
+
+### 3. BARESIP
+*Baresip is a portable and modular SIP User-Agent with audio and video support.*
+
+Download & Unpack the latest stable package from http://creytiv.com/pub/
+
+*Example: baresip-0.4.11.tar.gz*
+
+```
+  $ cd baresip
+  $ make
+  $ sudo make install
+```
+
+
+## Configure Baresip
+Default templates for configuration files will be created on first execution in: 
+```
+$HOME/.baresip 
+```
+
+You can now edit the files *"config"* and *"accounts"* to customize your installation. 
+
+Sample configurations:
+
+* [accounts](https://github.com/alfredh/baresip/blob/master/docs/examples/accounts)
+* [config](https://github.com/alfredh/baresip/blob/master/docs/examples/config)
+* [contacts](https://github.com/alfredh/baresip/blob/master/docs/examples/contacts)
