@@ -3,10 +3,9 @@ The available guides and documents are listed in the Wiki **sidebar**.
 
 Please join our subscription-only [mailing-list](http://lists.creytiv.com/mailman/listinfo/re-devel) for discussions and updates.
 
-### About Baresip
+## About Baresip
 Baresip is a portable and modular SIP User-Agent with audio and video support.
 
-Distributed under BSD license
 
 #### Features:
 
@@ -39,4 +38,5 @@ Distributed under BSD license
 * Apple Mac OS X and iOS
 * Android
 
-
+#### License
+Distributed under *BSD* license
