@@ -17,6 +17,8 @@ Baresip is a portable and modular SIP User-Agent with audio and video support.
 * NAT Traversal modules: *STUN, TURN, ICE, NAT-PMP*
 * Media encryption modules: *SRTP, DTLS-SRTP, ZRTP*
 
+For more details please check out [docs/README](https://github.com/alfredh/baresip/blob/master/docs/README)
+
 #### Design goals:
 
 * Minimalistic and modular VoIP client
