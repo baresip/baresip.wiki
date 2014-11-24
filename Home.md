@@ -17,7 +17,8 @@ Baresip is a portable and modular SIP User-Agent with audio and video support.
   - *Alsa, Coreaudio, Gstreamer, Symbian MDA, OpenSLES, OSS, Portaudio, Windows wave*
 * Video sources: 
   - *FFmpeg avformat, MacOSX qtcapture, MacOSX quicktime, Video4Linux and Video4Linux2, X11 Grabber*
-* Video output modules: *OpenGL, SDL/SDL2, X11, DirectFB*
+* Video output modules: 
+  - *OpenGL, SDL/SDL2, X11, DirectFB*
 * NAT Traversal modules: 
   - *STUN, TURN, ICE, NAT-PMP*
 * Media encryption modules: 
