@@ -6,6 +6,8 @@ Please join our subscription-only [mailing-list](http://lists.creytiv.com/mailma
 ### About Baresip
 Baresip is a portable and modular SIP User-Agent with audio and video support.
 
+Distributed under BSD license
+
 #### Features:
 
 * Audio codecs: *AMR, BV32, Celt, G.711, G.722, G.722.1, G.726, GSM, iLBC, iSAC, L16, OPUS, Silk, Speex*
@@ -16,7 +18,7 @@ Baresip is a portable and modular SIP User-Agent with audio and video support.
 * NAT Traversal modules: *STUN, TURN, ICE, NAT-PMP*
 * Media encryption modules: *SRTP, DTLS-SRTP, ZRTP*
 
-#### Design goals
+#### Design goals:
 
 * Minimalistic and modular VoIP client
 * SIP, SDP, RTP/RTCP, STUN/TURN/ICE
