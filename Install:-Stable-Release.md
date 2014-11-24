@@ -56,8 +56,8 @@ $HOME/.baresip
 
 You can now edit the files *"config"* and *"accounts"* to customize your installation. 
 
-Sample configurations:
+* Sample configurations:
 
-* [accounts](https://github.com/alfredh/baresip/blob/master/docs/examples/accounts)
-* [config](https://github.com/alfredh/baresip/blob/master/docs/examples/config)
-* [contacts](https://github.com/alfredh/baresip/blob/master/docs/examples/contacts)
+  - [accounts](https://github.com/alfredh/baresip/blob/master/docs/examples/accounts)
+  - [config](https://github.com/alfredh/baresip/blob/master/docs/examples/config)
+  - [contacts](https://github.com/alfredh/baresip/blob/master/docs/examples/contacts)
