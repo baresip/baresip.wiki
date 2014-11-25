@@ -1,5 +1,5 @@
 # Welcome to the Baresip Wiki!
-The available guides and documents are listed in the Wiki **sidebar**.
+The available guides and documents are listed in the Wiki **Pages sidebar**.
 
 Please join our subscription-only [mailing-list](http://lists.creytiv.com/mailman/listinfo/re-devel) for discussions and updates.
 
