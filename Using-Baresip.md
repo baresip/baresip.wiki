@@ -3,7 +3,6 @@ This page shows how to use the command-line interface of baresip.
 ```
 baresip is ready.
 ```
-
 <br>
 
 ## Basic Call: Outbound
