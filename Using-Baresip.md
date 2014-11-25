@@ -190,9 +190,10 @@ sip:baresip@domain.com: Call with sip:user@domain.com terminated (duration: 20 s
  y      | Memory status
 
 
+----
 
 ##### ON-CALL HELP MENU: 
-``h``
+
 
 | Command | Description | 
 | --- | --- | 
