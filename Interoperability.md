@@ -2,7 +2,7 @@
 
 This page shows the interoperability between baresip and other SIP endpoints.
 
-If you have used Baresip with a specific endpoint/platform, please add your results to this page
+If you have used Baresip with a specific endpoint, please add your results to this page
 
 **NOTE: THIS IS A WORK IN PROGRESS**
 
