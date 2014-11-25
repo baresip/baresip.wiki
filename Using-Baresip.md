@@ -158,8 +158,6 @@ sip:baresip@domain.com: Call with sip:user@domain.com terminated (duration: 20 s
 | h | 
 | --- | 
  
-##### HELP MENU:
- ``h``
 
 | Command | Description | 
 | --- | --- | 
