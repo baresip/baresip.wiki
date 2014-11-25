@@ -3,6 +3,9 @@
 ## Download And Install from Creytiv.com
 To build baresip core and the modules we are using GNU Make. External dependencies are automatically detected by the makefile. **libre** and **librem** must be installed first.
 
+| libre | librem | baresip |
+| --- | --- | --- | 
+
 ### 1. LIBRE
 
 *Libre is a portable and generic library for real-time communications with async IO support and a complete SIP stack with support for SDP, RTP/RTCP, STUN/TURN/ICE, BFCP and DNS Client.*
