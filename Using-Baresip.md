@@ -7,7 +7,9 @@ baresip is ready.
 
 ## Basic Call: Outbound
 
-### [ d .. ] 
+| d .. | 
+| --- | 
+
 #### DIAL: 
 ``d sip:user@domain.com``
 
@@ -24,7 +26,8 @@ baresip@domain.com: Call established: sip:user@domain.com
 
 ## Basic Call: Inbound
 
-### [ D ] or [ ENTER ]
+| D | 
+| --- | 
 #### ANSWER INCOMING: 
 ```
 sip:baresip@domain.com: Incoming call from:  sip:user@domain.com - (press ENTER or D to accept)
@@ -41,7 +44,9 @@ audio rx pipeline:        alsa <--- vumeter <--- PCMA
 
 ## Basic Call: Commands
 
-### [ 1-9*# ]
+| 1..9#* | 
+| --- | 
+
 ##### SEND DTMF:
 ``1``
 ```
@@ -51,7 +56,9 @@ audio: send DTMF digit end: '1'
 
 ----
 
-### [ m ]
+| m | 
+| --- | 
+
 ##### MUTE/UNMUTE
 ``m``
 ```
@@ -60,7 +67,9 @@ call muted
 
 ----
 
-### [ x ]
+| x | 
+| --- | 
+
 ##### HOLD CALL
 ``x``
 ```
@@ -69,7 +78,9 @@ call: hold sip:user@domain.com
 
 ----
 
-### [ X ] 
+| X | 
+| --- | 
+ 
 ##### RESUME CALL
 ``X``
 ```
@@ -78,7 +89,9 @@ call: resume sip:user@domain.com
 
 ----
 
-### [ l ] 
+| l | 
+| --- | 
+ 
 ##### LIST ACTIVE CALL(s):
 
 ``l``
@@ -90,7 +103,9 @@ call: resume sip:user@domain.com
 
 ----
 
-### [ c ] 
+| c | 
+| --- | 
+ 
 ##### CALL DEBUG:
 ``c``
 
@@ -125,7 +140,9 @@ audio RTP/AVP
 
 ----
 
-### [ b ] 
+| b | 
+| --- | 
+  
 #### HANGUP: 
 ``b``
 
@@ -138,79 +155,84 @@ sip:baresip@domain.com: Call with sip:user@domain.com terminated (duration: 20 s
 
 ## Basic Call: Help Menu
 
-### [ h ]
+| h | 
+| --- | 
+ 
 ##### HELP MENU:
  ``h``
-```
---- Help ---
- ENTER   Accept incoming call
- ESC     Hangup call
- SPACE   Toggle UAs
- - ..    Send MESSAGE to peer
- / ..    Dial from contacts
- = ..    Select chat peer
- A       Stop audio-loop
- C       List contacts
- M       Main loop debug
- V       Stop video-loop
- a       Start audio-loop
- b       Hangup call
- c       Call status
- d ..    Dial
- g       Print configuration
- h       Help menu
- i       SIP debug
- l       List active calls
- m       Module debug
- n       Network debug
- q       Quit
- r       Registration info
- s       System info
- t       Timer debug
- u       UA debug
- v       Start video-loop
- y       Memory status
 
-```
+| Command | Description | 
+| --- | --- | 
+ ENTER  | Accept incoming call
+ ESC    | Hangup call
+ SPACE  | Toggle UAs
+ - ..   | Send MESSAGE to peer
+ / ..   | Dial from contacts
+ = ..   | Select chat peer
+ A      | Stop audio-loop
+ C      | List contacts
+ M      | Main loop debug
+ V      | Stop video-loop
+ a      | Start audio-loop
+ b      | Hangup call
+ c      | Call status
+ d ..   | Dial
+ g      | Print configuration
+ h      | Help menu
+ i      | SIP debug
+ l      | List active calls
+ m      | Module debug
+ n      | Network debug
+ q      | Quit
+ r      | Registration info
+ s      | System info
+ t      | Timer debug
+ u      | UA debug
+ v      | Start video-loop
+ y      | Memory status
+
+
 
 ##### ON-CALL HELP MENU: 
 ``h``
-```
-ENTER   Accept incoming call
- ESC     Hangup call
- SPACE   Toggle UAs
- - ..    Send MESSAGE to peer
- / ..    Dial from contacts
- = ..    Select chat peer
- A       Stop audio-loop
- C       List contacts
- E       Cycle video encoder
- I       Send re-INVITE
- M       Main loop debug
- S       Statusmode toggle
- V       Stop video-loop
- X       Call resume
- a       Audio stream
- b       Hangup call
- c       Call status
- d ..    Dial
- e       Cycle audio encoder
- g       Print configuration
- h       Help menu
- i       SIP debug
- l       List active calls
- m       Call mute/un-mute
- n       Network debug
- q       Quit
- r ..    Transfer call
- s       System info
- t       Timer debug
- u       UA debug
- v       Video stream
- x       Call hold
- y       Memory status
 
-```
+| Command | Description | 
+| --- | --- | 
+ENTER  | Accept incoming call
+ ESC    | Hangup call
+ SPACE  | Toggle UAs
+ - ..   | Send MESSAGE to peer
+ / ..   | Dial from contacts
+ = ..   | Select chat peer
+ A      | Stop audio-loop
+ C      | List contacts
+ E      | Cycle video encoder
+ I      | Send re-INVITE
+ M      | Main loop debug
+ S      | Statusmode toggle
+ V      | Stop video-loop
+ X      | Call resume
+ a      | Audio stream
+ b      | Hangup call
+ c      | Call status
+ d ..   | Dial
+ e      | Cycle audio encoder
+ g      | Print configuration
+ h      | Help menu
+ i      | SIP debug
+ l      | List active calls
+ m      | Call mute/un-mute
+ n      | Network debug
+ q      | Quit
+ r ..   | Transfer call
+ s      | System info
+ t      | Timer debug
+ u      | UA debug
+ v      | Video stream
+ x      | Call hold
+ y      | Memory status
+
+
 
 ---
 
