@@ -169,6 +169,7 @@ sip:baresip@domain.com: Call with sip:user@domain.com terminated (duration: 20 s
  = ..   | Select chat peer
  A      | Stop audio-loop
  C      | List contacts
+ D      | Accept incoming call
  M      | Main loop debug
  V      | Stop video-loop
  a      | Start audio-loop
