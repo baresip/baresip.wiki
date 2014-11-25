@@ -36,4 +36,4 @@ If you have used Baresip with a specific endpoint, please add your results to th
 #### SIP Gateways
 | Endpoint | Version | Calls | Reg | A/V | Encryption | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
-| *Portech MV378* | n/a | OK |   | Audio  |   |  GSM Gateway |
+| *Portech MV378* | n/a | OK |   | Audio  |   |  GSM |
