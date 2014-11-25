@@ -6,6 +6,8 @@ If you have used Baresip with a specific endpoint, please add your results to th
 
 **NOTE: THIS IS A WORK IN PROGRESS**
 
+<br>
+
 ----
 
 #### SIP Soft-Phones
