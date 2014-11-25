@@ -24,7 +24,7 @@ If you have used Baresip with a specific endpoint, please add your results to th
 
 ----
 
-#### SIP Soft-Switches
+#### SIP Soft-Switches / Proxies / B2BUA
 | Endpoint | Version | Calls | Reg | A/V | Encryption | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | *Kamailio* | `4.x` | OK | OK | /  | TLS  |   |
