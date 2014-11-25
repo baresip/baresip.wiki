@@ -3,6 +3,8 @@ The available guides and documents are listed in the Wiki **sidebar**.
 
 Please join our subscription-only [mailing-list](http://lists.creytiv.com/mailman/listinfo/re-devel) for discussions and updates.
 
+<br>
+
 ## About Baresip
 Baresip is a portable and modular SIP User-Agent with audio and video support.
 
