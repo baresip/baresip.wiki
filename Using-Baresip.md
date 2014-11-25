@@ -30,7 +30,7 @@ baresip@domain.com: Call established: sip:user@domain.com
 | --- | 
 #### ANSWER INCOMING: 
 ```
-sip:baresip@domain.com: Incoming call from:  sip:user@domain.com - (press ENTER or D to accept)
+sip:baresip@domain.com: Incoming call from:  sip:user@domain.com
 ```
 ``D``
 ```
