@@ -1,7 +1,6 @@
 # Welcome to the Baresip Wiki!
 The available guides and documents are listed in the **Pages sidebar**.
 
-Please join our subscription-only [mailing-list](http://lists.creytiv.com/mailman/listinfo/re-devel) for discussions and updates.
 
 
 ## About Baresip
@@ -47,6 +46,9 @@ For more details please check out [docs/README](https://github.com/alfredh/bares
 * Windows
 * Apple Mac OS X and iOS
 * Android
+
+## Mailing List
+Please join our subscription-only [mailing-list](http://lists.creytiv.com/mailman/listinfo/re-devel) for discussions and updates.
 
 #### License
 Distributed under *BSD* license
