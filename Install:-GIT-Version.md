@@ -5,6 +5,8 @@ To build baresip core and the modules we are using GNU Make. External dependenci
 
 | libre | librem | baresip |
 | --- | --- | --- | 
+| [About](http://creytiv.com/re.html) | [About](http://creytiv.com/rem.html) | [About GIT](https://github.com/alfredh/baresip) |
+| [Download](http://creytiv.com/pub/)  | [Download](http://creytiv.com/pub/) | [Download GIT](https://github.com/alfredh/baresip/archive/master.zip) |
 
 *Note: In general, GIT version of baresip should work with the latest stable versions of libre+librem*
 
