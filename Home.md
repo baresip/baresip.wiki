@@ -14,7 +14,7 @@ Baresip is a portable and modular SIP User-Agent with audio and video support.
 * Video codecs: 
   - *H.263, H.264, MPEG4, VP8*
 * Audio drivers: 
-  - *Alsa, Coreaudio, Gstreamer, Symbian MDA, OpenSLES, OSS, Portaudio, Windows wave*
+  - *Alsa, Coreaudio, Gstreamer, OpenSLES, OSS, Portaudio, Windows wave*
 * Video sources: 
   - *FFmpeg avformat, MacOSX qtcapture, MacOSX quicktime, Video4Linux and Video4Linux2, X11 Grabber*
 * Video output modules: 
