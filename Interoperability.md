@@ -14,7 +14,7 @@ If you have used Baresip with a specific endpoint, please add your results to th
 | Endpoint | Version | Calls | Reg | A/V | Encryption | Notes |
 | --- | --- | --- | --- | --- | --- | --- |
 | *Linphone* | 3.6.1/Ubuntu | OK | / | Audio | / |  |
-
+| Jitsi | 2.4/Mac | OK | n/a | Opus+H.264 | n/a | |
 ----
 
 #### SIP Phones
