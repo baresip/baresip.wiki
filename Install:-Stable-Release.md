@@ -44,7 +44,7 @@ Download & Unpack the latest stable package from http://creytiv.com/pub/
 
 Download & Unpack the latest stable package from http://creytiv.com/pub/
 
-*Example: baresip-0.4.11.tar.gz*
+*Example: baresip-0.4.12.tar.gz*
 
 ```
   $ cd baresip
