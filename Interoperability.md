@@ -11,29 +11,32 @@ If you have used Baresip with a specific endpoint, please add your results to th
 ----
 
 #### SIP Soft-Phones
-| Endpoint | Version | Calls | Reg | A/V | Encryption | Notes |
-| --- | --- | --- | --- | --- | --- | --- |
-| *Linphone* | 3.6.1/Ubuntu | OK | / | Audio | / |  |
-| Jitsi | 2.4/Mac | OK | n/a | Opus+H.264 | n/a | |
+| Endpoint | Version | Calls | Reg | Audio | Video | Sec | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| *Linphone* | 3.6.1/Ubuntu | OK | - | OK |  | - |  |
+| Jitsi | 2.4/Mac | OK | n/a | OK | Opus+H.264 | n/a | |
 ----
 
 #### SIP Phones
-| Endpoint | Version | Calls | Reg | A/V | Encryption | Notes |
-| --- | --- | --- | --- | --- | --- | --- |
-| *Grandstream* | GPX 2200 | OK | / | Audio | TLS |  |
+| Endpoint | Version | Calls | Reg | Audio | Video | Sec | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| *Grandstream* | GPX 2200 | OK | - | OK |   | TLS |  |
 
 ----
 
 #### SIP Soft-Switches / Proxies / B2BUA
-| Endpoint | Version | Calls | Reg | A/V | Encryption | Notes |
-| --- | --- | --- | --- | --- | --- | --- |
-| *Kamailio* | `4.x` | OK | OK | /  | TLS  |   |
-| *FreeSWITCH* | `latest` | OK | OK | OK |   |  |
-| *Sip:Wise* NGCP | `3.6.x` | OK | OK | OK | TLS |  |
+| Endpoint | Version | Calls | Reg | Audio | Video | Sec | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| *Kamailio* | `4.x` | OK | OK |    |  | TLS  |   |
+| *FreeSWITCH* | `latest` | OK | OK | OK | OK |   |  |
+| *Sip:Wise* NGCP | `3.6.x` | OK | OK | OK | OK | TLS |  |
+| *NSN* hiQ | `r14` | OK | OK | G711 |   |   |   |
+| *Genband* CS2k |   | OK | OK | OK |   |   |   |
+| *Genband* Q20 |   | OK |    | OK |   |   |   |
 
 ----
 
 #### SIP Gateways
-| Endpoint | Version | Calls | Reg | A/V | Encryption | Notes |
-| --- | --- | --- | --- | --- | --- | --- |
-| *Portech MV378* | n/a | OK |   | Audio  |   |  GSM |
+| Endpoint | Version | Calls | Reg | Audio | Video | Sec | Notes |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| *Portech MV378* | n/a | OK |   | G711 |   |   |  GSM |
