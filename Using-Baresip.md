@@ -153,6 +153,23 @@ sip:baresip@domain.com: Call with sip:user@domain.com terminated (duration: 20 s
 
 ----
 
+| R | 
+| --- | 
+  
+#### REGISTER UA: 
+``R sip:user:password@sip.domain.ext``
+
+```
+Creating UA for sip:user:password@sip.domain.ext ...
+> sip:user@sip.domain.ext                      zzz 
+
+user@sip.domain.ext: {0/UDP/v4} 200 OK (Some SIP Switch) [1 binding]
+All 1 useragent registered successfully! (10520 ms)
+
+```
+
+----
+
 ## Basic Call: Help Menu
 
 | h | 
@@ -171,6 +188,7 @@ sip:baresip@domain.com: Call with sip:user@domain.com terminated (duration: 20 s
  C      | List contacts
  D      | Accept incoming call
  M      | Main loop debug
+ R ..   | Create User-Agent
  V      | Stop video-loop
  a      | Start audio-loop
  b      | Hangup call
@@ -209,6 +227,7 @@ ENTER  | Accept incoming call
  E      | Cycle video encoder
  I      | Send re-INVITE
  M      | Main loop debug
+ R ..   | Create User-Agent
  S      | Statusmode toggle
  V      | Stop video-loop
  X      | Call resume
