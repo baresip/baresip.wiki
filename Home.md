@@ -6,8 +6,9 @@ The available guides and documents are listed in the **Pages sidebar**.
 ## About Baresip
 Baresip is a portable and modular SIP User-Agent with audio and video support.
 
+For more details please check out [docs/README](https://github.com/alfredh/baresip/blob/master/docs/README)
 
-#### Features:
+## Features:
 
 * Audio codecs: 
   - *`AMR`, `BV32`, `Celt`, `G.711`, `G.722`, `G.722.1`, `G.726`, `GSM`, `iLBC`, `iSAC`, `L16`, `OPUS`, `Silk`, `Speex`*
@@ -24,9 +25,10 @@ Baresip is a portable and modular SIP User-Agent with audio and video support.
 * Media encryption modules: 
   - *`SRTP`, `DTLS-SRTP`, `ZRTP`*
 
-For more details please check out [docs/README](https://github.com/alfredh/baresip/blob/master/docs/README)
 
-#### Design goals:
+
+
+## Design goals:
 
 * Minimalistic and modular VoIP client
 * SIP, SDP, RTP/RTCP, STUN/TURN/ICE
@@ -36,7 +38,7 @@ For more details please check out [docs/README](https://github.com/alfredh/bares
 * Portable C89 and C99 source code
 
 
-#### Supported platforms:
+## Supported platforms:
 
 * Linux
 * FreeBSD
