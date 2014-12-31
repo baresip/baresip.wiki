@@ -1,4 +1,5 @@
 ## SNDFILE
+Audio dumper module using libsndfile
 
 ### Build Module:
 Install the required packages:
