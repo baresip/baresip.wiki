@@ -67,7 +67,6 @@ The following configuration will create a Baresip _"echo test"_ application on s
 ```modprobe snd-aloop```
 
 
-
 ### Configure ALSA Virtual Interfaces
 Edit _˜/.asoundrc_
 ```
@@ -126,8 +125,14 @@ pcm.!default {
   slave.pcm "aduplex"
 }
 ```
+
+### List ALSA Loopback module HW address
+
+```aplay -l```
+
+
 ### Baresip Configuration
-Configure Baresip to utilize the virtual audio interfaces in _˜/.baresip/config_
+Configure Baresip to utilize the new virtual audio interfaces in _˜/.baresip/config_
 ```
 audio_player            alsa,hw:0,0
 audio_source            alsa,hw:0,1
