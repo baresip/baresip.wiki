@@ -126,7 +126,7 @@ pcm.!default {
 }
 ```
 
-### List ALSA Loopback module HW address
+#### List ALSA Loopback module HW address
 
 ```aplay -l```
 
