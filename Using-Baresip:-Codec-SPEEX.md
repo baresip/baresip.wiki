@@ -1,4 +1,4 @@
-## SPEEX
+## Speex
 Speex Audio Codec
 
 #### Build Module:
