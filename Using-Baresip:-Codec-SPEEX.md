@@ -27,7 +27,7 @@ Module SPEEX will be compiled by default when libspeex-dev is available
 The SPEEX module can be enabled in _˜/.baresip/config_
 
 ```
-module    g722.so
+module    speex.so
 ```
 
 #### Usage
