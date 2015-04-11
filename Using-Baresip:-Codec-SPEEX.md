@@ -1,5 +1,5 @@
 ## SPEEX
-SPEEX Audio Codec
+Speex Audio Codec
 
 #### Build Module:
 Build and Install the required packages:
