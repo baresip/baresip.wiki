@@ -1,0 +1,10 @@
+Other projects using Baresip:
+
+- VoIP/SIP client (softphone) for Windows
+  http://tomeko.net/software/SIPclient/
+
+- Node JS module for baresip:
+  https://github.com/AlexMarlo/node_baresip
+
+
+
