@@ -40,9 +40,15 @@ module			gst.so
 
 ### Usage
 
-Configure a local _(file://)_ or remote _(http://, etc)_ playbin source in _˜/.baresip/config_
+Configure a local _(file://)_ or remote _(http://, etc)_ playbin source in _˜/.baresip/config_ #Audio section replacing the default settings:
 ``` 
+...
+
 # Audio
+audio_player            alsa,default
 audio_source            gst,file:///path/to/music.mp3
+audio_alert             alsa,default
+
+...
 
 ```
