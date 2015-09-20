@@ -8,4 +8,7 @@ Wishlist and roadmap for Baresip in random order:
 * Add a more flexible management interface, for issuing commands from a shell
   or a network node.
 
+* Add audio-driver module for native Pulseaudio and/or JACK audio interface.
+
+
 
