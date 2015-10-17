@@ -11,7 +11,7 @@
 | Debian 6.0       |                                              |              |
 | Debian 7.0       |                                              |              |
 | Debian 8.0       |                                              |              |
-| FreeBSD 10.1     |                                              |              |
+| FreeBSD 10.1     | http://www.freshports.org/audio/baresip/     |              |
 | iOS              | https://github.com/alfredh/baresip-ios       |              |
 | Mac OS X         | brew install baresip or port install baresip |              |
 | Mingw32          |                                              |              |
