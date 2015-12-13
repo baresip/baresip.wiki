@@ -10,5 +10,6 @@ Wishlist and roadmap for Baresip in random order:
 
 * Add audio-driver module for native Pulseaudio and/or JACK audio interface.
 
-
+* Add support for Websocket-transport for SIP (RFC 7118)
+  https://github.com/alfredh/baresip/issues/92
 
