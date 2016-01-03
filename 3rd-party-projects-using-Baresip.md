@@ -6,5 +6,8 @@ Other projects using Baresip:
 - Node JS module for baresip:
   https://github.com/AlexMarlo/node_baresip
 
+- Studio Link:
+  https://sendegate.de/t/studio-link-plugin-release-v15-12-1-beta/2465
+
 
 
