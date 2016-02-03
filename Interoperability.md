@@ -18,12 +18,16 @@ If you have used Baresip with a specific endpoint, please add your results to th
 | Jitsi      | 2.4/Mac       | OK    | n/a | OK   | Opus+H.264 | n/a  |  |
 | Jitsi      | 2.9.5478/Linux| OK    | n/a | OK   | VP8 ok     | SRTP,ZRTP  |  |
 | CSipSimple | Android       | OK    | n/a | OK   | -          | ZRTP |  |
+| Bria | Android       | OK    | n/a | OK   | VP8          | |  |
+| Bria | WIN7       | OK    | n/a | OK   | H.264          | |  |
+| Bria | iPhone     | OK    | n/a | OK   | H.264          | |  |
 ----
 
 #### SIP Phones
 | Endpoint | Version | Calls | Reg | Audio | Video | Sec | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | *Grandstream* | GPX 2200 | OK | - | OK |   | TLS |  |
+| *Yealink* | VP530 | OK | OK | OK | H.264  |  |  |
 
 ----
 
@@ -36,6 +40,7 @@ If you have used Baresip with a specific endpoint, please add your results to th
 | *NSN* hiQ | `r14` | OK | OK | G711 |   |   |   |
 | *Genband* CS2k |   | OK | OK | OK |   |   |   |
 | *Genband* Q20 |   | OK |    | OK |   |   |   |
+| 3CX | 14  | OK |  OK  | OK |  OK |   |   |
 
 ----
 
