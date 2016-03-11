@@ -28,5 +28,5 @@ Module Opus will be compiled by default when libopus is available
 The Opus module is enabled by default in _˜/.baresip/config_
 
 ```
-module    g722.so
+module     opus.so
 ```
