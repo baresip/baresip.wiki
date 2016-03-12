@@ -5,15 +5,15 @@
 
 | Platform/OS:     | Package:                                     |  Maintainer: |
 | ---------------- | -------------------------------------------- | ------------ |
-| Android          | https://github.com/alfredh/baresip-android   |              |
+| Android          | https://github.com/alfredh/baresip-android   | Alfred       |
 | Arch Linux       | https://aur.archlinux.org/packages/baresip/  | [Dmitrij D. Czarkoff](http://github.com/czarkoff) |
 | CentOS 7.0       |                                              |              |
 | Debian 6.0       |                                              |              |
 | Debian 7.0       |                                              |              |
 | Debian 8.0       |                                              |              |
 | FreeBSD 10.1     | http://www.freshports.org/audio/baresip/     |              |
-| iOS              | https://github.com/alfredh/baresip-ios       |              |
-| Mac OS X         | brew install baresip or port install baresip |              |
+| iOS              | https://github.com/alfredh/baresip-ios       | Alfred       |
+| Mac OS X         | brew install baresip or port install baresip | Alfred       |
 | Mingw32          |                                              |              |
 | OpenBSD 5.7      | http://ports.su/telephony/baresip/baresip    | [Dmitrij D. Czarkoff](http://github.com/czarkoff) |
 | OpenWRT          |                                              |              |
