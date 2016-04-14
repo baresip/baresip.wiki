@@ -21,6 +21,7 @@ If you have used Baresip with a specific endpoint, please add your results to th
 | Bria | Android       | OK    | n/a | OK   | VP8          | |  |
 | Bria | WIN7       | OK    | n/a | OK   | H.264          | |  |
 | Bria | iPhone     | OK    | n/a | OK   | H.264          | |  |
+| Antisip | Android |OK | OK | OK | Video | VP8 | |  |
 ----
 
 #### SIP Phones
