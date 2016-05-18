@@ -11,17 +11,18 @@ If you have used Baresip with a specific endpoint, please add your results to th
 ----
 
 #### SIP Soft-Phones
-| Endpoint   | Version      | Calls | Reg | Audio | Video | Sec | Notes |
+| Endpoint   | Version       | Calls | Reg | Audio | Video      | Sec     | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| *Linphone* | 3.6.1/Ubuntu  | OK    | -   | OK   |            | -    |  |
-| *Linphone* | iPhone        | OK    | -   | OK   |            | ZRTP |  |
-| Jitsi      | 2.4/Mac       | OK    | n/a | OK   | Opus+H.264 | n/a  |  |
-| Jitsi      | 2.9.5478/Linux| OK    | n/a | OK   | VP8 ok     | SRTP,ZRTP  |  |
-| CSipSimple | Android       | OK    | n/a | OK   | -          | ZRTP |  |
-| Bria | Android       | OK    | n/a | OK   | VP8          | |  |
-| Bria | WIN7       | OK    | n/a | OK   | H.264          | |  |
-| Bria | iPhone     | OK    | n/a | OK   | H.264          | |  |
-| Antisip | Android |OK | OK | OK | VP8 | TLS,RTP | |  |
+| Antisip    | Android       | OK    | OK  | OK    | VP8        | TLS,RTP |  |  
+| Bria       | Android       | OK    | n/a | OK    | VP8        |         |  |
+| Bria       | WIN7          | OK    | n/a | OK    | H.264      |         |  |
+| Bria       | iPhone        | OK    | n/a | OK    | H.264      |         |  |
+| CSipSimple | Android       | OK    | n/a | OK    | -          | ZRTP    |  |
+| Jitsi      | 2.4/Mac       | OK    | n/a | OK    | Opus+H.264 | n/a     |  |
+| Jitsi      | 2.9.5478/Linux| OK    | n/a | OK    | VP8 ok     | SRTP,ZRTP|  |
+| *Linphone* | 3.6.1/Ubuntu  | OK    | -   | OK    |            | -       |  |
+| *Linphone* | iPhone        | OK    | -   | OK    |            | ZRTP    |  |
+| Zoiper     | 3.3           | OK    | OK  | OK    | n/a        | SRTP    |  |  
 ----
 
 #### SIP Phones
