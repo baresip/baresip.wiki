@@ -14,7 +14,7 @@
 | FreeBSD 10.1     | http://www.freshports.org/audio/baresip/     |              |
 | iOS              | https://github.com/alfredh/baresip-ios       | Alfred       |
 | Mac OS X         | brew install baresip or port install baresip | Alfred       |
-| Mingw32          |                                              |              |
+| Mingw32          | http://www.creytiv.com/pub/bin/baresip-0.4.19.exe  | Alfred     |
 | OpenBSD 5.7      | http://ports.su/telephony/baresip/baresip    | [Dmitrij D. Czarkoff](http://github.com/czarkoff) |
 | OpenWRT          |                                              |              |
 | Ubuntu 12.04     |                                              |              |
