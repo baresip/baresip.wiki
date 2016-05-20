@@ -16,7 +16,7 @@
 | Mac OS X         | brew install baresip or port install baresip | Alfred       |
 | Mingw32          | http://www.creytiv.com/pub/bin/baresip-0.4.19.exe  | Alfred     |
 | OpenBSD 5.7      | http://ports.su/telephony/baresip/baresip    | [Dmitrij D. Czarkoff](http://github.com/czarkoff) |
-| OpenWRT          |                                              |              |
+| OpenWRT          |  https://github.com/openwrt/telephony        | Jiri Slachta |
 | Ubuntu 12.04     |                                              |              |
 | Ubuntu 14.04     |                                              |              |
 | Ubuntu 15.04     |                                              |              |
