@@ -21,3 +21,13 @@
 | Ubuntu 14.04     |                                              |              |
 | Ubuntu 15.04     |                                              |              |
 ----
+
+Not Supported: Cygwin,SymbianOS
+
+### Supported compilers:
+
+- gcc 2.9x
+- gcc 3.x
+- gcc 4.x
+- gcc 5.x
+- clang 3.x
