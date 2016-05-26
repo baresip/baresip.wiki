@@ -31,3 +31,11 @@ Not Supported: Cygwin,SymbianOS
 - gcc 4.x
 - gcc 5.x
 - clang 3.x
+
+
+### Supported versions of OpenSSL:
+
+- OpenSSL version 0.9.8
+- OpenSSL version 1.0.1
+- OpenSSL version 1.0.2
+- LibreSSL version 2.x
