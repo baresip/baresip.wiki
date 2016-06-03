@@ -38,4 +38,6 @@ Not Supported: Cygwin,SymbianOS
 - OpenSSL version 0.9.8
 - OpenSSL version 1.0.1
 - OpenSSL version 1.0.2
+- OpenSSL version 1.1.0 (Not supported yet, work in progress)
 - LibreSSL version 2.x
+- BoringSSL is not supported
