@@ -20,6 +20,7 @@
 | Ubuntu 12.04     |                                              |              |
 | Ubuntu 14.04     |                                              |              |
 | Ubuntu 15.04     |                                              |              |
+| Ubuntu mobile (15.04) | http://www.unixarea.de/bq-baresip.tgz | [Matthias Apitz](guru@unixarea.de) | 
 ----
 
 Not Supported: Cygwin,SymbianOS
