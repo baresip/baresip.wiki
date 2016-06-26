@@ -50,3 +50,13 @@ If you have used Baresip with a specific endpoint, please add your results to th
 | Endpoint | Version | Calls | Reg | Audio | Video | Sec | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | *Portech MV378* | n/a | OK |   | G711 |   |   |  GSM |
+
+
+----
+
+#### Routers and gateways
+| Model           | Version | NATPMP | PCP |
+| --------------- | ------- | ------ | --- |
+| AirPort Express |         |        |     |
+| AirPort Extreme | 7.7.3   | OK     |     |
+
