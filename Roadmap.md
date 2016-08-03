@@ -11,3 +11,6 @@ Wishlist and roadmap for Baresip in random order:
 * Add support for Websocket-transport for SIP (RFC 7118)
   https://github.com/alfredh/baresip/issues/92
 
+* Add support for call-logs, CDR (Call Detail Record)
+
+
