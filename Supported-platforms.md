@@ -27,10 +27,10 @@ Not Supported: Cygwin,SymbianOS
 
 ### Supported compilers:
 
-- gcc 2.9x
 - gcc 3.x
 - gcc 4.x
 - gcc 5.x
+- gcc 6.x
 - clang 3.x
 
 
