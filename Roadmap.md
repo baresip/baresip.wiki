@@ -17,4 +17,6 @@ Wishlist and roadmap for Baresip in random order:
   Client-to-Mixer Audio Level Indication
   https://tools.ietf.org/html/rfc6464
 
+* long term goal: a fully re-entrant libbaresip with no static data
+
 
