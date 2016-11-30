@@ -13,4 +13,8 @@ Wishlist and roadmap for Baresip in random order:
 
 * Add support for call-logs, CDR (Call Detail Record)
 
+* A Real-time Transport Protocol (RTP) Header Extension for
+  Client-to-Mixer Audio Level Indication
+  https://tools.ietf.org/html/rfc6464
+
 
