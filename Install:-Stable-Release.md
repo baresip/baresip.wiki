@@ -14,7 +14,7 @@ To build baresip core and the modules we are using GNU Make. External dependenci
 
 Download & Unpack the latest stable package from http://creytiv.com/pub/
 
-*Example: re-0.4.10.tar.gz*
+*Example: re-latest.gz*
 
 ```
   $ cd re
@@ -29,7 +29,7 @@ Download & Unpack the latest stable package from http://creytiv.com/pub/
 
 Download & Unpack the latest stable package from http://creytiv.com/pub/
 
-*Example: rem-0.4.6.tar.gz*
+*Example: rem-latest.gz*
 
 ```
   $ cd rem
@@ -44,7 +44,7 @@ Download & Unpack the latest stable package from http://creytiv.com/pub/
 
 Download & Unpack the latest stable package from http://creytiv.com/pub/
 
-*Example: baresip-0.4.12.tar.gz*
+*Example: baresip-0.4.20.tar.gz*
 
 ```
   $ cd baresip
