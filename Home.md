@@ -6,7 +6,7 @@ The available guides and documents are listed in the **Pages sidebar**.
 ## About Baresip
 Baresip is a portable and modular SIP User-Agent with audio and video support.
 
-For more details please check out [docs/README](https://github.com/alfredh/baresip/blob/master/docs/README)
+For more details please check out [README](https://github.com/alfredh/baresip/blob/master/README.md)
 
 ## Features:
 
