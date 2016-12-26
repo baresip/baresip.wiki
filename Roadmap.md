@@ -21,3 +21,6 @@ Wishlist and roadmap for Baresip in random order:
 
 * Add support for video timestamps in vidsrc and vidcodec API
 
+* Private Extensions to the Session Initiation Protocol (SIP) for
+  Asserted Identity within Trusted Networks
+  https://tools.ietf.org/html/rfc3325
