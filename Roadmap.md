@@ -22,3 +22,8 @@ Wishlist and roadmap for Baresip in random order:
 * Private Extensions to the Session Initiation Protocol (SIP) for
   Asserted Identity within Trusted Networks
   https://tools.ietf.org/html/rfc3325
+
+* Locating Session Initiation Protocol (SIP) Servers in a Dual-Stack IP Network
+  https://tools.ietf.org/html/rfc7984 
+
+* Add module for AEC (Accoustic Echo Cancellation)
