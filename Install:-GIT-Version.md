@@ -56,6 +56,14 @@ Compile and Install from source:
   $ sudo make install
 ```
 
+Disable TLS:
+```
+  $ cd baresip
+  $ make USE_TLS= USE_OPENSSL=
+  $ sudo make USE_TLS= USE_OPENSSL= install
+```
+
+
 
 ## Configure Baresip
 Default templates for configuration files will be created on first execution in: 
