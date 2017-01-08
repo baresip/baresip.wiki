@@ -6,8 +6,6 @@ Wishlist and roadmap for Baresip in random order:
 * Add a more flexible management interface, for issuing commands from a shell
   or a network node.
 
-* [DONE] Add audio-driver module for native Pulseaudio interface.
-
 * Add support for Websocket-transport for SIP (RFC 7118)
   https://github.com/alfredh/baresip/issues/92
 
