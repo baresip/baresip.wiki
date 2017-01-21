@@ -27,3 +27,7 @@ Wishlist and roadmap for Baresip in random order:
   https://tools.ietf.org/html/rfc7984 
 
 * Add module for AEC (Accoustic Echo Cancellation)
+
+* Congestion control. candidates:
+  - https://github.com/EricssonResearch/scream
+  - https://tools.ietf.org/html/draft-alvestrand-rtcweb-congestion-03
