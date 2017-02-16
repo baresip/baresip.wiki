@@ -5,19 +5,7 @@ The module 'gst' is using the Gstreamer framework to play external media and pro
 Install the required packages:
 
 ```
-gstreamer0.10-alsa
-gstreamer0.10-doc
-gstreamer0.10-ffmpeg
-gstreamer0.10-plugins-bad
-gstreamer0.10-plugins-base
-gstreamer0.10-plugins-good
-gstreamer0.10-plugins-ugly
-gstreamer0.10-tools
-gstreamer0.10-x
-libgstreamer-plugins-base0.10-0
-libgstreamer-plugins-base0.10-dev
-libgstreamer0.10-0
-libgstreamer0.10-dev
+sudo apt-get install gstreamer0.10-alsa gstreamer0.10-plugins-base gstreamer0.10-plugins-good gstreamer0.10-tools gstreamer0.10-x libgstreamer-plugins-base0.10-0 libgstreamer-plugins-base0.10-dev libgstreamer0.10-0 libgstreamer0.10-dev
 ```
 
 #### Compile Baresip
