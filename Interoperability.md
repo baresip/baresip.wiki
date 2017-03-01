@@ -13,7 +13,7 @@ If you have used Baresip with a specific endpoint, please add your results to th
 #### SIP Soft-Phones
 | Endpoint   | Version       | Calls | Reg | Audio | Video      | Sec     | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Antisip    | Android       | OK    | OK  | OK    | VP8        | TLS,RTP |  |  
+| Antisip    | Android       | OK    | OK  | OK    | VP8,H.264  | TLS,RTP |  |  
 | Bria       | Android       | OK    | n/a | OK    | VP8        |         |  |
 | Bria       | WIN7          | OK    | n/a | OK    | H.264      |         |  |
 | Bria       | iPhone        | OK    | n/a | OK    | H.264      |         |  |
