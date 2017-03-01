@@ -31,3 +31,5 @@ Wishlist and roadmap for Baresip in random order:
 * Congestion control. candidates:
   - https://github.com/EricssonResearch/scream
   - https://tools.ietf.org/html/draft-alvestrand-rtcweb-congestion-03
+
+* Loading and unloading modules via long commands.
