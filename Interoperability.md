@@ -23,7 +23,7 @@ If you have used Baresip with a specific endpoint, please add your results to th
 | *Linphone* | 3.6.1/Ubuntu  | OK    | -   | OK    |            | -       |  |
 | *Linphone* | iPhone        | OK    | -   | OK    |            | ZRTP    |  |
 | Zoiper     | 3.3           | OK    | OK  | OK    | n/a        | SRTP    |  |
-| Zoiper     | 1.51 (Android)           | OK    | OK  | OK    | H.264 (Premium Add-On)      |     |  |  
+| Zoiper     | Android - 1.51 | OK    | OK  | OK    | H.264 (Premium) |     |  |  
 ----
 
 #### SIP Phones
