@@ -22,7 +22,8 @@ If you have used Baresip with a specific endpoint, please add your results to th
 | Jitsi      | 2.9.5478/Linux| OK    | n/a | OK    | VP8 ok     | SRTP,ZRTP|  |
 | *Linphone* | 3.6.1/Ubuntu  | OK    | -   | OK    |            | -       |  |
 | *Linphone* | iPhone        | OK    | -   | OK    |            | ZRTP    |  |
-| Zoiper     | 3.3           | OK    | OK  | OK    | n/a        | SRTP    |  |  
+| Zoiper     | 3.3           | OK    | OK  | OK    | n/a        | SRTP    |  |
+| Zoiper     | 1.51 (Android)           | OK    | OK  | OK    | H.264 (Premium Add-On)      |     |  |  
 ----
 
 #### SIP Phones
