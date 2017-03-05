@@ -11,6 +11,7 @@
 | Debian 6.0       |                                              |              |
 | Debian 7.0       |                                              |              |
 | Debian 8.0       |                                              |              |
+| Debian Testing   | https://packages.debian.org/testing/baresip  | Debian VoIP team |
 | FreeBSD 10.1     | http://www.freshports.org/audio/baresip/     |              |
 | iOS              | https://github.com/alfredh/baresip-ios       | Alfred       |
 | Mac OS X         | brew install baresip or port install baresip | Alfred       |
