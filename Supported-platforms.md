@@ -9,8 +9,8 @@
 | Arch Linux       | https://aur.archlinux.org/packages/baresip/  | [Dmitrij D. Czarkoff](http://github.com/czarkoff) |
 | CentOS 7.0       |                                              |              |
 | Debian 6.0       |                                              |              |
-| Debian 7.0       |                                              |              |
-| Debian 8.0       |                                              |              |
+| Debian 7.0 (Wheezy) | http://www.creytiv.com/pub/bin/debian/wheezy/ | Alfred      |
+| Debian 8.0 (Jessie) | http://www.creytiv.com/pub/bin/debian/jessie/ | Alfred      |
 | Debian Testing   | https://packages.debian.org/testing/baresip  | Debian VoIP team |
 | FreeBSD 10.1     | http://www.freshports.org/audio/baresip/     |              |
 | iOS              | https://github.com/alfredh/baresip-ios       | Alfred       |
