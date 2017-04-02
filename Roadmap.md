@@ -33,3 +33,5 @@ Wishlist and roadmap for Baresip in random order:
   - https://tools.ietf.org/html/draft-alvestrand-rtcweb-congestion-03
 
 * Loading and unloading modules via long commands.
+
+* Networking: improve IPv4/IPv6 dualstack handling, handle multiple IPv6 addresses.
