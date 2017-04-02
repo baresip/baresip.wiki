@@ -17,6 +17,7 @@
 | Mingw32          | http://www.creytiv.com/pub/bin/win32/        | Alfred     |
 | OpenBSD 5.7      | http://ports.su/telephony/baresip/baresip    | [Dmitrij D. Czarkoff](http://github.com/czarkoff) |
 | OpenWRT          |  https://github.com/openwrt/telephony        | Jiri Slachta |
+| Solaris 11       |                                              |              |
 | Ubuntu 12.04     |                                              |              |
 | Ubuntu 14.04     |                                              |              |
 | Ubuntu 15.04     |                                              |              |
