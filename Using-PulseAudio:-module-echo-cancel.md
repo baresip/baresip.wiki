@@ -54,6 +54,6 @@ export PULSE_SERVER="unix:/usr/local/var/run/pulse/native"
 ```
 For running pulse in system mode you can use:
 ```
-ExecStart=/usr/local/bin/pulseaudio -p /usr/local/lib/pulse-10.0/modules/ -n -F /usr/local/etc/pulse/system.pa --system --disallow-exit=1 --disable-shm=1 --fail=1
+/usr/local/bin/pulseaudio -p /usr/local/lib/pulse-10.0/modules/ -n -F /usr/local/etc/pulse/system.pa --system --disallow-exit=1 --disable-shm=1 --fail=1
 ```
 
