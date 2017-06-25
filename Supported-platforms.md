@@ -22,6 +22,7 @@
 | Ubuntu 12.04     |                                              |              |
 | Ubuntu 14.04     |                                              |              |
 | Ubuntu 15.04     |                                              |              |
+| Ubuntu 17.04 (Zesty) | https://packages.ubuntu.com/zesty/baresip | Debian VoIP team |
 | Ubuntu mobile (15.04) | http://www.unixarea.de/bq-baresip.tgz | [Matthias Apitz](guru@unixarea.de) | 
 ----
 
