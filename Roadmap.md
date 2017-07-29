@@ -11,13 +11,11 @@ Wishlist and roadmap for Baresip in random order:
 
 * Add support for call-logs, CDR (Call Detail Record)
 
-* ~~A Real-time Transport Protocol (RTP) Header Extension for
-  Client-to-Mixer Audio Level Indication
-  https://tools.ietf.org/html/rfc6464~~
-
 * long term goal: a fully re-entrant libbaresip with no static data
 
-* Add support for video timestamps in vidsrc and vidcodec API
+* Add support for video timestamps:
+  - vidsrc API
+  - vidcodec API (DONE)
 
 * Private Extensions to the Session Initiation Protocol (SIP) for
   Asserted Identity within Trusted Networks
@@ -31,7 +29,5 @@ Wishlist and roadmap for Baresip in random order:
 * Congestion control. candidates:
   - https://github.com/EricssonResearch/scream
   - https://tools.ietf.org/html/draft-alvestrand-rtcweb-congestion-03
-
-* ~~Loading and unloading modules via long commands.~~
 
 * Networking: improve IPv4/IPv6 dualstack handling, handle multiple IPv6 addresses.
