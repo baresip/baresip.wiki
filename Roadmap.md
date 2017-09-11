@@ -31,3 +31,6 @@ Wishlist and roadmap for Baresip in random order:
   - https://tools.ietf.org/html/draft-alvestrand-rtcweb-congestion-03
 
 * Networking: improve IPv4/IPv6 dualstack handling, handle multiple IPv6 addresses.
+
+* Add support for video codec passthrough from vidsrc module to core.
+  (For example H.264 codec)
