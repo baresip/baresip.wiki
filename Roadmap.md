@@ -34,3 +34,5 @@ Wishlist and roadmap for Baresip in random order:
 
 * Add support for video codec passthrough from vidsrc module to core.
   (For example H.264 codec)
+
+* add support for Session Timers (RFC 4028)
