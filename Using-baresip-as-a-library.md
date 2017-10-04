@@ -18,7 +18,7 @@ $ sudo make install-dev
 The following custom application can be used as example code
 for how to use libbaresip:
 
-```
+```c
 
 #include <stdlib.h>
 #include <re.h>
@@ -137,6 +137,14 @@ And finally you can run the application with:
 
 ```
 $ ./a.out
+```
+
+## Making an outgoing call
+
+To make an outgoing call you can use the `ua_connect` function:
+
+```c
+    ua_connect(uag_cur(), NULL, NULL, "sip:music@iptel.org", NULL, VIDMODE_OFF);
 ```
 
 TODO: add more examples
