@@ -20,6 +20,7 @@ for how to use libbaresip:
 
 ```c
 
+#include <stdint.h>
 #include <stdlib.h>
 #include <re.h>
 #include <baresip.h>
