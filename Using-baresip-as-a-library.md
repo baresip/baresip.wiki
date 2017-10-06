@@ -144,7 +144,7 @@ $ ./a.out
 To make an outgoing call you can use the `ua_connect` function:
 
 ```c
-    ua_connect(uag_cur(), NULL, NULL, "sip:music@iptel.org", NULL, VIDMODE_OFF);
+    ua_connect(uag_current(), NULL, NULL, "sip:music@iptel.org", NULL, VIDMODE_OFF);
 ```
 
 TODO: add more examples
