@@ -31,8 +31,9 @@ If you have used Baresip with a specific endpoint, please add your results to th
 #### SIP Phones
 | Endpoint | Version | Calls | Reg | Audio | Video | Sec | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| *Grandstream* | GPX 2200 | OK | - | OK |   | TLS |  |
-| *Yealink* | VP530 | OK | OK | OK | H.264  |  |  |
+| *Grandstream* | GPX 2200 | OK | -  | OK |        | TLS |  |
+| *QuantumST*   | 3.5.3g   | OK | -  | OK | n/a    |     |  |
+| *Yealink*     | VP530    | OK | OK | OK | H.264  |     |  |
 
 ----
 
