@@ -1,3 +1,5 @@
+## Audio Drivers
+
 This table shows the various Audio driver modules and which
 sample formats they support. New sample formats can be added
 at any time. Modules in alphabetical order.
@@ -36,12 +38,12 @@ underlying library:
 | g7221        | S16 | -       | -     |
 | g726         | S16 | -       | -     |
 | gsm          | S16 | -       | -     |
-| ilbc         | ?   | -       | -     |
+| ilbc         | S16 | -       | -     |
 | isac         | ?   | -       | -     |
 | l16          | S16 | -       | -     |
 | mpa          | S16 | -       | Float |
 | opus         | S16 | -       | Float |
-| silk         | ?   | -       | -     |
+| silk         | S16 | -       | -     |
 | speex        | S16 | -       | Float |
 
 
