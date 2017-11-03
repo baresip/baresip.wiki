@@ -21,3 +21,28 @@ at any time. Modules in alphabetical order.
 | winwave      | S16 | -       | -     |
 
 
+## Audio codecs
+
+This table shows which sample formats are supported by the
+underlying library:
+
+| audio codec  | S16 | S24_3LE | Float |
+| ------------ | --- | ------- | ----- |
+| amr          | S16 | -       | -     |
+| bv32         | S16 | -       | -     |
+| codec2       | S16 | -       | -     |
+| g711         | S16 | -       | -     |
+| g722         | S16 | -       | -     |
+| g7221        | S16 | -       | -     |
+| g726         | S16 | -       | -     |
+| gsm          | S16 | -       | -     |
+| ilbc         | ?   | -       | -     |
+| isac         | ?   | -       | -     |
+| l16          | S16 | -       | -     |
+| mpa          | S16 | -       | Float |
+| opus         | S16 | -       | Float |
+| silk         | ?   | -       | -     |
+| speex        | S16 | -       | Float |
+
+
+
