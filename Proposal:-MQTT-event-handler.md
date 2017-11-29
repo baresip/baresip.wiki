@@ -1,13 +1,15 @@
 This is a *discussion* page for discussing the new MQTT event module. Currently (Nov 29 2017) it's in a development branch called "mqtt_module".
 
-#Identifiers
+# Identifiers
+
 Events are identified by
 * SIP Account
 * SIP Call-ID header value
 
 Not all events have a Call-ID.
 
-#Event types
+# Event types
+
 All events have a "type" field
 
 Currently the uag_event_str from ua.c is used:
