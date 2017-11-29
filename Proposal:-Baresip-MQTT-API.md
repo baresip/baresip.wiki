@@ -16,20 +16,51 @@ When sending a command the client adds a unique token that is included in the re
 
 The menu module currently implements the following:
 
-´
-{"accept",    'a',        0, "Accept incoming call",    cmd_answer           },
-{"hangup",    'b',        0, "Hangup call",             cmd_hangup           },
-{"callstat",  'c',        0, "Call status",             ua_print_call_status },
-{"dial",      'd',  CMD_PRM, "Dial",                    dial_handler         },
-{"help",      'h',        0, "Help menu",               print_commands       },
-{"listcalls", 'l',        0, "List active calls",       cmd_print_calls      },
-{"options",   'o',  CMD_PRM, "Options",                 options_command      },
-{"reginfo",   'r',        0, "Registration info",       ua_print_reg_status  },
-{NULL,        KEYCODE_ESC,0, "Hangup call",             cmd_hangup           },
-{"uanext",    'T',        0, "Toggle UAs",              cmd_ua_next          },
-{"uanew",     0,    CMD_PRM, "Create User-Agent",       create_ua            },
-{"ausrc",     0,   CMD_IPRM, "Switch audio source",     switch_audio_source  },
-{"auplay",    0,   CMD_IPRM, "Switch audio player",     switch_audio_player  },
-{"about",     0,          0, "About box",               about_box            },
-´
+
+* {"accept",    'a',        0, "Accept incoming call",    cmd_answer           },
+* {"hangup",    'b',        0, "Hangup call",             cmd_hangup           },
+* {"callstat",  'c',        0, "Call status",             ua_print_call_status },
+* {"dial",      'd',  CMD_PRM, "Dial",                    dial_handler         },
+* {"help",      'h',        0, "Help menu",               print_commands       },
+* {"listcalls", 'l',        0, "List active calls",       cmd_print_calls      },
+* {"options",   'o',  CMD_PRM, "Options",                 options_command      },
+* {"reginfo",   'r',        0, "Registration info",       ua_print_reg_status  },
+* {NULL,        KEYCODE_ESC,0, "Hangup call",             cmd_hangup           },
+* {"uanext",    'T',        0, "Toggle UAs",              cmd_ua_next          },
+* {"uanew",     0,    CMD_PRM, "Create User-Agent",       create_ua            },
+* {"ausrc",     0,   CMD_IPRM, "Switch audio source",     switch_audio_source  },
+* {"auplay",    0,   CMD_IPRM, "Switch audio player",     switch_audio_player  },
+* {"about",     0,          0, "About box",               about_box            },
+
+The API could copy this and implement similar actions:
+
+* accept - Answer incoming call
+* hangup - Hangup ongoing call
+* callstat - Get statistics
+* dial - Set up new call
+* list calls - List all calls
+* reginfo - Get account info
+* ausrc - Switch audio source
+* apply - Switch audio player
+* about - Get version info (and info about host system)
+
+In addition new actions may be developed in the future, like
+
+* transfer - Transfer ongoing call
+* hold - Put remote on hold
+* unhold - Put remote off hold
+* testate - Send OPTIONS to measure round-trip-time
+* enable events - Enable a specific class of events
+* disable events - Disable a specific class of events
+
+# Command syntax
+
+As an example:
+
+> {
+>    "command" : "dial",
+>    "token" : "AveryRandomTextString1998",
+>    "desturi" : "sip:jim.eld@uppsala.example.com"
+> }
+
 
