@@ -16,7 +16,7 @@ When sending a command the client adds a unique token that is included in the re
 
 The menu module currently implements the following:
 
-´´´
+´
 {"accept",    'a',        0, "Accept incoming call",    cmd_answer           },
 {"hangup",    'b',        0, "Hangup call",             cmd_hangup           },
 {"callstat",  'c',        0, "Call status",             ua_print_call_status },
@@ -31,5 +31,5 @@ The menu module currently implements the following:
 {"ausrc",     0,   CMD_IPRM, "Switch audio source",     switch_audio_source  },
 {"auplay",    0,   CMD_IPRM, "Switch audio player",     switch_audio_player  },
 {"about",     0,          0, "About box",               about_box            },
-´´´
+´
 
