@@ -12,3 +12,24 @@ Discussion: In AMI, one command gets one response, but also in some cases genera
 
 When sending a command the client adds a unique token that is included in the response, this is to be able to match command and response, since multiple commands may be processed simultaneously, especially from a clients perspective. One client may send commands to multiple baresip instances.
 
+# Looking at you, menu module
+
+The menu module currently implements the following:
+
+´´´
+{"accept",    'a',        0, "Accept incoming call",    cmd_answer           },
+{"hangup",    'b',        0, "Hangup call",             cmd_hangup           },
+{"callstat",  'c',        0, "Call status",             ua_print_call_status },
+{"dial",      'd',  CMD_PRM, "Dial",                    dial_handler         },
+{"help",      'h',        0, "Help menu",               print_commands       },
+{"listcalls", 'l',        0, "List active calls",       cmd_print_calls      },
+{"options",   'o',  CMD_PRM, "Options",                 options_command      },
+{"reginfo",   'r',        0, "Registration info",       ua_print_reg_status  },
+{NULL,        KEYCODE_ESC,0, "Hangup call",             cmd_hangup           },
+{"uanext",    'T',        0, "Toggle UAs",              cmd_ua_next          },
+{"uanew",     0,    CMD_PRM, "Create User-Agent",       create_ua            },
+{"ausrc",     0,   CMD_IPRM, "Switch audio source",     switch_audio_source  },
+{"auplay",    0,   CMD_IPRM, "Switch audio player",     switch_audio_player  },
+{"about",     0,          0, "About box",               about_box            },
+´´´
+
