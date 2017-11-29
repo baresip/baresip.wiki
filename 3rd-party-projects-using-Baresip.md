@@ -13,4 +13,6 @@ Other projects using Baresip:
 - VoIP/SIP client (softphone) for Windows
   http://tomeko.net/software/SIPclient/
 
+- The Janus WebRTC gateway
+  http://github.com/meetecho/janus-gateway/
 
