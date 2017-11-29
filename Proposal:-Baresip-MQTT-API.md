@@ -32,6 +32,19 @@ The menu module currently implements the following:
 * {"auplay",    0,   CMD_IPRM, "Switch audio player",     switch_audio_player  },
 * {"about",     0,          0, "About box",               about_box            },
 
+During a call the following commands are used:
+
+* {"reinvite",  'I',        0, "Send re-INVITE",      call_reinvite         },
+* {"resume",    'X',        0, "Call resume",         cmd_call_resume       },
+* {"audio_debug",'A',       0, "Audio stream",        call_audio_debug      },
+* {"audio_cycle",'e',       0, "Cycle audio encoder", call_audioenc_cycle   },
+* {"mute",      'm',        0, "Call mute/un-mute",   call_mute             },
+* {"transfer",  't', CMD_IPRM, "Transfer call",       call_xfer             },
+* {"hold",      'x',        0, "Call hold",           cmd_call_hold         },
+* {"",          'H',        0, "Hold previous call",  hold_prev_call        },
+* {"",          'L',        0, "Resume previous call",hold_prev_call        },
+
+
 # API proposal
 
 The API could copy this and implement similar actions:
@@ -45,15 +58,18 @@ The API could copy this and implement similar actions:
 * ausrc - Switch audio source
 * apply - Switch audio player
 * about - Get version info (and info about host system)
+* transfer - Transfer ongoing call
+* hold - Put remote on or off hold
+* mute - Mute/unmute audio source
 
 In addition new actions may be developed in the future, like
 
-* transfer - Transfer ongoing call
-* hold - Put remote on hold
-* unhold - Put remote off hold
-* testate - Send OPTIONS to measure round-trip-time
+
+* testrtt - Send OPTIONS to measure round-trip-time
+* set_timer_t1 - Set timer T1 for a ua
 * enable events - Enable a specific class of events
 * disable events - Disable a specific class of events
+* debug level - Set debug level
 
 # Command syntax
 
@@ -71,4 +87,3 @@ As an example:
 
 
 The token is optional, but if it is included will be included in the response. A dictionary will have to be maintained so a destination URI always have the same name and is not called "calledURI" in other commands or responses. The wiki is a good documentation place for this work.
-
