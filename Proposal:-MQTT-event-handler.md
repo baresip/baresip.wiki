@@ -28,7 +28,8 @@ Currently the uag_event_str from ua.c is used:
 *         `case UA_EVENT_CALL_DTMF_END:        return "CALL_DTMF_END";`
 
 
-#Format
+
+# Format
 
 Currently the format for a message is simple. AOR and event in a string separated by a comma.
 
