@@ -58,9 +58,15 @@ In addition new actions may be developed in the future, like
 As an example:
 
 > {
+
 >    "command" : "dial",
+
 >    "token" : "AveryRandomTextString1998",
+
 >    "desturi" : "sip:jim.eld@uppsala.example.com"
+
 > }
 
+
+The token is optional, but if it is included will be included in the response. A dictionary will have to be maintained so a destination URI always have the same name and is not called "calledURI" in other commands or responses. The wiki is a good documentation place for this work.
 
