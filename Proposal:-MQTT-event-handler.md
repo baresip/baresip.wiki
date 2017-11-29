@@ -117,3 +117,4 @@ If all events to a particular event is needed, regardless of AOR
 If all events related to a particular AOR is what one is looking for
 
 `/baresip/events/+/sip:ola@palm.example.com`
+
