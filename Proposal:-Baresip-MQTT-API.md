@@ -87,3 +87,8 @@ As an example:
 
 
 The token is optional, but if it is included will be included in the response. A dictionary will have to be maintained so a destination URI always have the same name and is not called "calledURI" in other commands or responses. The wiki is a good documentation place for this work.
+
+
+# Dial command
+
+The dial command will need a value for "suggested SDP" for use in Radio broadcast (EBU NACIP), where we get SDP values from a central service and wants Baresip to base the call on these values.
