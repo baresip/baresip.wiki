@@ -32,6 +32,8 @@ The menu module currently implements the following:
 * {"auplay",    0,   CMD_IPRM, "Switch audio player",     switch_audio_player  },
 * {"about",     0,          0, "About box",               about_box            },
 
+# API proposal
+
 The API could copy this and implement similar actions:
 
 * accept - Answer incoming call
