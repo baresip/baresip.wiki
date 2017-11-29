@@ -63,6 +63,23 @@ options are available, this is the topic used for publishing events.
 
 `mqtteventbasetopic = "/baresip/events"`
 
+## Account in topic
+
+`mqtteventaddaor = yes | no`
+
+If enabled, the AOR is added after the base topic, if the event is related to an AOR. The SHUTDOWN event is an example of a generic event that is not related to an AOR, and therefore no AOR will be added.
+
+Considering this configuration:
+
+`mqtteventbasetopic = "/edvina/baresip/events"`
+
+`mqtteventaddaor = yes`
+
+The event will be published on
+
+`/edvina/baresip/events/sip:oej@edvina.net`
+
+Note: If MQTT is bridged to AMQP (Rabbit MQ) the dots in a topic is going to create problems.
 
 ## Event type for topic
 
@@ -72,4 +89,31 @@ If enabled, the event type in lower case is added to the topic
 
 `/baresip/events/call_incoming`
 
-will be the topic for incoming calls.
+will be the topic for incoming calls. The event type is added BEFORE the AOR if mqtteventaddaor is enabled. Consider this configuration:
+
+`mqtteventbasetopic = "/edvina/baresip/events"`
+
+`mqtteventaddaor = yes`
+
+`mqtteventaddtype = yes`
+
+An event will be published on the following topic:
+
+`/edvina/baresip/events/call_progress/sip:oej@edvina.net`
+
+But an event with no relationship to an AOR will be published on a different topic without an AOR
+
+`/edvina/baresip/events/shutdown`
+
+# Subscription examples
+Subscriptions can be set up for all events on the following topic
+
+`/baresip/events/#`
+
+If all events to a particular event is needed, regardless of AOR
+
+`/baresip/events/call_incoming/#`
+
+If all events related to a particular AOR is what one is looking for
+
+`/baresip/events/+/sip:ola@palm.example.com`
