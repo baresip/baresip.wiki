@@ -1,4 +1,5 @@
-This is a *discussion* page for discussing the new MQTT event module. Currently (Nov 29 2017) it's in a development branch called "mqtt_module".
+This is a *discussion* page for discussing the new MQTT event module. Currently (Nov 29 2017) it's in a development branch called "mqtt_module". In this discussion we separate events emitted by baresip from
+API actions (request/response). This document focuses on the events.
 
 # Identifiers
 
