@@ -15,7 +15,7 @@ All events have a "type" field
 
 Currently the uag_event_str from ua.c is used:
 
-* `        case UA_EVENT_REGISTERING:          return "REGISTERING";`
+*         `case UA_EVENT_REGISTERING:          return "REGISTERING";`
 *         `case UA_EVENT_REGISTER_OK:          return "REGISTER_OK";`
 *         `case UA_EVENT_REGISTER_FAIL:        return "REGISTER_FAIL";`
 *         `case UA_EVENT_UNREGISTERING:        return "UNREGISTERING";`
