@@ -45,7 +45,7 @@ We would like to suggest a JSON format instead. Example:
     "type" :       "CALL_ESTABLISHED",
     "accountaor" : "sip:alice@biloxi.example.com",
     "direction" :  "incoming",
-    "peeraor" :    "sip:bob@sollentuna.example.com"
+    "peeruri" :    "sip:bob@sollentuna.example.com"
 }
 ```
 
