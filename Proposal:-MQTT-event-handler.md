@@ -40,12 +40,14 @@ Currently the format for a message is simple. AOR and event in a string separate
 
 We would like to suggest a JSON format instead. Example:
 
-` {`
-    `type : "CALL_ESTABLISHED",`
-    `accountaor : "sip:alice@biloxi.example.com",`
-    `direction: "incoming",`
-    `peeraor: "sip:bob@sollentuna.example.com"`
- `}`
+```
+{
+    "type" :       "CALL_ESTABLISHED",
+    "accountaor" : "sip:alice@biloxi.example.com",
+    "direction" :  "incoming",
+    "peeraor" :    "sip:bob@sollentuna.example.com"
+}
+```
 
 The type and accountaor exists today. If possible, some metadata about the event can be
 added, like the above "direction" and "peeraor". This may be added in the future.
