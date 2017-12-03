@@ -82,16 +82,13 @@ As an example:
 
     "token" : "AveryRandomTextString1998",
 
-    "caller" : "sip:ola.palm@domain.com",
-
-    "callee" : "sip:jim.eld@uppsala.example.com"
+    "params" : "sip:jim.eld@uppsala.example.com"
 
  }
 ```
 
 * ```command```: remote command id
-* ```caller```: the ua who will establish the call
-* ```callee```: destination of the call. 
+* ```params```: remote command parameters
 * ```token```: optional, included in the response when present. 
 
 # Commands
