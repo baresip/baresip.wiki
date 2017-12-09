@@ -120,3 +120,27 @@ If all events related to a particular AOR is what one is looking for
 
 `/baresip/events/+/sip:ola@palm.example.com`
 
+
+# Sample messages
+
+```
+{  
+   "type":"CALL_RTCP",
+   "accountaor":"sip:user@domain.com",
+   "direction":"outgoing",
+   "peeruri":"sip:echo@domain.com",
+   "param":"audio",
+   "rtcp_stats":{  
+      "tx":{  
+         "sent":497,
+         "lost":5,
+         "jit":3250
+      },
+      "rx":{  
+         "sent":474,
+         "lost":15,
+         "jit":3750
+      },
+      "rtt":17213
+   }
+}```
