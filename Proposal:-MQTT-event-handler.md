@@ -123,7 +123,27 @@ If all events related to a particular AOR is what one is looking for
 
 # Sample messages
 
+```json
+{
+   "type":"REGISTER_OK",
+   "accountaor":"sip:user@domain.com",
+   "param":"200 OK"
+}
 ```
+
+
+```json
+{  
+   "type":"CALL_ESTABLISHED",
+   "accountaor":"sip:user@domain.com",
+   "direction":"outgoing",
+   "peeruri":"sip:echo@domain.com",
+   "param":"sip:echo@domain.com"
+}
+```
+
+
+```json
 {  
    "type":"CALL_RTCP",
    "accountaor":"sip:user@domain.com",
@@ -143,4 +163,5 @@ If all events related to a particular AOR is what one is looking for
       },
       "rtt":17213
    }
-}```
+}
+```
