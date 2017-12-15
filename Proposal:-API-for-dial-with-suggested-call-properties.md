@@ -6,8 +6,14 @@ Notes:
   - other things
 
 `{ codecs: [`
+ `   { codec: "opus", opus-bitrate: 64000 },`
+
+    `{ codec: "telephone-event", events: "3-15" }`
+
   `],`
-  `addsdp: "laksdfjlasfjalsdf",`
+
+  `addsdp: "x-edvina: hello olle\nx-edvina-topic: gardening",`
+
 `}`
 
 
