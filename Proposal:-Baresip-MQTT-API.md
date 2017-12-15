@@ -18,8 +18,8 @@ The menu module currently implements the following:
 
 
 * {"accept",    'a',        0, "Accept incoming call",    cmd_answer           },
-* {"auloop",    '/auloop',  0, "Start audio-loop",                             },
-* {"auloop_stop",'/auloop_stop',  0, "Stop audio-loop",                    },
+* {"auloop",       ,        0, "Start audio-loop",                             },
+* {"auloop_stop",  ,        0, "Stop audio-loop",                              },
 * {"hangup",    'b',        0, "Hangup call",             cmd_hangup           },
 * {"callstat",  'c',        0, "Call status",             ua_print_call_status },
 * {"dial",      'd',  CMD_PRM, "Dial",                    dial_handler         },
@@ -28,13 +28,13 @@ The menu module currently implements the following:
 * {"options",   'o',  CMD_PRM, "Options",                 options_command      },
 * {"reginfo",   'r',        0, "Registration info",       ua_print_reg_status  },
 * {NULL,        KEYCODE_ESC,0, "Hangup call",             cmd_hangup           },
-* {"uanext",    'T',        0, "Toggle UAs",              cmd_ua_next          },
+* {"uanext",  'T',        0, "Toggle UAs",              cmd_ua_next          },
 * {"uanew",     0,    CMD_PRM, "Create User-Agent",       create_ua            },
 * {"ausrc",     0,   CMD_IPRM, "Switch audio source",     switch_audio_source  },
 * {"auplay",    0,   CMD_IPRM, "Switch audio player",     switch_audio_player  },
 * {"about",     0,          0, "About box",               about_box            },
-* {"insmod", /insmod, CMD_PRM, "Load module",             Load CMD_PRM Module  },
-* {"rmmod", /rmmod,   CMD_PRM, "Unload module",           Unload CMD_PRM Module},
+* {"insmod",    0,    CMD_PRM, "Load module",             Load CMD_PRM Module  },
+* {"rmmod",     0,    CMD_PRM, "Unload module",           Unload CMD_PRM Module},
  
 During a call the following commands are used:
 
