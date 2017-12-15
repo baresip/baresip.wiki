@@ -18,6 +18,8 @@ The menu module currently implements the following:
 
 
 * {"accept",    'a',        0, "Accept incoming call",    cmd_answer           },
+* {"auloop",    '/auloop',  0, "Start audio-loop",                             },
+* {"auloop_stop",'/auloop_stop',  0, "Stop audio-loop",                    },
 * {"hangup",    'b',        0, "Hangup call",             cmd_hangup           },
 * {"callstat",  'c',        0, "Call status",             ua_print_call_status },
 * {"dial",      'd',  CMD_PRM, "Dial",                    dial_handler         },
@@ -31,7 +33,9 @@ The menu module currently implements the following:
 * {"ausrc",     0,   CMD_IPRM, "Switch audio source",     switch_audio_source  },
 * {"auplay",    0,   CMD_IPRM, "Switch audio player",     switch_audio_player  },
 * {"about",     0,          0, "About box",               about_box            },
-
+* {"insmod ..", 0,    CMD_PRM, "Load module",             Load CMD_PRM Module  },
+* {"rmmod ..", 0,    CMD_PRM, "Unload module",            Unload CMD_PRM Module},
+ 
 During a call the following commands are used:
 
 * {"reinvite",  'I',        0, "Send re-INVITE",      call_reinvite         },
