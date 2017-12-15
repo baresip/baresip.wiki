@@ -33,8 +33,8 @@ The menu module currently implements the following:
 * {"ausrc",     0,   CMD_IPRM, "Switch audio source",     switch_audio_source  },
 * {"auplay",    0,   CMD_IPRM, "Switch audio player",     switch_audio_player  },
 * {"about",     0,          0, "About box",               about_box            },
-* {"insmod ..", 0,    CMD_PRM, "Load module",             Load CMD_PRM Module  },
-* {"rmmod ..", 0,    CMD_PRM, "Unload module",            Unload CMD_PRM Module},
+* {"insmod", /insmod, CMD_PRM, "Load module",             Load CMD_PRM Module  },
+* {"rmmod", /rmmod,   CMD_PRM, "Unload module",           Unload CMD_PRM Module},
  
 During a call the following commands are used:
 
