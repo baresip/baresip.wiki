@@ -3,8 +3,10 @@ Wishlist and roadmap for Baresip in random order:
 
 * Add support for libVA video encoding/decoding
 
-* Add a more flexible management interface, for issuing commands from a shell
-  or a network node.
+* ~~Add a more flexible management interface, for issuing commands from a shell
+  or a network node.~~
+  (This is now standardized with JSON format for encoding of commands and events,
+   with different backends such as MQTT for the message transport)
 
 * Add support for Websocket-transport for SIP (RFC 7118)
   https://github.com/alfredh/baresip/issues/92
@@ -41,3 +43,5 @@ Wishlist and roadmap for Baresip in random order:
 
 * Add support for Reliability of Provisional Responses (RFC 3262)
 
+* Deprecate Speex codec and/or DSP modules ?
+  (The Speex codec has been obsoleted by Opus.)
