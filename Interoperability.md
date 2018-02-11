@@ -59,8 +59,8 @@ If you have used Baresip with a specific endpoint, please add your results to th
 ----
 
 #### Routers and gateways
-| Model           | Version | NATPMP | PCP |
-| --------------- | ------- | ------ | --- |
-| AirPort Express |         |        |     |
-| AirPort Extreme | 7.7.3   | OK     |     |
-
+| Model               | Version | NATPMP | PCP |
+| ------------------- | ------- | ------ | --- |
+| AirPort Express     |         |        |     |
+| AirPort Extreme     | 7.7.3   | OK     |     |
+| AVM Fritz!Box 3490  | 06.83   | OK     |     |
