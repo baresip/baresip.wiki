@@ -1,6 +1,9 @@
 Other projects using Baresip:
 (in alphabetical order)
 
+- Baresip SIP Client for Android:
+  https://github.com/juha-h/baresip-studio
+
 - ewindow:
   http://ewindow.org/
 
@@ -15,4 +18,3 @@ Other projects using Baresip:
 
 - The Janus WebRTC gateway
   http://github.com/meetecho/janus-gateway/
-
