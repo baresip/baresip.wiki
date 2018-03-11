@@ -88,6 +88,11 @@ And here is the accounts file:
 <sip:b2bua-outbound@10.0.0.4>;auth_pass=none;regint=0;b2bua=outbound
 ```
 
+You must have two SIP accounts. The inbound UA must have a special parameter `b2bua=inbound`.
+The outbound UA must have a special parameter `b2bua=outbound`. The authentication password
+is not used. The SIP Registration is disabled.
+
+
 ## Running the B2BUA
 
 The B2BUA can be started like this:
@@ -101,9 +106,7 @@ aucodec: PCMU/8000/1
 aucodec: PCMA/8000/1
 ausrc: aubridge
 auplay: aubridge
-uuid: loaded UUID 63d95913-2abe-4936-a6ad-8d83a18ecb88 from file /Users/alfredh/.baresip-b2bua/uuid
 Populated 2 accounts
-module: loading app debug_cmd.so
 module: loading app b2bua.so
 b2bua: module loaded
 Populated 2 audio codecs
@@ -120,9 +123,10 @@ User-Agent A can be configured with an outbound proxy that points to B2BUA.
 Here is an example from baresip: (Any SIP Client can be used)
 
 ```
-<sip:aeh@10.0.0.4>;auth_pass=none;regint=0;outbound="sip:10.0.0.107:5080"
+<sip:alice@example.net>;auth_pass=none;regint=0;outbound="sip:10.0.0.107:5080"
 ```
 
+NOTE: `10.0.0.107` is the IP-address of the B2BUA Server.
 Now the call can be made from A to B and test if the B2BUA is working!
 
 
