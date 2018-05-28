@@ -5,7 +5,7 @@
 
 | Platform/OS:     | Package:                                     |  Maintainer: |
 | ---------------- | -------------------------------------------- | ------------ |
-| Android          | https://github.com/alfredh/baresip-android   | Alfred       |
+| Android 5.0+     | https://github.com/alfredh/baresip-android   | Alfred       |
 | Arch Linux       | https://aur.archlinux.org/packages/baresip/  | [Dmitrij D. Czarkoff](http://github.com/czarkoff) |
 | CentOS 7.0       |                                              |              |
 | Debian 7.0 (Wheezy) | http://www.creytiv.com/pub/bin/debian/wheezy/ | Alfred      |
