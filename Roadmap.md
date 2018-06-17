@@ -49,3 +49,5 @@ Wishlist and roadmap for Baresip in random order:
 * avformat: add support for audio stream, passed to ausrc API
 
 * Improve packetloss handling for video and/or add support for FEC/retransmission.
+
+* Add SIP message tracing.
