@@ -47,8 +47,8 @@ If you have used Baresip with a specific endpoint, please add your results to th
 | *Genband* CS2k |   | OK | OK | OK |   |   |   |
 | *Genband* Q20 |   | OK |    | OK |   |   |   |
 | 3CX | 14  | OK |  OK  | OK |  OK |   |   |
-| Uniteme | 17.10 | OK | OK | OK | OK | OK |   |
-| sipXcom | 17.10 | OK | OK | OK | OK | OK |   |
+| Uniteme | 17.10 | OK | OK | OK | OK |    |   |
+| sipXcom | 17.10 | OK | OK | OK | OK |    |   |
 ----
 
 #### SIP Gateways
