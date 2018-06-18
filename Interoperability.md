@@ -34,7 +34,7 @@ If you have used Baresip with a specific endpoint, please add your results to th
 | *Grandstream* | GPX 2200 | OK | -  | OK |        | TLS |  |
 | *QuantumST*   | 3.5.3g   | OK | -  | OK | n/a    |     |  |
 | *Yealink*     | VP530    | OK | OK | OK | H.264  |     |  |
-
+| *Polycom*     | VVX 500  | OK | OK | OK | H.263  |     |  |
 ----
 
 #### SIP Soft-Switches / Proxies / B2BUA
@@ -47,7 +47,8 @@ If you have used Baresip with a specific endpoint, please add your results to th
 | *Genband* CS2k |   | OK | OK | OK |   |   |   |
 | *Genband* Q20 |   | OK |    | OK |   |   |   |
 | 3CX | 14  | OK |  OK  | OK |  OK |   |   |
-
+| Uniteme | 17.10 | OK | OK | OK | OK | OK |   |
+| sipXcom | 17.10 | OK | OK | OK | OK | OK |   |
 ----
 
 #### SIP Gateways
