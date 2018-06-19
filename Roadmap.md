@@ -3,21 +3,12 @@ Wishlist and roadmap for Baresip in random order:
 
 * Add support for libVA video encoding/decoding
 
-* ~~Add a more flexible management interface, for issuing commands from a shell
-  or a network node.~~
-  (This is now standardized with JSON format for encoding of commands and events,
-   with different backends such as MQTT for the message transport)
-
 * Add support for Websocket-transport for SIP (RFC 7118)
   https://github.com/alfredh/baresip/issues/92
 
 * Add support for call-logs, CDR (Call Detail Record)
 
 * long term goal: a fully re-entrant libbaresip with no static data
-
-* Add support for video timestamps:
-  - vidsrc API
-  - vidcodec API (DONE)
 
 * Private Extensions to the Session Initiation Protocol (SIP) for
   Asserted Identity within Trusted Networks
@@ -51,3 +42,5 @@ Wishlist and roadmap for Baresip in random order:
 * Improve packetloss handling for video and/or add support for FEC/retransmission.
 
 * Add SIP message tracing.
+
+* H.264 packetization mode 1
