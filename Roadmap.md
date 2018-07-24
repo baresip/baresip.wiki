@@ -44,3 +44,5 @@ Wishlist and roadmap for Baresip in random order:
 * Add SIP message tracing.
 
 * H.264 packetization mode 1
+
+* Add Video Far End Camera Control (FECC) with RFC 4537 and H.281/H.224
