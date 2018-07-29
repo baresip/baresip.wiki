@@ -48,3 +48,18 @@ underlying library:
 
 
 
+## Audio filters
+
+This table shows the various Audio filter modules and which
+sample formats they support. New sample formats can be added
+at any time. Modules in alphabetical order.
+
+| audio filter | S16 | S24_3LE | Float |
+| ------------ | --- | ------- | ----- |
+| gtk_mod      | S16 | -       | -     |
+| plc          | S16 | -       | -     |
+| sndfile      | S16 | -       | Float |
+| speex_aec    | S16 | -       | -     |
+| speex_pp     | S16 | -       | -     |
+| vumeter      | S16 | -       | -     |
+
