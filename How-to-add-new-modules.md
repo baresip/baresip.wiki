@@ -2,18 +2,23 @@ Baresip is highly modular, and new functionality can be added using modules.
 
 To create a new module, choose a descriptive name and put it in the `modules` folder.
 
-The module must have a makefile snippet:
+## Module makefile
 
-```
+The module must have a makefile snippet
+called `module.mk`
+
+```make
 MOD		:= foo
 $(MOD)_SRCS	+= foo.c
 
 include mk/mod.mk
 ```
 
+## Module source file
+
 Here is an example source file (foo.c):
 
-```
+```c
 /**
  * @file foo.c Foo module
  *
@@ -51,12 +56,20 @@ const struct mod_export DECL_EXPORTS(foo) = {
 The `struct mod_export` declaration is global and is the entry-point
 used by the module loader (for example `dlopen` for Unix).
 
+The first string "foo" is the name of the module.
+
+The second string "application" indicates the type of module.
+This string can be set to e.g. "application" for application modules.
+Other string values can be "vidsrc", "vidcodec", "mnat", "menc" etc.
+
 The function `module_init` is called after the module has been loaded.
 The function `module_close` is called before the module is unloaded.
 
 From the `module_init` function you can register your handlers
 and initialise things.
 
+
+## Adding module to the build
 
 If you want the build system to pick up your new module, you must
 add it to `mk/modules.mk`:
