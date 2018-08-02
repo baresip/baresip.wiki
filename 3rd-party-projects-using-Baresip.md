@@ -11,7 +11,8 @@ Other projects using Baresip:
   https://github.com/AlexMarlo/node_baresip
 
 - Studio Link:
-  https://sendegate.de/t/studio-link-plugin-release-v15-12-1-beta/2465
+  https://studio-link.de/
+  https://sendegate.de/c/studio-link
 
 - VoIP/SIP client (softphone) for Windows
   http://tomeko.net/software/SIPclient/
