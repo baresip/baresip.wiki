@@ -169,7 +169,7 @@ This can be achieved in one out of two ways:
  * The callback handler is called from the RE thread.
  */
 static void ua_event_handler(struct ua *ua, enum ua_event ev,
-			  struct call *call, const char *prm, void *arg);
+			  struct call *call, const char *prm, void *arg)
 {
 	re_thread_leave();
 	call_ui_function();
@@ -206,7 +206,7 @@ enum {
  * This function is called from the RE thread. You must call mqueue_alloc
  * from the RE thread with this function handler as the argument.
  */
-static void mqueue_h(int id, void *data, void *arg)
+static void mqueue_handler(int id, void *data, void *arg)
 {
 	switch (id) {
 
