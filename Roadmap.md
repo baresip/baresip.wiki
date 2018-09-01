@@ -46,3 +46,7 @@ Wishlist and roadmap for Baresip in random order:
 * H.264 packetization mode 1
 
 * Add Video Far End Camera Control (FECC) with RFC 4537 and H.281/H.224
+
+* VideoToolbox HEVC encoder and hwaccel
+
+* Add native Android Camera video source module
