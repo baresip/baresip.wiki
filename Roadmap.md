@@ -50,3 +50,5 @@ Wishlist and roadmap for Baresip in random order:
 * VideoToolbox HEVC encoder and hwaccel
 
 * Add native Android Camera video source module
+
+* Add support for H.263+ video codec
