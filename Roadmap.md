@@ -54,3 +54,5 @@ Wishlist and roadmap for Baresip in random order:
 * Add support for H.263+ video codec
 
 * Add webrtc_aec module (https://github.com/alfredh/baresip-android/issues/24#issuecomment-410344813)
+
+* In baresip-android, replace gcc with clang
