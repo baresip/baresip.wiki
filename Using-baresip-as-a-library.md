@@ -62,7 +62,6 @@ static void ua_event_handler(struct ua *ua, enum ua_event ev,
 
 int main(int argc, char *argv[])
 {
-	size_t i;
 	int err;
 
 	err = libre_init();
