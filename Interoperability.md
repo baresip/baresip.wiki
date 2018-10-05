@@ -34,7 +34,8 @@ If you have used Baresip with a specific endpoint, please add your results to th
 | *Grandstream* | GPX 2200 | OK | -  | OK |        | TLS |  |
 | *QuantumST*   | 3.5.3g   | OK | -  | OK | n/a    |     |  |
 | *Yealink*     | VP530    | OK | OK | OK | H.264  |     |  |
-| *Polycom*     | VVX 500  | OK | -  | OK | H.263, H.264 using x264 |     |  |
+| *Polycom*     | VVX 500  | OK | -  | OK | H.263, H.264 using x264 |     |           |
+| *Umac MK2*    | ?        | OK | -  | OK | n/a                     |     |  EBU/ACIP |
 ----
 
 #### SIP Soft-Switches / Proxies / B2BUA
