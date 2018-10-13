@@ -44,7 +44,6 @@ underlying library:
 | mpa          | S16 | -       | Float |
 | opus         | S16 | -       | Float |
 | silk         | S16 | -       | -     |
-| speex        | S16 | -       | Float |
 
 
 
