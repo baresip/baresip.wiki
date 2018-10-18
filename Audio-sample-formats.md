@@ -20,7 +20,7 @@ at any time. Modules in alphabetical order.
 | pulse        | S16 | -       | Float |
 | rst          | S16 | S24_3LE | Float |
 | sndio        | S16 | -       | -     |
-| winwave      | S16 | -       | -     |
+| winwave      | S16 | -       | Float |
 
 
 ## Audio codecs
@@ -61,4 +61,3 @@ at any time. Modules in alphabetical order.
 | speex_aec    | S16 | -       | -     |
 | speex_pp     | S16 | -       | -     |
 | vumeter      | S16 | -       | -     |
-
