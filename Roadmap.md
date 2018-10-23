@@ -51,6 +51,8 @@ Wishlist and roadmap for Baresip in random order:
 
 * Add native Android Camera video source module
 
+* Add support for receiving and processing SIP UPDATE requests (RFC 3311)
+
 * Add support for H.263+ video codec
 
 * Add webrtc_aec module (https://github.com/alfredh/baresip-android/issues/24#issuecomment-410344813)
