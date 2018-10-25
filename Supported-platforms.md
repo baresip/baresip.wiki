@@ -19,7 +19,6 @@
 | OpenBSD 5.7      | http://ports.su/telephony/baresip/baresip    | [Dmitrij D. Czarkoff](http://github.com/czarkoff) |
 | OpenWRT          |  https://github.com/openwrt/telephony        | Jiri Slachta |
 | Solaris 11       |                                              |              |
-| Ubuntu 12.04     |                                              |              |
 | Ubuntu 14.04     |                                              |              |
 | Ubuntu 15.04     |                                              |              |
 | Ubuntu 17.04 (Zesty) | https://packages.ubuntu.com/zesty/baresip | Debian VoIP team |
