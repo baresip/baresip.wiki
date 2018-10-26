@@ -50,6 +50,7 @@ If you have used Baresip with a specific endpoint, please add your results to th
 | 3CX | 14  | OK |  OK  | OK |  OK |   |   |
 | Uniteme | 17.10 | OK | OK | OK | OK |    |   |
 | sipXcom | 17.10 | OK | OK | OK | OK |    |   |
+| TANDBERG/4120 | X7.2.4 | OK | OK | OK | OK |    |   |
 ----
 
 #### SIP Gateways
