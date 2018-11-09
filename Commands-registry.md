@@ -10,7 +10,7 @@ TODO
 Below is the global registry of baresip short commands.
 
 ```
-space
+space    
 !
 "
 #
@@ -23,9 +23,9 @@ $
 *
 +
 ,
--
+-      Send message to peer
 .
-/
+/      Reserved for long command prefix
 0
 1
 2
@@ -39,34 +39,34 @@ $
 :
 ;
 <
-=
+=      Select chat peer
 >
 ?
-@
-A
+@      Set current call <line>
+A      Audio stream
 B
-C
+C      List contacts
 D
-E
+E      Cycle video encoder
 F
 G
-H
-I
+H      Hold previous call
+I      Send Re-INVITE
 J
 K
-L
+L      Resume previous call
 M
 N
 O
 P
 Q
 R
-S
-T
+S      Statusmode toggle
+T      Toggle UAs
 U
-V
+V      Video stream debug
 W
-X
+X      Call resume
 Y
 Z
 [
@@ -75,33 +75,33 @@ Z
 ^
 _
 `
-a
-b
-c
-d
-e
+a      Accept incoming call
+b      Hang up call (Bye)
+c      Call status
+d      Dial
+e      Cycle audio encoder
 f
 g
-h
-i
+h      Help menu
+i      SIP debug
 j
 k
-l
-m
-n
-o
+l      List active calls
+m      Call audio mute/un-mute
+n      Network debug
+o      Send OPTIONS
 p
-q
-r
-s
-t
-u
+q      Quit
+r      Registration info
+s      System info
+t      Transfer current call
+u      UA debug
 v
 w
-x
-y
+x      Call hold
+y      Memory status
 z
 {
-|
+|      Dial from contacts
 }
 ```
