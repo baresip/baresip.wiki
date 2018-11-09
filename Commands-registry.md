@@ -13,29 +13,29 @@ Below is the global registry of baresip short commands.
 space    
 !
 "
-#
+#      Send DTMF event
 $
 %
 &
 '
 (
 )
-*
+*      Send DTMF event
 +
 ,
 -      Send message to peer
 .
 /      Reserved for long command prefix
-0
-1
-2
-3
-4
-5
-6
-7
-8
-9
+0      Send DTMF event
+1      Send DTMF event
+2      Send DTMF event
+3      Send DTMF event
+4      Send DTMF event
+5      Send DTMF event
+6      Send DTMF event
+7      Send DTMF event
+8      Send DTMF event
+9      Send DTMF event
 :
 ;
 <
@@ -69,9 +69,9 @@ W
 X      Call resume
 Y
 Z
-[
+[      Set presence status online
 \
-]
+]      Set presence status offline
 ^
 _
 `
