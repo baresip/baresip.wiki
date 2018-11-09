@@ -33,6 +33,8 @@ Not Supported: Cygwin,SymbianOS
 - gcc 4.x
 - gcc 5.x
 - gcc 6.x
+- gcc 7.x
+- gcc 8.x
 - clang 3.x
 
 
