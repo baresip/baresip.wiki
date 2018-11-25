@@ -34,8 +34,8 @@ Wishlist and roadmap for Baresip in random order:
 
 * Add support for Reliability of Provisional Responses (RFC 3262)
 
-* Deprecate Speex codec and/or DSP modules ?
-  (The Speex codec has been obsoleted by Opus.)
+* ~~Deprecate Speex codec ?
+  (The Speex codec has been obsoleted by Opus.)~~
 
 * avformat: add support for audio stream, passed to ausrc API
 
