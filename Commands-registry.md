@@ -23,7 +23,7 @@ $
 *      Send DTMF event
 +
 ,
--      Send message to peer
+-      
 .
 /      Reserved for long command prefix
 0      Send DTMF event
@@ -38,15 +38,15 @@ $
 9      Send DTMF event
 :
 ;
-<
-=      Select chat peer
->
+<      Set previous contact
+=      
+>      Set next contact
 ?
 @      Set current call <line>
 A      Audio stream
 B
 C      List contacts
-D
+D      Dial current contact
 E      Cycle video encoder
 F
 G
@@ -55,7 +55,7 @@ I      Send Re-INVITE
 J
 K
 L      Resume previous call
-M
+M      Message current contact
 N
 O
 P
@@ -102,6 +102,6 @@ x      Call hold
 y      Memory status
 z
 {
-|      Dial from contacts
+|      
 }
 ```
