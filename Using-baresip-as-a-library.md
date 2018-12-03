@@ -107,6 +107,7 @@ int main(int argc, char *argv[])
 		ua_stop_all(true);
 
 	ua_close();
+        module_app_unload();
 	conf_close();
 
 	baresip_close();
