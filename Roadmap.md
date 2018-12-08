@@ -58,3 +58,6 @@ Wishlist and roadmap for Baresip in random order:
 * Add webrtc_aec module (https://github.com/alfredh/baresip-android/issues/24#issuecomment-410344813)
 
 * Add support for attended call transfer.
+
+* Add support for audio/video playout with timestamp syncronization (lip sync)
+
