@@ -12,7 +12,7 @@ for audio drivers and video drivers. Some modules implement this API.
 | aubridge     | -   |
 | audiounit    | -   |
 | aufile       | n/a |
-| coreaudio    | -   |
+| coreaudio    | Yes |
 | gst          | n/a |
 | gst1         | n/a |
 | jack         | -   |
