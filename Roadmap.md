@@ -61,3 +61,7 @@ Wishlist and roadmap for Baresip in random order:
 
 * Add support for audio/video playout with timestamp syncronization (lip sync)
 
+* Deprecate Silk audio codec? Silk is now inside Opus codec.
+
+* Rewrite audio pipeline ? Move audio-filters closer to ausrc/auplay. This might be needed to get
+  AEC working properly.
