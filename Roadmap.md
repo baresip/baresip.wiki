@@ -65,3 +65,6 @@ Wishlist and roadmap for Baresip in random order:
 
 * Rewrite audio pipeline ? Move audio-filters closer to ausrc/auplay. This might be needed to get
   AEC working properly.
+
+* Deprecate sdl.so module in favour of sdl2.so ?
+
