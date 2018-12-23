@@ -68,3 +68,5 @@ Wishlist and roadmap for Baresip in random order:
 
 * Deprecate sdl.so module in favour of sdl2.so ?
 
+* Add support Opus Multistream ? Support for multiple audio channels (> 2).
+
