@@ -70,3 +70,5 @@ Wishlist and roadmap for Baresip in random order:
 
 * Add support Opus Multistream ? Support for multiple audio channels (> 2).
 
+* Update all audio drivers with all supported sample formats (at least S16 and Float).
+
