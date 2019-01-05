@@ -43,7 +43,6 @@ underlying library:
 | l16          | S16 | -       | -     |
 | mpa          | S16 | -       | Float |
 | opus         | S16 | -       | Float |
-| silk         | S16 | -       | -     |
 
 
 
