@@ -11,7 +11,7 @@ For more details please check out [README](https://github.com/alfredh/baresip/bl
 ## Features:
 
 * Audio codecs: 
-  - *`AMR`, `BV32`, `Codec2`, `G.711`, `G.722`, `G.722.1`, `G.726`, `GSM`, `iLBC`, `iSAC`, `L16`, `OPUS`, `Silk`, `MPA`*
+  - *`AMR`, `BV32`, `Codec2`, `G.711`, `G.722`, `G.722.1`, `G.726`, `GSM`, `iLBC`, `iSAC`, `L16`, `OPUS`, `MPA`*
 * Video codecs: 
   - *`H.263`, `H.264`, `H.265`, `MPEG4`, `VP8`, `VP9`*
 * Audio drivers: 
