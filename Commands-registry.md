@@ -80,7 +80,7 @@ b      Hang up call (Bye)
 c      Call status
 d      Dial
 e      Cycle audio encoder
-f
+f      Full-screen video
 g
 h      Help menu
 i      SIP debug
