@@ -15,7 +15,7 @@ at any time. Modules in alphabetical order.
 | gst1         | S16 | -       | -     |
 | jack         | S16 | -       | -     |
 | opensles     | S16 | -       | -     |
-| oss          | S16 | -       | -     |
+| oss          | S16 | n/a     | n/a   |
 | portaudio    | S16 | -       | Float |
 | pulse        | S16 | -       | Float |
 | rst          | S16 | S24_3LE | Float |
