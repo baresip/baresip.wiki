@@ -1,14 +1,24 @@
 Wishlist and roadmap for Baresip in random order:
 
+## Audio
+
+## Video
 
 * Add support for libVA video encoding/decoding
+
+## Signaling
 
 * Add support for Websocket-transport for SIP (RFC 7118)
   https://github.com/alfredh/baresip/issues/92
 
+## Various
+
 * Add support for call-logs, CDR (Call Detail Record)
 
 * long term goal: a fully re-entrant libbaresip with no static data
+
+
+
 
 * Private Extensions to the Session Initiation Protocol (SIP) for
   Asserted Identity within Trusted Networks
