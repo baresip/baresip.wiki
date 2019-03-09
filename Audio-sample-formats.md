@@ -19,7 +19,7 @@ at any time. Modules in alphabetical order.
 | portaudio    | S16 | -       | Float |
 | pulse        | S16 | -       | Float |
 | rst          | S16 | S24_3LE | Float |
-| sndio        | S16 | -       | -     |
+| sndio        | S16 | n/a     | n/a   |
 | winwave      | S16 | -       | Float |
 
 
