@@ -6,6 +6,14 @@ Wishlist and roadmap for Baresip in random order:
 
 * Add support for G.729 audio codec (Free License)
 
+* ~~Add webrtc_aec module (https://github.com/alfredh/baresip-android/issues/24#issuecomment-410344813)~~
+
+* ~~Deprecate Silk audio codec? Silk is now inside Opus codec.~~
+
+* Add support Opus Multistream ? Support for multiple audio channels (> 2).
+
+* Update all audio drivers with all supported sample formats (at least S16 and Float).
+
 
 ## Video
 
@@ -22,6 +30,11 @@ Wishlist and roadmap for Baresip in random order:
 
 * Add native Android Camera video source module
 
+* Add support for H.263+ video codec
+
+* Deprecate sdl.so module in favour of sdl2.so ?
+
+* Deprecate and remove v4l.so module (keep only v4l2.so)
 
 
 ## Signaling
@@ -42,6 +55,8 @@ Wishlist and roadmap for Baresip in random order:
 
 * Add support for receiving and processing SIP UPDATE requests (RFC 3311)
 
+* Add support for attended call transfer.
+
 
 ## Various
 
@@ -57,35 +72,12 @@ Wishlist and roadmap for Baresip in random order:
 
 * avformat: add support for audio stream, passed to ausrc API
 
-
-
 * Improve packetloss handling for video and/or add support for FEC/retransmission.
 
 * Add SIP message tracing.
 
-
-
-
-* Add support for H.263+ video codec
-
-* Add webrtc_aec module (https://github.com/alfredh/baresip-android/issues/24#issuecomment-410344813)
-
-* Add support for attended call transfer.
-
 * Add support for audio/video playout with timestamp syncronization (lip sync)
-
-* Deprecate Silk audio codec? Silk is now inside Opus codec.
-
-* Rewrite audio pipeline ? Move audio-filters closer to ausrc/auplay. This might be needed to get
-  AEC working properly.
-
-* Deprecate sdl.so module in favour of sdl2.so ?
-
-* Add support Opus Multistream ? Support for multiple audio channels (> 2).
-
-* Update all audio drivers with all supported sample formats (at least S16 and Float).
 
 * Use timestamps for accurate video playout.
 
-* Deprecate and remove v4l.so module (keep only v4l2.so)
 
