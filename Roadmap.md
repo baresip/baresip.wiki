@@ -80,4 +80,6 @@ Wishlist and roadmap for Baresip in random order:
 
 * Use timestamps for accurate video playout.
 
+* Deprecate old gstreamer (gst) modules ?
+
 
