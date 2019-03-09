@@ -73,3 +73,6 @@ Wishlist and roadmap for Baresip in random order:
 * Update all audio drivers with all supported sample formats (at least S16 and Float).
 
 * Use timestamps for accurate video playout.
+
+* Deprecate and remove v4l.so module (keep only v4l2.so)
+
