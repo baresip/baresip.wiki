@@ -19,7 +19,7 @@
 | OpenBSD 5.7      | http://ports.su/telephony/baresip/baresip    | [Dmitrij D. Czarkoff](http://github.com/czarkoff) |
 | OpenWRT          |  https://github.com/openwrt/telephony        | Jiri Slachta |
 | Solaris 11       |                                              |              |
-| Ubuntu 14.04     |                                              |              |
+| Ubuntu 14.04     |                                              | Mr. Travis   |
 | Ubuntu 15.04     |                                              |              |
 | Ubuntu 16.04 LTS |                                              |              |
 | Ubuntu 17.04 (Zesty) | https://packages.ubuntu.com/zesty/baresip | Debian VoIP team |
@@ -30,7 +30,6 @@ Not Supported: Cygwin,SymbianOS
 
 ### Supported compilers:
 
-- gcc 3.x
 - gcc 4.x
 - gcc 5.x
 - gcc 6.x
