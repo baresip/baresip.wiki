@@ -2,13 +2,7 @@ Wishlist and roadmap for Baresip in random order:
 
 ## Audio
 
-* ~~Add module for AEC (Accoustic Echo Cancellation)~~
-
 * Add support for G.729 audio codec (Free License)
-
-* ~~Add webrtc_aec module (https://github.com/alfredh/baresip-android/issues/24#issuecomment-410344813)~~
-
-* ~~Deprecate Silk audio codec? Silk is now inside Opus codec.~~
 
 * Add support Opus Multistream ? Support for multiple audio channels (> 2).
 
@@ -16,8 +10,6 @@ Wishlist and roadmap for Baresip in random order:
 
 
 ## Video
-
-* Add support for libVA video encoding/decoding
 
 * Add support for video codec passthrough from vidsrc module to core.
   (For example H.264 codec)
@@ -35,6 +27,17 @@ Wishlist and roadmap for Baresip in random order:
 * Deprecate sdl.so module in favour of sdl2.so ?
 
 * Deprecate and remove v4l.so module (keep only v4l2.so)
+
+* Use timestamps for accurate video playout.
+
+
+## Media transport
+
+* Congestion control. candidates:
+  - https://github.com/EricssonResearch/scream
+  - https://tools.ietf.org/html/draft-alvestrand-rtcweb-congestion-03
+
+* Improve packetloss handling for video and/or add support for FEC/retransmission.
 
 
 ## Signaling
@@ -57,6 +60,9 @@ Wishlist and roadmap for Baresip in random order:
 
 * Add support for attended call transfer.
 
+* Add SIP message tracing.
+
+
 
 ## Various
 
@@ -64,21 +70,11 @@ Wishlist and roadmap for Baresip in random order:
 
 * long term goal: a fully re-entrant libbaresip with no static data
 
-* Congestion control. candidates:
-  - https://github.com/EricssonResearch/scream
-  - https://tools.ietf.org/html/draft-alvestrand-rtcweb-congestion-03
-
 * Networking: improve IPv4/IPv6 dualstack handling, handle multiple IPv6 addresses.
 
 * avformat: add support for audio stream, passed to ausrc API
 
-* Improve packetloss handling for video and/or add support for FEC/retransmission.
-
-* Add SIP message tracing.
-
 * Add support for audio/video playout with timestamp syncronization (lip sync)
-
-* Use timestamps for accurate video playout.
 
 * Deprecate old gstreamer (gst) modules ?
 
