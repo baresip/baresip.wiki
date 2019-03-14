@@ -7,7 +7,7 @@ at any time. Modules in alphabetical order.
 | audio driver | S16 | S24_3LE | Float |
 | ------------ | --- | ------- | ----- |
 | alsa         | S16 | S24_3LE | Float |
-| aubridge     | S16 | -       | -     |
+| aubridge     | S16 | S24_3LE | Float |
 | audiounit    | S16 | -       | Float |
 | aufile       | S16 | -       | -     |
 | coreaudio    | S16 | -       | Float |
