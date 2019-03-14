@@ -31,6 +31,13 @@ Wishlist and roadmap for Baresip in random order:
 * Use timestamps for accurate video playout.
 
 
+## Media
+
+* avformat: add support for audio stream, passed to ausrc API
+
+* Add support for audio/video playout with timestamp syncronization (lip sync)
+
+
 ## Media transport
 
 * Congestion control. candidates:
@@ -72,10 +79,8 @@ Wishlist and roadmap for Baresip in random order:
 
 * Networking: improve IPv4/IPv6 dualstack handling, handle multiple IPv6 addresses.
 
-* avformat: add support for audio stream, passed to ausrc API
-
-* Add support for audio/video playout with timestamp syncronization (lip sync)
-
 * Deprecate old gstreamer (gst) modules ?
+
+
 
 
