@@ -18,7 +18,7 @@ Wishlist and roadmap for Baresip in random order:
 
 * Add Video Far End Camera Control (FECC) with RFC 4537 and H.281/H.224
 
-* VideoToolbox HEVC encoder and hwaccel
+* ~~VideoToolbox HEVC encoder and hwaccel~~
 
 * Add native Android Camera video source module
 
@@ -26,7 +26,7 @@ Wishlist and roadmap for Baresip in random order:
 
 * Deprecate sdl.so module in favour of sdl2.so ?
 
-* Deprecate and remove v4l.so module (keep only v4l2.so)
+* ~~Deprecate and remove v4l.so module (keep only v4l2.so)~~
 
 * Use timestamps for accurate video playout.
 
