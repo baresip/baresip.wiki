@@ -37,6 +37,8 @@ Wishlist and roadmap for Baresip in random order:
 
 * Add support for audio/video playout with timestamp syncronization (lip sync)
 
+* Deprecate old gstreamer (gst) audio/video modules ?
+
 
 ## Media transport
 
@@ -79,7 +81,6 @@ Wishlist and roadmap for Baresip in random order:
 
 * Networking: improve IPv4/IPv6 dualstack handling, handle multiple IPv6 addresses.
 
-* Deprecate old gstreamer (gst) modules ?
 
 
 
