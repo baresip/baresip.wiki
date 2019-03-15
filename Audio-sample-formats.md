@@ -13,7 +13,7 @@ at any time. Modules in alphabetical order.
 | coreaudio    | S16 | -       | Float |
 | gst          | S16 | -       | -     |
 | gst1         | S16 | -       | -     |
-| jack         | S16 | -       | -     |
+| jack         | -   | -       | Float |
 | opensles     | S16 | -       | n/a   |
 | oss          | S16 | n/a     | n/a   |
 | portaudio    | S16 | -       | Float |
