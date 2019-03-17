@@ -17,3 +17,14 @@ at any time. Modules in alphabetical order.
 | v4l2_codec     | -       | -       | -       | -       | -    | -    | -    | -     | -      | -      | Opaque |
 | vidbridge      | -       | -       | -       | -       | -    | -    | -    | -     | -      | -      | Opaque |
 | x11grab        | -       | -       | -       | -       | -    | -    | -    | RGB32 | RGB565 | RGB555 |
+
+
+## Video Display modules
+
+| video source   | YUV420P | YUV444P | YUYV422 | UYVY422 | NV12 | NV21 | ARGB | RGB32 | RGB565 | RGB555 | NOTE |
+| -------------- | ------- | ------- | ------- | ------- | ---- | ---- | ---- | ----- | ------ | ------ | ---- |
+| directfb       | YUV420P | -       | -       | -       | -    | -    | -    | -     | -      | -      |
+| fakevideo      | -       | -       | -       | -       | -    | -    | -    | -     | -      | -      | Any
+| omx            | YUV420P | -       | -       | -       | -    | -    | -    | -     | -      | -      |
+| opengl         | YUV420P | -       | -       | -       | -    | -    | -    | RGB32 | -      | -      |
+
