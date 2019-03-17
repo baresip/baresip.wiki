@@ -48,3 +48,12 @@ at any time. Modules in alphabetical order.
 | vp9            | YUV420P | -       | -       | -       | -    | -    | -    | -     | -      | -      |
 
 
+## Video Filter modules
+
+| video filter   | YUV420P | YUV444P | YUYV422 | UYVY422 | NV12 | NV21 | ARGB | RGB32 | RGB565 | RGB555 | NOTE |
+| -------------- | ------- | ------- | ------- | ------- | ---- | ---- | ---- | ----- | ------ | ------ | ---- |
+| selfview       | YUV420P | -       | -       | -       | -    | -    | -    | -     | -      | -      |
+| snapshot       | -       | -       | -       | -       | -    | -    | -    | -     | -      | -      | Any
+| swscale        | YUV420P | YUV444P | -       | -       | NV12 | NV21 | -    | -     | -      | -      |
+| vidinfo        | -       | -       | -       | -       | -    | -    | -    | -     | -      | -      | Any
+
