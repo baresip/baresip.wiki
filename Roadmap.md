@@ -24,7 +24,7 @@ Wishlist and roadmap for Baresip in random order:
 
 * Add support for H.263+ video codec
 
-* Deprecate sdl.so module in favour of sdl2.so ?
+* ~~Deprecate sdl.so module in favour of sdl2.so ?~~
 
 * ~~Deprecate and remove v4l.so module (keep only v4l2.so)~~
 
