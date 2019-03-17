@@ -4,14 +4,14 @@ This table shows the various Video driver modules and which
 pixel formats they support. New pixel formats can be added
 at any time. Modules in alphabetical order.
 
-| video source   | YUV420P | YUV444P | UYVY422 | NV12 | NV21 | ARGB | RGB32 |
-| -------------- | ------- | ------- | ------- | ---- | ---- | ---- | ----- |
-| avcapture      | YUV420P | -       | UYVY422 | NV12 | -    | ARGB |
-| avformat       | YUV420P | YUV444P | -       | NV12 | NV21 | -    |
-| cairo          | -       | -       | -       | -    | -    | -    | RGB32 |
-| dshow          | -       | -       | -       | -    | -    | -    | RGB32 |
-| fakevideo      |
-| qtcapture      |
+| video source   | YUV420P | YUV444P | YUYV422 | UYVY422 | NV12 | NV21 | ARGB | RGB32 |
+| -------------- | ------- | ------- | ------- | ------- | ---- | ---- | ---- | ----- |
+| avcapture      | YUV420P | -       | YUYV422 | UYVY422 | NV12 | -    | ARGB | -     |
+| avformat       | YUV420P | YUV444P | -       | -       | NV12 | NV21 | -    | -     |
+| cairo          | -       | -       | -       | -       | -    | -    | -    | RGB32 |
+| dshow          | -       | -       | -       | -       | -    | -    | -    | RGB32 |
+| fakevideo      | YUV420P | -       | -       | -       | -    | -    | -    | -     |
+| qtcapture      | YUV420P | -       | YUYV422 | UYVY422 | -    | -    | ARGB | -     |
 | rst            |
 | v4l2           |
 | v4l2_codec     |
