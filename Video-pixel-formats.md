@@ -27,4 +27,10 @@ at any time. Modules in alphabetical order.
 | fakevideo      | -       | -       | -       | -       | -    | -    | -    | -     | -      | -      | Any
 | omx            | YUV420P | -       | -       | -       | -    | -    | -    | -     | -      | -      |
 | opengl         | YUV420P | -       | -       | -       | -    | -    | -    | RGB32 | -      | -      |
+| opengles       | -       | -       | -       | -       | -    | -    | -    | -     | RGB565 | -      |
+| sdl2           | YUV420P | -       | -       | -       | NV12 | -    | -    | RGB32 | -      | -      |
+| vidbridge      | -       | -       | -       | -       | -    | -    | -    | -     | -      | -      | Opaque |
+| x11grab        | -       | -       | -       | -       | -    | -    | -    | RGB32 | RGB565 | RGB555 |
+
+
 
