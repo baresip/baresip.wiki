@@ -4,10 +4,10 @@ This table shows the various Video driver modules and which
 pixel formats they support. New pixel formats can be added
 at any time. Modules in alphabetical order.
 
-| video source   | YUV420P |
-| -------------- | ------- |
-| avcapture      | 
-| avformat       |
+| video source   | YUV420P | YUV444P | UYVY422 | NV12 | NV21 | ARGB |
+| -------------- | ------- | ------- | ------- | ---- | ---- | ---- |
+| avcapture      | YUV420P | -       | UYVY422 | NV12 | -    | ARGB |
+| avformat       | YUV420P | YUV444P | -       | NV12 | NV21 | -    |
 | cairo          | 
 | dshow          |
 | fakevideo      |
@@ -17,4 +17,3 @@ at any time. Modules in alphabetical order.
 | v4l2_codec     |
 | vidbridge      |
 | x11grab        |
-
