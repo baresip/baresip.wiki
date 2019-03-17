@@ -15,5 +15,5 @@ at any time. Modules in alphabetical order.
 | rst            | YUV420P | -       | -       | -       | -    | -    | -    | -     | -      | -      |
 | v4l2           | YUV420P | -       | YUYV422 | UYVY422 | NV12 | NV21 | -    | RGB32 | RGB565 | RGB555 |
 | v4l2_codec     | -       | -       | -       | -       | -    | -    | -    | -     | -      | -      | Opaque |
-| vidbridge      |
-| x11grab        |
+| vidbridge      | -       | -       | -       | -       | -    | -    | -    | -     | -      | -      | Opaque |
+| x11grab        | -       | -       | -       | -       | -    | -    | -    | RGB32 | RGB565 | RGB555 |
