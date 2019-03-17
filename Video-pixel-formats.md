@@ -12,7 +12,7 @@ at any time. Modules in alphabetical order.
 | dshow          | -       | -       | -       | -       | -    | -    | -    | RGB32 |
 | fakevideo      | YUV420P | -       | -       | -       | -    | -    | -    | -     |
 | qtcapture      | YUV420P | -       | YUYV422 | UYVY422 | -    | -    | ARGB | -     |
-| rst            |
+| rst            | YUV420P | -       | -       | -       | -    | -    | -    | -     |
 | v4l2           |
 | v4l2_codec     |
 | vidbridge      |
