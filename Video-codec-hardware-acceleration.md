@@ -16,3 +16,23 @@ via the GPU.
 | MPEG4       | libavcodec         | -                                |
 | VP8         | libvpx             | -                                |
 | VP9         | libvpx             | -                                |
+
+
+## H.264
+
+Enable hardware codec with avcodec.so module:
+
+```
+avcodec_h264enc         h264_videotoolbox
+avcodec_h264dec         h264_cuvid
+```
+
+
+## H.265
+
+Enable hardware codec with h265.so module:
+
+```
+h265_encoder            hevc_videotoolbox
+h265_decoder            hevc_cuvid
+```
