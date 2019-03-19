@@ -9,10 +9,9 @@ via the GPU.
 | Video codec | Software           | Hardware                         |
 | ----------- | ------------------ | -------------------------------- |
 | AV1         | via libaom         | -                                |
-| Daala       | libdaala           | -                                |
 | H.263       | libavcodec         | -                                |
-| H.264       | libx264,libavcodec | libavcodec,v4l2_codec,gstreamer  |
-| H.265       | libx265,libavcodec | -                                |
+| H.264       | libavcodec         | libavcodec,v4l2_codec,gstreamer  |
+| H.265       | libavcodec         | libavcodec                       |
 | MPEG4       | libavcodec         | -                                |
 | VP8         | libvpx             | -                                |
 | VP9         | libvpx             | -                                |
