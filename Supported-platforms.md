@@ -45,3 +45,21 @@ Not Supported: Cygwin,SymbianOS
 - OpenSSL version 1.1.0 (supported since version 0.5.0)
 - LibreSSL version 2.x
 - BoringSSL is not supported
+
+
+### Supported version of FFmpeg:
+
+FFmpeg 2.8.15 "Feynman" or later
+
+```
+libavutil      54. 31.100
+libavcodec     56. 60.100
+libavformat    56. 40.101
+libavdevice    56.  4.100
+libavfilter     5. 40.101
+libavresample   2.  1.  0
+libswscale      3.  1.101
+libswresample   1.  2.101
+libpostproc    53.  3.100
+```
+
