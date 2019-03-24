@@ -6,8 +6,6 @@ Wishlist and roadmap for Baresip in random order:
 
 * Add support Opus Multistream ? Support for multiple audio channels (> 2).
 
-* Update all audio drivers with all supported sample formats (at least S16 and Float).
-
 
 ## Video
 
@@ -18,17 +16,11 @@ Wishlist and roadmap for Baresip in random order:
 
 * Add Video Far End Camera Control (FECC) with RFC 4537 and H.281/H.224
 
-* ~~VideoToolbox HEVC encoder and hwaccel~~
+* Use timestamps for accurate video playout.
 
 * Add native Android Camera video source module
 
 * Add support for H.263+ video codec
-
-* ~~Deprecate sdl.so module in favour of sdl2.so ?~~
-
-* ~~Deprecate and remove v4l.so module (keep only v4l2.so)~~
-
-* Use timestamps for accurate video playout.
 
 
 ## Media
