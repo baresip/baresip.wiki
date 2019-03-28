@@ -4,10 +4,12 @@ Wishlist and roadmap for Baresip in random order:
 
 * Add support for G.729 audio codec (Free License)
 
-* Add support Opus Multistream ? Support for multiple audio channels (> 2).
+* ~~~Add support for Opus Multistream. Support for multiple audio channels (> 2).~~~
 
 
 ## Video
+
+* Use timestamps for accurate video playout.
 
 * Add support for video codec passthrough from vidsrc module to core.
   (For example H.264 codec)
@@ -15,8 +17,6 @@ Wishlist and roadmap for Baresip in random order:
 * H.264 packetization mode 1
 
 * Add Video Far End Camera Control (FECC) with RFC 4537 and H.281/H.224
-
-* Use timestamps for accurate video playout.
 
 * Add native Android Camera video source module
 
