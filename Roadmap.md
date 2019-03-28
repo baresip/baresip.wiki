@@ -4,7 +4,7 @@ Wishlist and roadmap for Baresip in random order:
 
 * Add support for G.729 audio codec (Free License)
 
-* ~~~Add support for Opus Multistream. Support for multiple audio channels (> 2).~~~
+* ~Add support for Opus Multistream. Support for multiple audio channels (> 2).~
 
 
 ## Video
