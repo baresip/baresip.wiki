@@ -4,15 +4,10 @@ Wishlist and roadmap for Baresip in random order:
 
 * Add support for G.729 audio codec (Free License)
 
-* ~Add support for Opus Multistream. Support for multiple audio channels (> 2).~
-
 
 ## Video
 
 * Use timestamps for accurate video playout.
-
-* Add support for video codec passthrough from vidsrc module to core.
-  (For example H.264 codec)
 
 * H.264 packetization mode 1
 
@@ -72,7 +67,3 @@ Wishlist and roadmap for Baresip in random order:
 * long term goal: a fully re-entrant libbaresip with no static data
 
 * Networking: improve IPv4/IPv6 dualstack handling, handle multiple IPv6 addresses.
-
-
-
-
