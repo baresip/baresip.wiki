@@ -59,5 +59,5 @@ at any time. Modules in alphabetical order.
 | sndfile      | S16 | -       | Float |
 | speex_aec    | S16 | -       | -     |
 | speex_pp     | S16 | -       | -     |
-| vumeter      | S16 | -       | -     |
+| vumeter      | S16 | -       | Float |
 | webrtc_aec   | -   | -       | Float |
