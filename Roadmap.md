@@ -37,7 +37,7 @@ Wishlist and roadmap for Baresip in random order:
 
 * Improve packetloss handling for video and/or add support for FEC/retransmission.
 
-* Add support for loss-tolerant RTP payload for ISO MPEG-1/2 Layer III Audio (RFC3119) "MPA-ROBUST" (see EBU Tech 3326)
+* Add support for loss-tolerant RTP payload for ISO MPEG-1/2 Layer III Audio (RFC 5219) "MPA-ROBUST" (see EBU Tech 3326)
 
 
 ## Signaling
