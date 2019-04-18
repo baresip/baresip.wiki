@@ -4,7 +4,11 @@ Wishlist and roadmap for Baresip in random order:
 
 * Add support for G.729 audio codec (Free License)
 
-* Add support for MPEG-4 AAC Low Complexity Profile and AAC-LD (EBU Tech 3326)
+* Add support for MPEG-4 AAC Low Complexity Profile and AAC-LD
+https://tech.ebu.ch/docs/tech/tech3326.pdf
+
+* Assign UA-accounts to specific audio devices
+https://github.com/alfredh/baresip/issues/683
 
 
 ## Video
@@ -37,7 +41,9 @@ Wishlist and roadmap for Baresip in random order:
 
 * Improve packetloss handling for video and/or add support for FEC/retransmission.
 
-* Add support for loss-tolerant RTP payload for ISO MPEG-1/2 Layer III Audio (RFC 5219) "MPA-ROBUST" (see EBU Tech 3326)
+* Add support for loss-tolerant RTP payload for ISO MPEG-1/2 Layer III Audio "MPA-ROBUST" (RFC 5219)
+https://tech.ebu.ch/docs/tech/tech3326.pdf
+https://www.rfc-editor.org/rfc/rfc5219.txt
 
 
 ## Signaling
