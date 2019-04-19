@@ -15,8 +15,6 @@ https://github.com/alfredh/baresip/issues/683
 
 * Use timestamps for accurate video playout.
 
-* ~H.264 packetization mode 1~
-
 * Add Video Far End Camera Control (FECC) with RFC 4537 and H.281/H.224
 
 * Add native Android Camera video source module
