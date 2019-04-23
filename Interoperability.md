@@ -45,7 +45,7 @@ If you have used Baresip with a specific endpoint, please add your results to th
 | Endpoint | Version | Calls | Reg | Audio | Video | Sec | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | *Kamailio* | `4.x` | OK | OK |    |  | TLS  |   |
-| *FreeSWITCH* | `latest` | OK | OK | OK | OK | TLS |  |
+| *FreeSWITCH* | `1.8` | OK | OK | OK | OK | TLS |  |
 | *Sip:Wise* C5 | `3.6.x` | OK | OK | OK | OK | TLS |  |
 | *NSN* hiQ | `r14` | OK | OK | G711 |   |   |   |
 | *Genband* CS2k |   | OK | OK | OK |   |   |   |
