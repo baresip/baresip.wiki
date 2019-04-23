@@ -22,7 +22,7 @@ If you have used Baresip with a specific endpoint, please add your results to th
 | Jitsi      | 2.9.5478/Linux| OK    | n/a | OK    | VP8 ok     | SRTP,ZRTP|  |
 | *Linphone* | 3.6.1/Ubuntu  | OK    | -   | OK    |            | -       |  |
 | *Linphone* | iPhone        | OK    | -   | OK    |            | ZRTP    |  |
-| microSIP   | 3.19.14       | OK    | n/a | OK    |            |         |  |
+| microSIP   | 3.19.14       | OK    | n/a | OK    |            |         | Does not support fragmented RTP packets. Does not provide ptime. |
 | Telephone  | 1.2.6 OSX     | OK    | -   | OK    | n/a        |         |  |
 | X-lite OSX | 4.9.8         | OK    | -   | OK    | H.263      | -       |  |
 | Zoiper     | 3.3           | OK    | OK  | OK    | n/a        | SRTP    |  |
@@ -45,10 +45,10 @@ If you have used Baresip with a specific endpoint, please add your results to th
 #### Professional SIP Audio-over-IP Appliances, Apps and Software
 | Endpoint                                           | Version  | Calls | Reg | Audio | Video | Sec | Notes |
 | -------------------------------------------------  | -------- | ----- | --- | ----- | ----- | --- | ----- |
-| Orban Opticodec 7600                               | 5.11.115 | OK    | n/a | OK*   | n/a   |     |       |
-| AVT MAGIC ACip3                                    | 1.911    | OK    | n/a | OK*   | n/a   |     |       |
-| Technica Del Arte LUCI® Studio 4                   | 4.6.22   | OK    | n/a | OK*   | n/a   |     |       |
-| Technica Del Arte ARD muPRO App (LUCI® Live) (iOS) | v2.0.4   | OK    | n/a | OK*   | n/a   |     |       |
+| Orban Opticodec 7600                               | 5.11.115 | OK    | n/a | OK*   | n/a   |     | Does not support fragmented RTP packets. Fixed ptime=4 |
+| AVT MAGIC ACip3                                    | 1.911    | OK    | n/a | OK*   | n/a   |     | Does not support fragmented RTP packets. Does not provide ptime. |
+| Technica Del Arte LUCI® Studio 4                   | 4.6.22   | OK    | n/a | OK*   | n/a   |     | Does not support fragmented RTP packets. Does not provide ptime. |
+| Technica Del Arte ARD muPRO App (LUCI® Live) (iOS) | v2.0.4   | OK    | n/a | OK*   | n/a   |     | Does not support fragmented RTP packets. Does not provide ptime. |
 
 * See detailed Codec interoperability table
 ----
