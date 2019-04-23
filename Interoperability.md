@@ -41,6 +41,17 @@ If you have used Baresip with a specific endpoint, please add your results to th
 | *Cisco C90*   |?         | OK | -  | OK | H.264                   |     |           |
 ----
 
+#### Professional SIP Audio-over-IP Appliances, Apps and Software
+| Endpoint                                            | Version  | Calls | Reg | Audio | Video | Sec | Notes |
+| --------------------------------------------------- | -------- | ----- | --- | ----- | ----- | --- | ----- |
+| *Orban Opticodec 7600*                              | 5.11.115 | OK    | n/a | OK*   | n/a   |     |       |
+| *AVT MAGIC ACip3*                                   | 1.911    | OK    | n/a | OK*   | n/a   |     |       |
+| *Technica Del Arte LUCI Studio 4*                   | 4.6.22   | OK    | n/a | OK*   | n/a   |     |       |
+| *Technica Del Arte ARD muPRO App (LUCI Live) (iOS)* | v2.0.4   | OK    | n/a | OK*   | n/a   |     |       |
+
+* See detailed Codec interoperability table
+----
+
 #### SIP Soft-Switches / Proxies / B2BUA
 | Endpoint | Version | Calls | Reg | Audio | Video | Sec | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
