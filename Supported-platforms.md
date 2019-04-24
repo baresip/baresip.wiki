@@ -40,9 +40,10 @@ Not Supported: Cygwin,SymbianOS
 
 ### Supported versions of OpenSSL:
 
-- OpenSSL version 1.0.1
+- OpenSSL version 1.0.1 (Not supported)
 - OpenSSL version 1.0.2
-- OpenSSL version 1.1.0 (supported since version 0.5.0)
+- OpenSSL version 1.1.0
+- OpenSSL version 1.1.1
 - LibreSSL version 2.x
 - BoringSSL is not supported
 
