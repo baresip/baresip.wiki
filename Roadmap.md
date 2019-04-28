@@ -4,6 +4,9 @@ Wishlist and roadmap for Baresip in random order:
 
 * Add support for G.729 audio codec (Free License)
 
+* Add support for MPA Layer III encoding (libmp3lame ?)
+https://github.com/alfredh/baresip/issues/699
+
 * Add support for MPEG-4 AAC Low Complexity Profile and AAC-LD
 https://tech.ebu.ch/docs/tech/tech3326.pdf
 
