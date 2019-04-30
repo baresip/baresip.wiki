@@ -13,6 +13,8 @@ https://tech.ebu.ch/docs/tech/tech3326.pdf
 * Assign UA-accounts to specific audio devices
 https://github.com/alfredh/baresip/issues/683
 
+* Remove iLBC audio codec ? Is it used by anyone ?
+
 
 ## Video
 
