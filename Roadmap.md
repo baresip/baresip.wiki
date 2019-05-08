@@ -15,6 +15,8 @@ https://github.com/alfredh/baresip/issues/683
 
 * Remove iLBC audio codec ? Is it used by anyone ?
 
+* Dynamically adjust sending ptime to fit RTP packets
+  into max_payload_size (a bit less than MTU).
 
 ## Video
 
