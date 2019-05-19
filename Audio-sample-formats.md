@@ -60,4 +60,4 @@ at any time. Modules in alphabetical order.
 | speex_aec    | S16 | -       | -     |
 | speex_pp     | S16 | -       | -     |
 | vumeter      | S16 | -       | Float |
-| webrtc_aec   | -   | -       | Float |
+| webrtc_aec   | S16 | -       | Float |
