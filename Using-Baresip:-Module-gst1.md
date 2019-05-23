@@ -1,4 +1,4 @@
-## GST
+## GST1
 The module 'gst1' is using the Gstreamer framework to play external media and provide this as an internal audio source.
 
 ### Build Module:
