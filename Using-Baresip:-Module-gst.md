@@ -1,19 +1,18 @@
 ## GST
-The module 'gst' is using the Gstreamer framework to play external media and provide this as an internal audio source.
+The module 'gst1' is using the Gstreamer framework to play external media and provide this as an internal audio source.
 
 ### Build Module:
 Install the required packages:
 
 ```
-sudo apt-get install gstreamer0.10-alsa gstreamer0.10-plugins-base gstreamer0.10-plugins-good gstreamer0.10-tools gstreamer0.10-x libgstreamer-plugins-base0.10-0 libgstreamer-plugins-base0.10-dev libgstreamer0.10-0 libgstreamer0.10-dev
+sudo apt-get install gstreamer1.0-alsa gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-tools gstreamer1.0-x libgstreamer-plugins-base1.0-0 libgstreamer-plugins-base1.0-dev libgstreamer1.0-0 libgstreamer1.0-dev
 ```
 
 #### Compile Baresip
 ```
 # make && make install
-  CC [M]  build-x86_64/modules/gst/gst.o
-  CC [M]  build-x86_64/modules/gst/dump.o
-  LD [M]  gst.so
+  CC [M]  build-x86_64/modules/gst1/gst.o
+  LD [M]  gst1.so
 
 ...
 ```
@@ -23,7 +22,7 @@ sudo apt-get install gstreamer0.10-alsa gstreamer0.10-plugins-base gstreamer0.10
 To enable the module, uncomment the following line in _˜/.baresip/config_
 
 ```
-module			gst.so
+module			gst1.so
 ```
 
 ### Usage
