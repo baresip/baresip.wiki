@@ -181,19 +181,19 @@ All 1 useragent registered successfully! (10520 ms)
  ENTER  | Accept incoming call
  ESC    | Hangup call
  SPACE  | Toggle UAs
- - ..   | Send MESSAGE to peer
- / ..   | Dial from contacts
- = ..   | Select chat peer
+ -      | Send MESSAGE to peer
+ /      | Dial from contacts
+ =      | Select chat peer
  A      | Stop audio-loop
  C      | List contacts
  D      | Accept incoming call
  M      | Main loop debug
- R ..   | Create User-Agent
+ R      | Create User-Agent
  V      | Stop video-loop
  a      | Start audio-loop
  b      | Hangup call
  c      | Call status
- d ..   | Dial
+ d      | Dial
  g      | Print configuration
  h      | Help menu
  i      | SIP debug
