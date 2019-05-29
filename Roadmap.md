@@ -13,8 +13,6 @@ https://tech.ebu.ch/docs/tech/tech3326.pdf
 * Assign UA-accounts to specific audio devices
 https://github.com/alfredh/baresip/issues/683
 
-* Remove iLBC audio codec ? Is it used by anyone ?
-
 * Dynamically adjust sending ptime to fit RTP packets
   into max_payload_size (a bit less than MTU).
 
