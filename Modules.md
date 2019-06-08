@@ -1,0 +1,94 @@
+
+
+| Module        | Description                                        | Maintainer |
+| ------------- | -------------------------------------------------- | ---------- |
+| account       | Account loader | |
+| alsa          | ALSA audio driver | |
+| amr           | Adaptive Multi-Rate (AMR) audio codec | |
+| aubridge      | Audio bridge module | |
+| audiounit     | AudioUnit audio driver for MacOSX/iOS | |
+| aufile        | Audio module for using a WAV-file as audio input | |
+| auloop        | Audio-loop test module | |
+| avahi         | Avahi Zeroconf Module | |
+| avcapture     | Video source using iOS AVFoundation video capture | |
+| avcodec       | Video codec using FFmpeg/libav libavcodec | |
+| avformat      | Video source using FFmpeg/libav libavformat | |
+| b2bua         | Back-to-Back User-Agent (B2BUA) module | |
+| bv32          | BroadVoice32 audio codec | |
+| cairo         | Cairo video source | |
+| codec2        | Codec2 low bit rate speech codec | |
+| cons          | UDP/TCP console UI driver | |
+| contact       | Contacts module | |
+| coreaudio     | Apple macOS Coreaudio driver | |
+| ctrl_tcp      | TCP control interface using JSON payload | |
+| debug_cmd     | Debug commands | |
+| directfb      | DirectFB video display module | |
+| dshow         | Windows DirectShow video source | |
+| dtls_srtp     | DTLS-SRTP end-to-end encryption | |
+| echo          | Echo server module | |
+| evdev         | Linux input driver | |
+| fakevideo     | Fake video input/output driver | |
+| g711          | G.711 audio codec | |
+| g722          | G.722 audio codec | |
+| g7221         | G.722.1 audio codec | |
+| g726          | G.726 audio codec | |
+| gsm           | GSM audio codec | |
+| gst1          | Gstreamer 1.0 audio source | |
+| gst_video1    | Gstreamer 1.0 video codec | |
+| gtk           | GTK+ 2.0 UI | |
+| gzrtp         | ZRTP module using GNU ZRTP C++ library | |
+| h265          | H.265 video codec | |
+| httpd         | HTTP webserver UI-module | |
+| ice           | ICE protocol for NAT Traversal | |
+| ilbc          | iLBC audio codec | |
+| isac          | iSAC audio codec | |
+| jack          | JACK Audio Connection Kit audio-driver | |
+| l16           | L16 audio codec | |
+| menu          | Interactive menu | |
+| mpa           | MPA Speech and Audio Codec | |
+| mqtt          | MQTT (Message Queue Telemetry Transport) module | |
+| mwi           | Message Waiting Indication | |
+| natpmp        | NAT Port Mapping Protocol (NAT-PMP) module | |
+| omx           | OpenMAX IL video display module | |
+| opengl        | OpenGL video output | |
+| opengles      | OpenGLES video output | |
+| opensles      | OpenSLES audio driver | |
+| opus          | OPUS Interactive audio codec | |
+| oss           | Open Sound System (OSS) audio driver | |
+| pcp           | Port Control Protocol (PCP) module | |
+| plc           | Packet Loss Concealment (PLC) using spandsp | |
+| portaudio     | Portaudio driver | |
+| pulse         | Pulseaudio driver | |
+| presence      | Presence module | |
+| qtcapture     | Apple QTCapture video source driver | |
+| rtcpsummary   | RTCP summary module | |
+| rst           | Radio streamer using mpg123 | |
+| sdl2          | Simple DirectMedia Layer v2 (SDL2) video output driver | |
+| selfview      | Video selfview module | |
+| snapshot      | Save video-stream as PNG images | |
+| sndfile       | Audio dumper using libsndfile | |
+| sndio         | Audio driver for OpenBSD | |
+| speex_aec     | Acoustic Echo Cancellation (AEC) using libspeexdsp | |
+| speex_pp      | Audio pre-processor using libspeexdsp | |
+| srtp          | Secure RTP encryption (SDES) using libre SRTP-stack | |
+| stdio         | Standard input/output UI driver | |
+| stun          | Session Traversal Utilities for NAT (STUN) module | |
+| swscale       | Video scaling using libswscale | |
+| syslog        | Syslog module | |
+| turn          | Obtaining Relay Addresses from STUN (TURN) module | |
+| uuid          | UUID generator and loader | |
+| v4l2          | Video4Linux2 video source | |
+| v4l2_codec    | Video4Linux2 video codec module (H264 hardware encoding) | |
+| vidbridge     | Video bridge module | |
+| vidinfo       | Video info overlay module | |
+| vidloop       | Video-loop test module | |
+| vp8           | VP8 video codec | |
+| vp9           | VP9 video codec | |
+| vumeter       | Display audio levels in console | |
+| webrtc_aec    | Acoustic Echo Cancellation (AEC) using WebRTC SDK | |
+| wincons       | Console input driver for Windows | |
+| winwave       | Audio driver for Windows | |
+| x11           | X11 video output driver | |
+| x11grab       | X11 grabber video source | |
+| zrtp          | ZRTP media encryption module | |
+
