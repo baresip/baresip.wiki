@@ -1,4 +1,5 @@
-List of all baresip modules with description and maintainer.
+List of all baresip modules with description and maintainer,
+in alphabetical order.
 
 If you want to maintain a module please add your name to the Maintainer section.
 Modules without a maintainer name is maintained by @alfredh.
