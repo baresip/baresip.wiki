@@ -35,7 +35,7 @@ https://github.com/alfredh/baresip/issues/683
 
 * Add support for audio/video playout with timestamp syncronization (lip sync)
 
-* Deprecate old gstreamer (gst) audio/video modules ?
+* ~~Deprecate old gstreamer (gst) audio/video modules~~
 
 
 ## Media transport
