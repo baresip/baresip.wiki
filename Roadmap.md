@@ -18,6 +18,9 @@ https://github.com/alfredh/baresip/issues/683
 
 * Support OPUS inband FEC
 
+* Deprecate speex_aec module (it is broken) ?
+
+
 ## Video
 
 * Use timestamps for accurate video playout.
@@ -34,8 +37,6 @@ https://github.com/alfredh/baresip/issues/683
 * avformat: add support for audio stream, passed to ausrc API
 
 * Add support for audio/video playout with timestamp syncronization (lip sync)
-
-* ~~Deprecate old gstreamer (gst) audio/video modules~~
 
 
 ## Media transport
