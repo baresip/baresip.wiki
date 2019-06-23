@@ -25,7 +25,7 @@ Modules without a maintainer name is maintained by @alfredh.
 | cons          | UDP/TCP console UI driver | |
 | contact       | Contacts module | |
 | coreaudio     | Apple macOS Coreaudio driver | |
-| ctrl_tcp      | TCP control interface using JSON payload | |
+| ctrl_tcp      | TCP control interface using JSON payload | [José Luis Millán](https://github.com/jmillan/)|
 | debug_cmd     | Debug commands | |
 | directfb      | DirectFB video display module | |
 | dshow         | Windows DirectShow video source | |
