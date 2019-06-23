@@ -83,3 +83,8 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 * long term goal: a fully re-entrant libbaresip with no static data
 
 * Networking: improve IPv4/IPv6 dualstack handling, handle multiple IPv6 addresses.
+
+
+## WebRTC Protocols
+
+* Bundle (https://tools.ietf.org/html/draft-ietf-mmusic-sdp-bundle-negotiation-54)
