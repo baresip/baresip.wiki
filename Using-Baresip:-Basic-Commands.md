@@ -153,11 +153,11 @@ sip:baresip@domain.com: Call with sip:user@domain.com terminated (duration: 20 s
 
 ----
 
-| R | 
+| /uanew | 
 | --- | 
   
 #### REGISTER UA: 
-``R sip:user:password@sip.domain.ext``
+``/uanew sip:user:password@sip.domain.ext``
 
 ```
 Creating UA for sip:user:password@sip.domain.ext ...
