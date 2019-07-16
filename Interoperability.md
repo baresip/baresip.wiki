@@ -76,6 +76,15 @@ If you have used Baresip with a specific endpoint, please add your results to th
 
 ----
 
+#### WebRTC endpoints
+| Endpoint | Version       | Calls | Audio | Video | Sec       | Notes       |
+| -------- | ------------- | ----- | ----- | ----- | --------- | ----------- |
+| Chrome   | 75.0.3770.100 | OK    | Opus  | VP8   | DTLS-SRTP | JsSIP 3.3.6 |
+| Firefox  | 68.0          | OK    | Opus  | VP8   | DTLS-SRTP | JsSIP 3.3.6 |
+
+
+----
+
 #### Routers and gateways
 | Model               | Version | SIP | NATPMP | PCP |
 | ------------------- | ------- | --- | ------ | --- |
