@@ -8,10 +8,9 @@
 | Android 5.0+     | https://github.com/alfredh/baresip-android   | Alfred       |
 | Arch Linux       | https://aur.archlinux.org/packages/baresip/  | [Dmitrij D. Czarkoff](http://github.com/czarkoff) |
 | CentOS 7.0       |                                              |              |
-| Debian 7.0 (Wheezy) | http://www.creytiv.com/pub/bin/debian/wheezy/ | Alfred      |
 | Debian 8.0 (Jessie) | http://www.creytiv.com/pub/bin/debian/jessie/ | Alfred      |
 | Debian 9.0 (Stretch)| https://packages.debian.org/stretch/baresip   | Debian VoIP team |
-| Debian Testing   | https://packages.debian.org/testing/baresip  | Debian VoIP team |
+| Debian 10.0 (Buster)| https://packages.debian.org/buster/baresip  | Debian VoIP team |
 | FreeBSD 10.1     | http://www.freshports.org/audio/baresip/     |              |
 | iOS              | https://github.com/alfredh/baresip-ios       | Alfred       |
 | Mac OS X         | brew install baresip or port install baresip | Alfred       |
