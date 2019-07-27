@@ -21,7 +21,7 @@ If you have used Baresip with a specific endpoint, please add your results to th
 | Jitsi      | 2.4/Mac       | OK    | n/a | OK    | Opus+H.264 | n/a     |  |
 | Jitsi      | 2.9.5478/Linux| OK    | n/a | OK    | VP8 ok     | SRTP,ZRTP|  |
 | *Linphone* | 3.6.1/Ubuntu  | OK    | -   | OK    |            | -       |  |
-| *Linphone* | iPhone        | OK    | -   | OK    |            | ZRTP    |  |
+| *Linphone* | iPhone 4.1    | OK    | -   | OK    | H.265      | ZRTP    |  |
 | microSIP   | 3.19.14       | OK    | n/a | OK    |            |         | Does not support fragmented RTP packets. Does not provide ptime. |
 | Telephone  | 1.2.6 OSX     | OK    | -   | OK    | n/a        |         |  |
 | X-lite OSX | 4.9.8         | OK    | -   | OK    | H.263      | -       |  |
