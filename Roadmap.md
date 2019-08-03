@@ -51,6 +51,9 @@ https://github.com/alfredh/baresip/issues/683
 https://tech.ebu.ch/docs/tech/tech3326.pdf
 https://www.rfc-editor.org/rfc/rfc5219.txt
 
+* Add support for tunneling of RTP/UDP over TURN over TCP/TLS.
+  (UDP transport from TURN Server to Peer).
+
 
 ## Signaling
 
