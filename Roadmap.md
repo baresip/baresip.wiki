@@ -16,9 +16,9 @@ https://github.com/alfredh/baresip/issues/683
 * Dynamically adjust sending ptime to fit RTP packets
   into max_payload_size (a bit less than MTU).
 
-* ~~~Support OPUS inband FEC~~~
+* ~~Support OPUS inband FEC~~
 
-* Deprecate speex_aec module (it is broken) ?
+* ~~Deprecate speex_aec module (it is broken) ?~~
 
 
 ## Video
