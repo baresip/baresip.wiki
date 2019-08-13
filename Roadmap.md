@@ -31,6 +31,8 @@ https://github.com/alfredh/baresip/issues/683
 
 * Add support for H.263+ video codec
 
+* Merge avcodec.so and h265.so modules into one module
+
 
 ## Media
 
