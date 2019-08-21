@@ -41,6 +41,8 @@ https://github.com/alfredh/baresip/issues/683
 
 * Rename module sdl2.so -> sdl.so
 
+* Deprecate and/or remove support for BFCP.
+
 
 
 ## Media
