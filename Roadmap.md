@@ -20,6 +20,12 @@ https://github.com/alfredh/baresip/issues/683
 
 * ~~Deprecate speex_aec module (it is broken) ?~~
 
+* Deprecate BV32 codec
+
+* Add audio_bitrate config parameter
+
+* Rename module gst1.so to gst.so
+
 
 ## Video
 
@@ -32,6 +38,9 @@ https://github.com/alfredh/baresip/issues/683
 * Add support for H.263+ video codec
 
 * Merge avcodec.so and h265.so modules into one module
+
+* Rename module sdl2.so -> sdl.so
+
 
 
 ## Media
