@@ -96,7 +96,7 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 
 * Add support for call-logs, CDR (Call Detail Record)
 
-* long term goal: a fully re-entrant libbaresip with no static data
+* ~~long term goal: a fully re-entrant libbaresip with no static data~~
 
 * Networking: improve IPv4/IPv6 dualstack handling, handle multiple IPv6 addresses.
 
