@@ -16,15 +16,11 @@ https://github.com/alfredh/baresip/issues/683
 * Dynamically adjust sending ptime to fit RTP packets
   into max_payload_size (a bit less than MTU).
 
-* ~~Support OPUS inband FEC~~
-
-* ~~Deprecate speex_aec module (it is broken) ?~~
-
 * Deprecate BV32 codec
 
 * Add audio_bitrate config parameter
 
-* Rename module gst1.so to gst.so
+* ~~Rename module gst1.so to gst.so~~
 
 
 ## Video
