@@ -16,11 +16,7 @@ https://github.com/alfredh/baresip/issues/683
 * Dynamically adjust sending ptime to fit RTP packets
   into max_payload_size (a bit less than MTU).
 
-* Deprecate BV32 codec
-
-* Add audio_bitrate config parameter
-
-* ~~Rename module gst1.so to gst.so~~
+* Deprecate BV32 codec [?]
 
 
 ## Video
@@ -37,7 +33,7 @@ https://github.com/alfredh/baresip/issues/683
 
 * Rename module sdl2.so -> sdl.so
 
-* Deprecate and/or remove support for BFCP.
+* ~~Deprecate and/or remove support for BFCP.~~
 
 
 
