@@ -31,9 +31,7 @@ https://github.com/alfredh/baresip/issues/683
 
 * Merge avcodec.so and h265.so modules into one module
 
-* Rename module sdl2.so -> sdl.so
-
-* ~~Deprecate and/or remove support for BFCP.~~
+* ~~Rename module sdl2.so -> sdl.so~~
 
 
 
@@ -87,8 +85,6 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 ## Various
 
 * Add support for call-logs, CDR (Call Detail Record)
-
-* ~~long term goal: a fully re-entrant libbaresip with no static data~~
 
 * Networking: improve IPv4/IPv6 dualstack handling, handle multiple IPv6 addresses.
 
