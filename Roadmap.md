@@ -31,13 +31,9 @@ https://github.com/alfredh/baresip/issues/683
 
 * Merge avcodec.so and h265.so modules into one module
 
-* ~~Rename module sdl2.so -> sdl.so~~
-
 
 
 ## Media
-
-* avformat: add support for audio stream, passed to ausrc API
 
 * Add support for audio/video playout with timestamp syncronization (lip sync)
 
@@ -47,6 +43,7 @@ https://github.com/alfredh/baresip/issues/683
 * Congestion control. candidates:
   - https://github.com/EricssonResearch/scream
   - https://tools.ietf.org/html/draft-alvestrand-rtcweb-congestion-03
+  - https://tools.ietf.org/html/draft-ietf-rmcat-nada-13
 
 * Improve packetloss handling for video and/or add support for FEC/retransmission.
 
