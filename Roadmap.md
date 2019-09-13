@@ -87,6 +87,12 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 
 * Support mosquitto (MQTT) protocol over TLS
 
+* Support for intercom/paging (https://tools.ietf.org/html/rfc5373)
+  auto answer call when:
+  ";intercom=true" is added to the INVITE
+  "Call-Info: <sip:xxx.xxx.xxx.xxx>;answer-after=0" SIP header is added.
+  
+
 ## WebRTC Protocols
 
 * Bundle (https://tools.ietf.org/html/draft-ietf-mmusic-sdp-bundle-negotiation-54)
