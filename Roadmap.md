@@ -29,7 +29,7 @@ https://github.com/alfredh/baresip/issues/683
 
 * Merge avcodec.so and h265.so modules into one module
 
-
+* Video recording using video filter with hardware encoding
 
 ## Media
 
