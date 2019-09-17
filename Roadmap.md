@@ -4,13 +4,13 @@ Wishlist and roadmap for Baresip in random order:
 
 * Add support for G.729 audio codec (Free License)
 
-* Add support for MPA Layer III encoding (libmp3lame ?)
+* ~~Add support for MPA Layer III encoding (libmp3lame ?)~~
 https://github.com/alfredh/baresip/issues/699
 
 * Add support for MPEG-4 AAC Low Complexity Profile and AAC-LD
 https://tech.ebu.ch/docs/tech/tech3326.pdf
 
-* Assign UA-accounts to specific audio devices
+* ~~Assign UA-accounts to specific audio devices~~
 https://github.com/alfredh/baresip/issues/683
 
 * Dynamically adjust sending ptime to fit RTP packets
@@ -27,7 +27,7 @@ https://github.com/alfredh/baresip/issues/683
 
 * Add support for H.263+ video codec
 
-* Merge avcodec.so and h265.so modules into one module
+* ~~Merge avcodec.so and h265.so modules into one module~~
 
 * Video recording using video filter with hardware encoding
 
