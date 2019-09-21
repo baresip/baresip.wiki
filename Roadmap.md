@@ -7,19 +7,17 @@ Wishlist and roadmap for Baresip in random order:
 * Add support for MPEG-4 AAC Low Complexity Profile and AAC-LD
 https://tech.ebu.ch/docs/tech/tech3326.pdf
 
-* Dynamically adjust sending ptime to fit RTP packets
-  into max_payload_size (a bit less than MTU).
+* Add support for setting ptime per audio-codecs.
 
 
 ## Video
-
-* Use timestamps for accurate video playout.
 
 * Add native Android Camera video source module
 
 * Add support for H.263+ video codec
 
 * Video recording using video filter with hardware encoding
+
 
 ## Media
 
