@@ -14,11 +14,6 @@ The pulse module is an audio driver using the Linux Pulseaudio
 subsystem. The pulseaudio backend can be configured to enable AEC.
 Ref: https://github.com/alfredh/baresip/wiki/Using-PulseAudio:-module-echo-cancel
 
-## speex_aec module
-
-This module is using the libspeex AEC. Unfortunately it is not
-working properly, and will most likely be deprecated at any time.
-
 
 ## webrtc_aec module
 
