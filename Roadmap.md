@@ -7,7 +7,8 @@ Wishlist and roadmap for Baresip in random order:
 * Add support for MPEG-4 AAC Low Complexity Profile and AAC-LD
 https://tech.ebu.ch/docs/tech/tech3326.pdf
 
-* Add support for setting ptime per audio-codecs.
+* Add support for setting ptime per audio-codecs, similar to Asterisk:
+  https://wiki.asterisk.org/wiki/display/AST/RTP+Packetization
 
 
 ## Video
