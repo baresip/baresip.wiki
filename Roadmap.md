@@ -4,14 +4,8 @@ Wishlist and roadmap for Baresip in random order:
 
 * Add support for G.729 audio codec (Free License)
 
-* ~~Add support for MPA Layer III encoding (libmp3lame ?)~~
-https://github.com/alfredh/baresip/issues/699
-
 * Add support for MPEG-4 AAC Low Complexity Profile and AAC-LD
 https://tech.ebu.ch/docs/tech/tech3326.pdf
-
-* ~~Assign UA-accounts to specific audio devices~~
-https://github.com/alfredh/baresip/issues/683
 
 * Dynamically adjust sending ptime to fit RTP packets
   into max_payload_size (a bit less than MTU).
@@ -21,13 +15,9 @@ https://github.com/alfredh/baresip/issues/683
 
 * Use timestamps for accurate video playout.
 
-* Add Video Far End Camera Control (FECC) with RFC 4537 and H.281/H.224
-
 * Add native Android Camera video source module
 
 * Add support for H.263+ video codec
-
-* ~~Merge avcodec.so and h265.so modules into one module~~
 
 * Video recording using video filter with hardware encoding
 
@@ -73,7 +63,7 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 
 * Add support for attended call transfer.
 
-* Add SIP message tracing.
+* ~~Add SIP message tracing.~~
 
 
 
