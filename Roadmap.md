@@ -4,7 +4,7 @@ Wishlist and roadmap for Baresip in random order:
 
 * Add support for G.729 audio codec (Free License)
 
-* Add support for MPEG-4 AAC Low Complexity Profile and AAC-LD
+* ~~Add support for MPEG-4 AAC Low Complexity Profile and AAC-LD~~
 https://tech.ebu.ch/docs/tech/tech3326.pdf
 
 * Add support for setting ptime per audio-codecs, similar to Asterisk:
