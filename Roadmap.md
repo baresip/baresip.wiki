@@ -19,10 +19,11 @@ https://tech.ebu.ch/docs/tech/tech3326.pdf
 
 * Video recording using video filter with hardware encoding
 
+* Configurable text overlay video filter on the video stream to display caller-id, date/time, video stats etc
 
 ## Media
 
-* Add support for audio/video playout with timestamp syncronization (lip sync)
+* Add support for audio/video playout with timestamp synchronization (lip sync)
 
 
 ## Media transport
