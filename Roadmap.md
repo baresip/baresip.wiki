@@ -7,9 +7,10 @@ Wishlist and roadmap for Baresip in random order:
 * ~~Add support for MPEG-4 AAC Low Complexity Profile and AAC-LD~~
 https://tech.ebu.ch/docs/tech/tech3326.pdf
 
+* Support MPA Layer II **and** Layer III
+
 * Add support for setting ptime per audio-codecs, similar to Asterisk:
   https://wiki.asterisk.org/wiki/display/AST/RTP+Packetization
-
 
 ## Video
 
@@ -25,6 +26,8 @@ https://tech.ebu.ch/docs/tech/tech3326.pdf
 
 * Add support for audio/video playout with timestamp synchronization (lip sync)
 
+* Always try to mirror the dynamic RX fmtp settings for TX encoding (and fmtp signalisation) as callee
+and only read the settings from local config when calling another party
 
 ## Media transport
 
