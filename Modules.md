@@ -40,7 +40,7 @@ Modules without a maintainer name is maintained by @alfredh.
 | gsm           | GSM audio codec | |
 | gst1          | Gstreamer 1.0 audio source | |
 | gst_video1    | Gstreamer 1.0 video codec | |
-| gtk           | GTK+ 2.0 UI | |
+| gtk           | GTK+ 2.0 UI | Unmaintained |
 | gzrtp         | ZRTP module using GNU ZRTP C++ library | |
 | h265          | H.265 video codec | |
 | httpd         | HTTP webserver UI-module | |
