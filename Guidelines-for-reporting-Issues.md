@@ -1,0 +1,38 @@
+Guidelines for reporting issues.
+
+## Defects
+
+Defects should be reported to the github Issues tracker.
+Important information to include:
+
+- Version information
+- A good description of the defect
+- Logs
+- Trace of network traffic (Wireshark/ngrep)
+
+
+## Feature requests
+
+Feature requests should be added to the Roadmap document
+in the Wiki, preferably also add your name to the item:
+
+https://github.com/alfredh/baresip/wiki/Roadmap
+
+You can also send feature requests to the re-devel
+mailinglist.
+
+
+## Questions and discussions
+
+Please use the re-devel mailing list for questions
+and discussions:
+
+http://lists.creytiv.com/mailman/listinfo/re-devel
+
+
+## Pull Requests
+
+Any pull request is welcome. If you have new ideas
+it is sometimes better to just implement the code
+and send a Pull Request, which can be used to
+discuss the feature.
