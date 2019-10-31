@@ -76,6 +76,8 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 
 * Networking: improve IPv4/IPv6 dualstack handling, handle multiple IPv6 addresses.
 
+* Networking: add multicast listener capability
+
 * Support mosquitto (MQTT) protocol over TLS
 
 * Intercom/paging support 
