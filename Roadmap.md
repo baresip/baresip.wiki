@@ -4,13 +4,16 @@ Wishlist and roadmap for Baresip in random order:
 
 * Add support for G.729 audio codec (Free License)
 
-* ~~Add support for MPEG-4 AAC Low Complexity Profile and AAC-LD~~
-https://tech.ebu.ch/docs/tech/tech3326.pdf
+* Add support for MPEG-4 AAC "mpeg4-generic" / "aac-hbr" (RFC 3640)
+  https://tech.ebu.ch/docs/tech/tech3326.pdf
 
-* Support MPA Layer II **and** Layer III
+* Support MPA Layer II **and** Layer III **and** optional MPEG-2 AAC ADTS as "Layer 4"
 
 * Add support for setting ptime per audio-codecs, similar to Asterisk:
   https://wiki.asterisk.org/wiki/display/AST/RTP+Packetization
+
+* Add support for apt-X and Enhanced apt-X (RFC 7310) by libavcodec or libopenaptx
+
 
 ## Video
 
