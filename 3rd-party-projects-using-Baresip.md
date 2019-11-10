@@ -4,6 +4,9 @@ Other projects using Baresip:
 - Baresip SIP Client for Android:
   https://github.com/juha-h/baresip-studio
 
+- esp32 SIP phone
+  https://github.com/mrxa13/esp32-baresip
+
 - ewindow:
   http://ewindow.org/
 
