@@ -1,4 +1,6 @@
-Wishlist and roadmap for Baresip in random order:
+Wishlist and roadmap for Baresip in random order.
+You are welcome to add entries, please add your name next to it [My name]
+
 
 ## Audio
 
@@ -24,6 +26,7 @@ Wishlist and roadmap for Baresip in random order:
 * Video recording using video filter with hardware encoding
 
 * Configurable text overlay video filter on the video stream to display caller-id, date/time, video stats etc
+  (should be implemented in vidinfo.so)
 
 ## Media
 
@@ -68,8 +71,6 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 * Add support for receiving and processing SIP UPDATE requests (RFC 3311)
 
 * Add support for attended call transfer.
-
-* ~~Add SIP message tracing.~~
 
 
 
