@@ -44,6 +44,7 @@ Modules without a maintainer name is maintained by @alfredh.
 | gzrtp         | ZRTP module using GNU ZRTP C++ library | |
 | h265          | H.265 video codec | |
 | httpd         | HTTP webserver UI-module | |
+| i2s           | I2S (Inter-IC Sound) audio driver | Christian Spielberger |
 | ice           | ICE protocol for NAT Traversal | |
 | ilbc          | iLBC audio codec | |
 | isac          | iSAC audio codec | |
