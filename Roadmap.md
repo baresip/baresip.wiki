@@ -11,10 +11,13 @@ You are welcome to add entries, please add your name next to it [My name]
 
 * Support MPA Layer II **and** Layer III **and** optional MPEG-2 AAC ADTS as "Layer 4"
 
-* Add support for setting ptime per audio-codecs, similar to Asterisk:
-  https://wiki.asterisk.org/wiki/display/AST/RTP+Packetization
+* ~~Add support for setting ptime per audio-codecs, similar to Asterisk:
+  https://wiki.asterisk.org/wiki/display/AST/RTP+Packetization~~
 
 * Add support for apt-X and Enhanced apt-X (RFC 7310) by libavcodec or libopenaptx
+
+* Enhance audio pipeline to support sample-rate conversion, add modules
+  using external resamplers (e.g. libresample)
 
 
 ## Video
