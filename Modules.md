@@ -10,6 +10,7 @@ Modules without a maintainer name is maintained by @alfredh.
 | account       | Account loader | |
 | alsa          | ALSA audio driver | |
 | amr           | Adaptive Multi-Rate (AMR) audio codec | |
+| aptx          | Audio Processing Technology codec (aptX) | @premultiply |
 | aubridge      | Audio bridge module | |
 | audiounit     | AudioUnit audio driver for MacOSX/iOS | |
 | aufile        | Audio module for using a WAV-file as audio input | |
@@ -96,4 +97,3 @@ Modules without a maintainer name is maintained by @alfredh.
 | x11           | X11 video output driver | |
 | x11grab       | X11 grabber video source | |
 | zrtp          | ZRTP media encryption module | |
-
