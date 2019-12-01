@@ -10,9 +10,8 @@ at any time. Modules in alphabetical order.
 | aubridge     | S16 | S24_3LE | Float |
 | audiounit    | S16 | -       | Float |
 | aufile       | S16 | -       | -     |
-| coreaudio    | S16 | -       | Float |
+| coreaudio    | S16 | S24_3LE | Float |
 | gst          | S16 | -       | -     |
-| gst1         | S16 | -       | -     |
 | jack         | -   | -       | Float |
 | opensles     | S16 | -       | n/a   |
 | oss          | S16 | n/a     | n/a   |
