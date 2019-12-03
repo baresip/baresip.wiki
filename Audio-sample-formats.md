@@ -29,8 +29,9 @@ underlying library:
 
 | audio codec  | S16 | S24_3LE | Float |
 | ------------ | --- | ------- | ----- |
+| aac          | S16 | -       | -     |
 | amr          | S16 | -       | -     |
-| bv32         | S16 | -       | -     |
+| aptx         | S16 | S24_3LE | -     |
 | codec2       | S16 | -       | -     |
 | g711         | S16 | -       | -     |
 | g722         | S16 | -       | -     |
