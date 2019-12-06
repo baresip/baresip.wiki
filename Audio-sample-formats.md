@@ -8,7 +8,7 @@ at any time. Modules in alphabetical order.
 | ------------ | --- | ------- | ----- |
 | alsa         | S16 | S24_3LE | Float |
 | aubridge     | S16 | S24_3LE | Float |
-| audiounit    | S16 | -       | Float |
+| audiounit    | S16 | S24_3LE | Float |
 | aufile       | S16 | -       | -     |
 | coreaudio    | S16 | S24_3LE | Float |
 | gst          | S16 | -       | -     |
