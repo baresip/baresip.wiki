@@ -181,7 +181,7 @@ All 1 useragent registered successfully! (10520 ms)
  ENTER  | Accept incoming call
  ESC    | Hangup call
  SPACE  | Toggle UAs
- -      | Send MESSAGE to peer
+ \-      | Send MESSAGE to peer
  /      | Dial from contacts
  =      | Select chat peer
  A      | Stop audio-loop
@@ -219,7 +219,7 @@ All 1 useragent registered successfully! (10520 ms)
 ENTER  | Accept incoming call
  ESC    | Hangup call
  SPACE  | Toggle UAs
- - ..   | Send MESSAGE to peer
+ \- ..   | Send MESSAGE to peer
  / ..   | Dial from contacts
  = ..   | Select chat peer
  A      | Stop audio-loop
