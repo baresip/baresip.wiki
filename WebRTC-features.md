@@ -4,6 +4,7 @@ Comparision table for WebRTC features
 | Feature               | Chrome | Baresip |
 | --------------------- | ------ | ------- |
 | Audio devices         | Yes    | Yes     |
+| Audio levels          | Yes    | Yes     |
 | Bundle                | Yes    | -       |
 | Congestion Control    | Yes    | -       |
 | DTLS-SRTP             | Yes    | Yes     |
