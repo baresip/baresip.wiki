@@ -13,13 +13,14 @@ Comparision table for WebRTC features
 | G.722 audio codec     | Yes    | Yes     |
 | H.264 video codec     | Yes    | Yes     |
 | ICE                   | Yes    | Yes     |
-| Multi audio/video     | Yes    | -       |
+| Multi audio/video     | Yes    | Yes     |
 | Native API            | Yes    | -       |
 | Opus audio codec      | Yes    | Yes     |
 | RTCP feedback         | Yes    | -       |
 | RTP/RTCP              | Yes    | Yes     |
 | SDP                   | Yes    | Yes     |
-| Transport Congestion Control | Yes | - |
+| Transport Congestion Control | Yes | -   |
+| Unified Plan          | Yes    | Yes     |
 | VP8 video codec       | Yes    | Yes     |
 | Video devices         | Yes    | Yes     |
 
