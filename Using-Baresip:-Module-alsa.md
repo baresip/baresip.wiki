@@ -60,7 +60,7 @@ auplay: alsa
 # Additional Examples:
 
 ## ALSA Loopback Audio
-The following configuration will create a Baresip _"echo test"_ application on systems without a phisical soundcard.
+The following configuration will create a Baresip _"echo test"_ application on systems without a physical soundcard.
 
 ### Enable ALSA Loopback module
 
