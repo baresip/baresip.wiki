@@ -51,6 +51,7 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 * Add support for tunneling of RTP/UDP over TURN over TCP/TLS.
   (UDP transport from TURN Server to Peer).
 
+* Add a module that supports RTP Multicast paging from Algo, CyberData and Polycom devices (sometimes called Multicast Slaves)
 
 ## Signaling
 
@@ -80,8 +81,6 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 
 * Networking: improve IPv4/IPv6 dualstack handling, handle multiple IPv6 addresses.
 
-* Networking: add multicast listener capability
-
 * Support mosquitto (MQTT) protocol over TLS
 
 * Intercom/paging support 
@@ -93,6 +92,8 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
   - ";intercom=true" is added to the INVITE
 
   See: https://freeswitch.org/confluence/display/FREESWITCH/Intercom
+
+* Implement audio priority for the audio_player so that a page/intercom can be heard during an active call (for example).
   
 
 ## WebRTC Protocols
