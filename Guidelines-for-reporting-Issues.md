@@ -10,6 +10,8 @@ Important information to include:
 - Logs
 - Trace of network traffic (Wireshark/ngrep)
 
+Please dont open multiple issues. Create one issue first and wait for it to be resolved.
+
 
 ## Feature requests
 
