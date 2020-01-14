@@ -6,9 +6,6 @@ You are welcome to add entries, please add your name next to it [My name]
 
 * Add support for G.729 audio codec (Free License)
 
-* Add support for MPEG-4 AAC "mpeg4-generic" / "aac-hbr" (RFC 3640)
-  https://tech.ebu.ch/docs/tech/tech3326.pdf
-
 * Support MPA Layer II **and** Layer III **and** optional MPEG-2 AAC ADTS as "Layer 4"
 
 * Enhance audio pipeline to support sample-rate conversion, add modules
