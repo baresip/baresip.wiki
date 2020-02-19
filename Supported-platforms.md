@@ -17,10 +17,9 @@
 | Mingw32          | http://www.creytiv.com/pub/bin/win32/        | Alfred     |
 | OpenBSD 5.7      | http://ports.su/telephony/baresip/baresip    | [Dmitrij D. Czarkoff](http://github.com/czarkoff) |
 | OpenWRT          |  https://github.com/openwrt/telephony        | Jiri Slachta |
-| Solaris 11       |                                              |              |
-| Ubuntu 14.04     |                                              | Mr. Travis   |
+| Ubuntu 14.04     |                                              | (Not sup)    |
 | Ubuntu 15.04     |                                              |              |
-| Ubuntu 16.04 LTS |                                              |              |
+| Ubuntu 16.04 LTS |                                              | Mr. Travis   |
 | Ubuntu 17.04 (Zesty) | https://packages.ubuntu.com/zesty/baresip | Debian VoIP team |
 | Ubuntu mobile (15.04) | http://www.unixarea.de/bq-baresip.tgz | [Matthias Apitz](guru@unixarea.de) | 
 ----
@@ -62,4 +61,3 @@ libswscale      3.  1.101
 libswresample   1.  2.101
 libpostproc    53.  3.100
 ```
-
