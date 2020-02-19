@@ -30,7 +30,7 @@ Modules without a maintainer name is maintained by @alfredh.
 | directfb      | DirectFB video display module | |
 | dshow         | Windows DirectShow video source | |
 | dtls_srtp     | DTLS-SRTP end-to-end encryption | |
-| ebuacip       | EBU ACIP (Audio Contribution over IP) Profile | |
+| ebuacip       | EBU ACIP (Audio Contribution over IP) Profile | Ola Palm, Jim Eld |
 | echo          | Echo server module | |
 | evdev         | Linux input driver | |
 | fakevideo     | Fake video input/output driver | |
