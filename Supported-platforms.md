@@ -48,16 +48,16 @@ Not Supported: Cygwin,SymbianOS
 
 ### Supported version of FFmpeg:
 
-FFmpeg 2.8.15 "Feynman" or later
+FFmpeg 3.2.14 "Hypatia" or later
 
 ```
-libavutil      54. 31.100
-libavcodec     56. 60.100
-libavformat    56. 40.101
-libavdevice    56.  4.100
-libavfilter     5. 40.101
-libavresample   2.  1.  0
-libswscale      3.  1.101
-libswresample   1.  2.101
-libpostproc    53.  3.100
+libavutil      55. 34.100
+libavcodec     57. 64.101
+libavformat    57. 56.100
+libavdevice    57.  1.100
+libavfilter     6. 65.100
+libavresample   3.  1.  0
+libswscale      4.  2.100
+libswresample   2.  3.100
+libpostproc    54.  1.100
 ```
