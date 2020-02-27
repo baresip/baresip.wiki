@@ -31,7 +31,7 @@ Modules without a maintainer name is maintained by @alfredh.
 | dshow         | Windows DirectShow video source | |
 | dtls_srtp     | DTLS-SRTP end-to-end encryption | |
 | ebuacip       | EBU ACIP (Audio Contribution over IP) Profile | Ola Palm, Jim Eld |
-| echo          | Echo server module | |
+| echo          | Echo server module | Sebastian Reimers |
 | evdev         | Linux input driver | |
 | fakevideo     | Fake video input/output driver | |
 | g711          | G.711 audio codec | |
