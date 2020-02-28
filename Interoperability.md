@@ -88,6 +88,7 @@ If you have used Baresip with a specific endpoint, please add your results to th
 | Firefox  | 70.0.1        | OK    | G711,G722,Opus | VP8     | DTLS-SRTP | JsSIP 3.3.11 |
 | Firefox  | 71.0          | OK    | G711,Opus      | VP8     | DTLS-SRTP | JsSIP 3.3.11 |
 | Firefox  | 72.0.1        | OK    | G711,G722,Opus | VP8     | DTLS-SRTP |              |
+| Firefox  | 73.0.1        | OK    | G722           | VP8     | DTLS-SRTP |              |
 
 
 ----
