@@ -30,9 +30,9 @@ and only read the settings from local config when calling another party
 ## Media transport
 
 * Congestion control. candidates:
-  - https://github.com/EricssonResearch/scream
-  - https://tools.ietf.org/html/draft-alvestrand-rtcweb-congestion-03
+  - https://tools.ietf.org/html/draft-ietf-rmcat-gcc-02 (Preferred)
   - https://tools.ietf.org/html/draft-ietf-rmcat-nada-13
+  - https://github.com/EricssonResearch/scream
 
 * Improve packetloss handling for video and/or add support for FEC/retransmission.
 
