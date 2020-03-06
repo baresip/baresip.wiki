@@ -86,6 +86,8 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
   See: https://freeswitch.org/confluence/display/FREESWITCH/Intercom
 
 * Implement audio priority for the audio_player so that a page/intercom can be heard during an active call (for example).
+
+* Add a command to (un)register UA [jose1711]
   
 
 ## WebRTC Protocols
