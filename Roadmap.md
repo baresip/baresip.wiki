@@ -90,7 +90,9 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 * Implement audio priority for the audio_player so that a page/intercom can be heard during an active call (for example).
 
 * Add a command to (un)register UA [jose1711]
-  
+
+* Deprecate gtk.so module [?]
+
 
 ## WebRTC Protocols
 
