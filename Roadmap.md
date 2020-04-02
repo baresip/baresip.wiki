@@ -21,6 +21,8 @@ You are welcome to add entries, please add your name next to it [My name]
 
 * Video recording using video filter with hardware encoding
 
+* Deprecate directfb module ?
+
 
 ## Media
 
