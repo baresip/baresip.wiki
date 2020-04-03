@@ -48,12 +48,15 @@ We would like to suggest a JSON format instead. Example:
     "type" :       "CALL_ESTABLISHED",
     "accountaor" : "sip:alice@biloxi.example.com",
     "direction" :  "incoming",
-    "peeruri" :    "sip:bob@sollentuna.example.com"
+    "peeruri" :    "sip:bob@sollentuna.example.com",
+    "peername" :   "Bob STHLM"
 }
 ```
 
 The type and accountaor exists today. If possible, some metadata about the event can be
 added, like the above "direction" and "peeraor". This may be added in the future.
+
+Peername is not always known, and if not present the field will not be present.
 
 # Topics
 
@@ -141,6 +144,7 @@ If all events related to a particular AOR is what one is looking for
    "accountaor":"sip:user@domain.com",
    "direction":"outgoing",
    "peeruri":"sip:echo@domain.com",
+   "peername" : "Nisse @ Home",
    "param":"sip:echo@domain.com"
 }
 ```
@@ -152,6 +156,7 @@ If all events related to a particular AOR is what one is looking for
    "accountaor":"sip:user@domain.com",
    "direction":"outgoing",
    "peeruri":"sip:echo@domain.com",
+   "peername" : "Iris",
    "param":"audio",
    "rtcp_stats":{  
       "tx":{  
