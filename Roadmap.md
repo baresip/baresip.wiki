@@ -23,6 +23,9 @@ You are welcome to add entries, please add your name next to it [My name]
 
 * Deprecate directfb module ?
 
+* Add video codec (enum vidcodec_id) to vidsrc API. Enable video passthrough in avformat.so
+  Merge v4l2.so and v4l2_codec.so modules.
+
 
 ## Media
 
