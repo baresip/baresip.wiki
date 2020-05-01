@@ -50,8 +50,8 @@ For more details please check out [README](https://github.com/alfredh/baresip/bl
 * Android
 
 ## Mailing List
-Please join our subscription-only [mailing-list](http://lists.creytiv.com/mailman/listinfo/re-devel) for discussions and updates.
+Please join our baresip [forum](https://groups.google.com/forum/#!forum/baresip)
+for discussions and updates.
 
 #### License
 Distributed under *BSD* license
-
