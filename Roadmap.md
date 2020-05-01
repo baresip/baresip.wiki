@@ -4,20 +4,13 @@ You are welcome to add entries, please add your name next to it [My name]
 
 ## Audio
 
-* Deprecate OSS module ?
-
 * Add support for G.729 audio codec (Free License)
-
-* Support MPA Layer II **and** Layer III **and** optional MPEG-2 AAC ADTS as "Layer 4"
 
 * Enhance audio pipeline to support sample-rate conversion, add modules
   using external resamplers (e.g. libresample)
 
 
 ## Video
-
-* Add native Android Camera video source module.
-  (perhaps it already works with ffmpeg libavformat)
 
 * Video recording using video filter with hardware encoding
 
