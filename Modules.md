@@ -14,6 +14,7 @@ Modules without a maintainer name is maintained by @alfredh.
 | aubridge      | Audio bridge module | |
 | audiounit     | AudioUnit audio driver for MacOSX/iOS | |
 | aufile        | Audio module for using a WAV-file as audio input | |
+| ausine        |  Audio sine wave input module | @sreimers |
 | auloop        | Audio-loop test module | |
 | avahi         | Avahi Zeroconf Module | Deprecated |
 | avcapture     | Video source using iOS AVFoundation video capture | |
@@ -31,7 +32,7 @@ Modules without a maintainer name is maintained by @alfredh.
 | dshow         | Windows DirectShow video source | |
 | dtls_srtp     | DTLS-SRTP end-to-end encryption | |
 | ebuacip       | EBU ACIP (Audio Contribution over IP) Profile | Ola Palm, Jim Eld |
-| echo          | Echo server module | Sebastian Reimers |
+| echo          | Echo server module | @sreimers |
 | evdev         | Linux input driver | |
 | fakevideo     | Fake video input/output driver | |
 | g711          | G.711 audio codec | |
