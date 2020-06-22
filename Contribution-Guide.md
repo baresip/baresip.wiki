@@ -11,8 +11,7 @@ The preferred way to contribute is via a Pull Request (PR).
 
 * The code must compile with zero warnings
 
-* The code must pass the ccheck script.
-  (found here https://github.com/alfredh/pytools/raw/master/ccheck.py)
+* The code must pass "make ccheck"
 
 * Doxygen comments is nice to add, but it is not mandatory
 
