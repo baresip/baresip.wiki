@@ -26,10 +26,10 @@ mailinglist.
 
 ## Questions and discussions
 
-Please use the re-devel mailing list for questions
+Please use the Baresip mailing list for questions
 and discussions:
 
-http://lists.creytiv.com/mailman/listinfo/re-devel
+https://groups.google.com/forum/#!forum/baresip
 
 
 ## Pull Requests
