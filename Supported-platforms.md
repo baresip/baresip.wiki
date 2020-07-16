@@ -7,16 +7,22 @@
 | ---------------- | -------------------------------------------- | ------------ |
 | Android 5.0+     | https://github.com/alfredh/baresip-android   | Alfred       |
 | Arch Linux       | https://aur.archlinux.org/packages/baresip/  | [Dmitrij D. Czarkoff](http://github.com/czarkoff) |
-| CentOS 7.0       |                                              |              |
+| CentOS 7         | https://apps.fedoraproject.org/packages/baresip  | [Robert Scheck](https://github.com/robert-scheck)  |
+| CentOS 8         | https://apps.fedoraproject.org/packages/baresip  | [Robert Scheck](https://github.com/robert-scheck)  |
 | Debian 8.0 (Jessie) | http://www.creytiv.com/pub/bin/debian/jessie/ | Alfred      |
 | Debian 9.0 (Stretch)| https://packages.debian.org/stretch/baresip   | Debian VoIP team |
 | Debian 10.0 (Buster)| https://packages.debian.org/buster/baresip  | Debian VoIP team |
+| Fedora 31        | https://apps.fedoraproject.org/packages/baresip  | [Robert Scheck](https://github.com/robert-scheck)  |
+| Fedora 32        | https://apps.fedoraproject.org/packages/baresip  | [Robert Scheck](https://github.com/robert-scheck)  |
+| Fedora Rawhide   | https://apps.fedoraproject.org/packages/baresip  | [Robert Scheck](https://github.com/robert-scheck)  |
 | FreeBSD 10.1     | http://www.freshports.org/audio/baresip/     |              |
 | iOS              | https://github.com/alfredh/baresip-ios       | Alfred       |
 | Mac OS X         | brew install baresip or port install baresip | Alfred       |
 | Mingw32          | http://www.creytiv.com/pub/bin/win32/        | Alfred     |
 | OpenBSD 5.7      | http://ports.su/telephony/baresip/baresip    | [Dmitrij D. Czarkoff](http://github.com/czarkoff) |
 | OpenWRT          |  https://github.com/openwrt/telephony        | Jiri Slachta |
+| RHEL 7           | https://apps.fedoraproject.org/packages/baresip  | [Robert Scheck](https://github.com/robert-scheck)  |
+| RHEL 8           | https://apps.fedoraproject.org/packages/baresip  | [Robert Scheck](https://github.com/robert-scheck)  |
 | Ubuntu 14.04     |                                              | (Not sup)    |
 | Ubuntu 15.04     |                                              |              |
 | Ubuntu 16.04 LTS |                                              | Mr. Travis   |
@@ -33,6 +39,8 @@ Not Supported: Cygwin,SymbianOS
 - gcc 6.x
 - gcc 7.x
 - gcc 8.x
+- gcc 9.x
+- gcc 10.x
 - clang 3.x
 
 
