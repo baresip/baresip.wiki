@@ -12,7 +12,7 @@
 | Debian 8.0 (Jessie) | http://www.creytiv.com/pub/bin/debian/jessie/ | Alfred      |
 | Debian 9.0 (Stretch)| https://packages.debian.org/stretch/baresip   | Debian VoIP team |
 | Debian 10.0 (Buster)| https://packages.debian.org/buster/baresip  | Debian VoIP team |
-| Fedora 31        | https://apps.fedoraproject.org/packages/baresip  | [Robert Scheck](https://github.com/robert-scheck)  |
+| Fedora 31        | `dnf install baresip`                        | [Robert Scheck](https://github.com/robert-scheck)  |
 | Fedora 32        | `dnf install baresip`                        | [Robert Scheck](https://github.com/robert-scheck)  |
 | Fedora Rawhide   | `dnf install baresip`                        | [Robert Scheck](https://github.com/robert-scheck)  |
 | FreeBSD 10.1     | http://www.freshports.org/audio/baresip/     |              |
