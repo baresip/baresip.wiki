@@ -19,6 +19,7 @@ Modules without a maintainer name is maintained by @alfredh.
 | avahi         | Avahi Zeroconf Module | Deprecated |
 | avcapture     | Video source using iOS AVFoundation video capture | |
 | avcodec       | Video codec using FFmpeg/libav libavcodec | |
+| avfilter      | Video filter using FFmpeg/libav libavfilter | [mkurkov](https://github.com/mkurkov/) |
 | avformat      | Video source using FFmpeg/libav libavformat | |
 | b2bua         | Back-to-Back User-Agent (B2BUA) module | |
 | cairo         | Cairo video source | |
