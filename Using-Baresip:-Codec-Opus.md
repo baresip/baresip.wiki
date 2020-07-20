@@ -3,7 +3,7 @@
 #### Build Module:
 Build and Install the required packages:
 
-_DEBIAN_
+_Debian_
 ```console 
 $ apt-get install libopus-dev
 ```
