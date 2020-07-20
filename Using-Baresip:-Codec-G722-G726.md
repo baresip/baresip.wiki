@@ -4,22 +4,27 @@ G722 Audio Codec
 #### Build Module:
 Build and Install the required packages:
 
-* DEBIAN: libspandsp-dev
-```
-   # apt-get install libspandsp-dev
-```
-
-* CENTOS: libspandsp-devel
-```
-   # yum install libspandsp-devel
+_Debian_
+```console
+$ apt-get install libspandsp-dev
 ```
 
+_CentOS_
+```console
+$ yum install libspandsp-devel
+```
+
+_Mac_
+using [HomeBrew](https://brew.sh/)
+```console 
+$ brew install spandsp
+```
 
 #### Build Baresip
 Module G722 will be compiled by default when spandsplib is available
 
 ```
-# make
+$ make
   CC [M]  build-arm6/modules/g722/g722.o
   LD [M]  g722.so
   CC [M]  build-arm6/modules/g726/g726.o
@@ -27,7 +32,7 @@ Module G722 will be compiled by default when spandsplib is available
   CC [M]  build-arm6/modules/plc/plc.o
   LD [M]  plc.so
 
-# make install
+$ make install
 
 ```
 
