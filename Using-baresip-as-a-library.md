@@ -78,7 +78,7 @@ int main(int argc, char *argv[])
 	 * Initialise the top-level baresip struct, must be
 	 * done AFTER configuration is complete.
 	 */
-	err = baresip_init(conf_config(), false);
+	err = baresip_init(conf_config());
 	if (err) {
 		warning("main: baresip init failed (%m)\n", err);
 		goto out;
@@ -86,7 +86,7 @@ int main(int argc, char *argv[])
 
 	/* Initialise User Agents */
 	err = ua_init("baresip v" BARESIP_VERSION " (" ARCH "/" OS ")",
-		      true, true, true, false);
+		      true, true, true);
 	if (err)
 		goto out;
 
