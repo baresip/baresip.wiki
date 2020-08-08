@@ -25,7 +25,7 @@
 | RHEL 8           | `dnf install epel-release`, then `dnf install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
 | Ubuntu 14.04     |                                              | (Not sup)    |
 | Ubuntu 15.04     |                                              |              |
-| Ubuntu 16.04 LTS |                                              | Mr. Travis   |
+| Ubuntu 16.04 (Xenial)|                                              | Mr. Travis   |
 | Ubuntu 17.04 (Zesty) | https://packages.ubuntu.com/zesty/baresip | Debian VoIP team |
 | Ubuntu mobile (15.04) | http://www.unixarea.de/bq-baresip.tgz | [Matthias Apitz](guru@unixarea.de) | 
 ----
