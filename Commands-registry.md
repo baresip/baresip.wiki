@@ -40,7 +40,7 @@ are prefixed with slash `/`. Short commands are single ASCII characters.
 /uadel                       Delete User-Agent
 /uafind                      Find User-Agent <aor>
 /uanew                       Create User-Agent
-/uanext                     Toggle UAs
+/uanext                      Toggle UAs
 /uastat                      UA debug
 /uuid                        Print UUID
 /vidloop                     Start video-loop <codec>
