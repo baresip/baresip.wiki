@@ -3,6 +3,7 @@ are prefixed with slash `/`. Short commands are single ASCII characters.
 
 ## Long commands
 
+```
 /about                       About box
 /accept                      Accept incoming call
 /answermode                  Set answer mode
@@ -46,7 +47,7 @@ are prefixed with slash `/`. Short commands are single ASCII characters.
 /vidloop                     Start video-loop <codec>
 /vidloop stop                Stop video-loop
 /vidsrc                      Switch video source
-
+```
 ## Short commands
 
 Below is the global registry of baresip short commands.
