@@ -52,8 +52,8 @@ at any time. Modules in alphabetical order.
 
 | video filter   | YUV420P | YUV444P | YUYV422 | UYVY422 | NV12 | NV21 | ARGB | RGB32 | RGB565 | RGB555 | NOTE |
 | -------------- | ------- | ------- | ------- | ------- | ---- | ---- | ---- | ----- | ------ | ------ | ---- |
+| avfilter       | YUV420P | YUV444P | -       | -       | NV12 | NV21 | -    | -     | -      | -      |
 | selfview       | YUV420P | -       | -       | -       | -    | -    | -    | -     | -      | -      |
 | snapshot       | -       | -       | -       | -       | -    | -    | -    | -     | -      | -      | Any
 | swscale        | YUV420P | YUV444P | -       | -       | NV12 | NV21 | -    | -     | -      | -      |
 | vidinfo        | -       | -       | -       | -       | -    | -    | -    | -     | -      | -      | Any
-
