@@ -29,7 +29,7 @@ Modules without a maintainer name is maintained by @alfredh.
 | coreaudio     | Apple macOS Coreaudio driver | |
 | ctrl_tcp      | TCP control interface using JSON payload | [jmillan](https://github.com/jmillan/)|
 | debug_cmd     | Debug commands | |
-| directfb      | DirectFB video display module | |
+| directfb      | DirectFB video display module | Gary Metalle |
 | dshow         | Windows DirectShow video source | |
 | dtls_srtp     | DTLS-SRTP end-to-end encryption | |
 | ebuacip       | EBU ACIP (Audio Contribution over IP) Profile | Ola Palm, Jim Eld |
