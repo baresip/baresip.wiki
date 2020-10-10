@@ -14,6 +14,7 @@
 | Debian 10.0 (Buster)| https://packages.debian.org/buster/baresip  | Debian VoIP team |
 | Fedora 31        | `dnf install baresip`                        | [Robert Scheck](https://github.com/robert-scheck)  |
 | Fedora 32        | `dnf install baresip`                        | [Robert Scheck](https://github.com/robert-scheck)  |
+| Fedora 33        | `dnf install baresip`                        | [Robert Scheck](https://github.com/robert-scheck)  |
 | Fedora Rawhide   | `dnf install baresip`                        | [Robert Scheck](https://github.com/robert-scheck)  |
 | FreeBSD 10.1     | http://www.freshports.org/audio/baresip/     |              |
 | iOS              | https://github.com/alfredh/baresip-ios       | Alfred       |
