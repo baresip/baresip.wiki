@@ -16,7 +16,6 @@ Modules without a maintainer name is maintained by @alfredh.
 | aufile        | Audio module for using a WAV-file as audio input | |
 | ausine        |  Audio sine wave input module | [sreimers](https://github.com/sreimers/) |
 | auloop        | Audio-loop test module | |
-| avahi         | Avahi Zeroconf Module | Deprecated |
 | avcapture     | Video source using iOS AVFoundation video capture | |
 | avcodec       | Video codec using FFmpeg/libav libavcodec | |
 | avfilter      | Video filter using FFmpeg/libav libavfilter | [mkurkov](https://github.com/mkurkov/) |
@@ -79,7 +78,6 @@ Modules without a maintainer name is maintained by @alfredh.
 | snapshot      | Save video-stream as PNG images | |
 | sndfile       | Audio dumper using libsndfile | |
 | sndio         | Audio driver for OpenBSD | |
-| speex_aec     | Acoustic Echo Cancellation (AEC) using libspeexdsp | |
 | speex_pp      | Audio pre-processor using libspeexdsp | |
 | srtp          | Secure RTP encryption (SDES) using libre SRTP-stack | |
 | stdio         | Standard input/output UI driver | |
