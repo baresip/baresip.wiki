@@ -33,6 +33,17 @@
 
 Not Supported: Cygwin,SymbianOS
 
+
+### Supported platforms:
+
+* Android (5.0 or later)
+* Apple Mac OS X 10.12 and later
+* Apple iOS
+* Linux
+* OpenBSD
+* Windows (mingw and VS2015)
+
+
 ### Supported compilers:
 
 - gcc 4.x
