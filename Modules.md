@@ -27,6 +27,7 @@ Modules without a maintainer name is maintained by @alfredh.
 | cons          | UDP/TCP console UI driver | |
 | contact       | Contacts module | |
 | coreaudio     | Apple macOS Coreaudio driver | |
+| ctrl_dbus     | Communication channel to control and monitor Baresip via DBUS | Christian Spielberger |
 | ctrl_tcp      | TCP control interface using JSON payload | [jmillan](https://github.com/jmillan/)|
 | debug_cmd     | Debug commands | |
 | directfb      | DirectFB video display module | Gary Metalle |
@@ -47,6 +48,7 @@ Modules without a maintainer name is maintained by @alfredh.
 | gzrtp         | ZRTP module using GNU ZRTP C++ library | |
 | h265          | H.265 video codec | |
 | httpd         | HTTP webserver UI-module | |
+| httpreq       | HTTP request client connection | Christian Spielberger |
 | i2s           | I2S (Inter-IC Sound) audio driver | Christian Spielberger |
 | ice           | ICE protocol for NAT Traversal | |
 | ilbc          | iLBC audio codec | |
@@ -69,11 +71,11 @@ Modules without a maintainer name is maintained by @alfredh.
 | portaudio     | Portaudio driver | |
 | pulse         | Pulseaudio driver | |
 | presence      | Presence module | |
-| qtcapture     | Apple QTCapture video source driver | |
 | rtcpsummary   | RTCP summary module | |
 | rst           | Radio streamer using mpg123 | |
 | sdl2          | Simple DirectMedia Layer v2 (SDL2) video output driver | |
 | selfview      | Video selfview module | |
+| serreg        | Serial registration mode | Christian Spielberger |
 | snapshot      | Save video-stream as PNG images | |
 | sndfile       | Audio dumper using libsndfile | |
 | sndio         | Audio driver for OpenBSD | |
