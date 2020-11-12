@@ -14,8 +14,6 @@ You are welcome to add entries, please add your name next to it [My name]
 
 * Video recording using video filter with hardware encoding
 
-* Deprecate directfb module ?
-
 * Add video codec (enum vidcodec_id) to vidsrc API. Enable video passthrough in avformat.so
   Merge v4l2.so and v4l2_codec.so modules.
 
@@ -26,6 +24,7 @@ You are welcome to add entries, please add your name next to it [My name]
 
 * Always try to mirror the dynamic RX fmtp settings for TX encoding (and fmtp signalisation) as callee
 and only read the settings from local config when calling another party
+
 
 ## Media transport
 
@@ -47,8 +46,8 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 
 ## Signaling
 
-* Add support for Websocket-transport for SIP (RFC 7118)
-  https://github.com/alfredh/baresip/issues/92
+* ~~Add support for Websocket-transport for SIP (RFC 7118)
+  https://github.com/alfredh/baresip/issues/92~~
 
 * Private Extensions to the Session Initiation Protocol (SIP) for
   Asserted Identity within Trusted Networks
@@ -66,6 +65,7 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 * Add support for attended call transfer.
 
 * Add support for conference [Ralf Weinbrecher / https://github.com/rwbr]
+
 
 ## Various
 
@@ -88,8 +88,6 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 * Implement audio priority for the audio_player so that a page/intercom can be heard during an active call (for example).
 
 * Add a command to (un)register UA [jose1711]
-
-* Deprecate gtk.so module [?]
 
 
 ## WebRTC Protocols
