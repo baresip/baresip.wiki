@@ -89,6 +89,8 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 
 * Add a command to (un)register UA [jose1711]
 
+* Deprecate or remove RFC 5168 XML Schema for Media Control
+
 
 ## WebRTC Protocols
 
