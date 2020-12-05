@@ -71,6 +71,9 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 
 * Add support for SIP over TLS SNI (Server Name Indication)
 
+* SIP/TLS Verify server certificate.
+  https://tools.ietf.org/html/rfc5922
+
 
 ## Various
 
