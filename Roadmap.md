@@ -67,13 +67,18 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 * Add support for conference [Ralf Weinbrecher / https://github.com/rwbr]
 
 
+## Security
+
+* Add support for SIP over TLS SNI (Server Name Indication)
+
+
 ## Various
 
 * Add support for call-logs, CDR (Call Detail Record)
 
 * Networking: improve IPv4/IPv6 dualstack handling, handle multiple IPv6 addresses.
 
-* Support mosquitto (MQTT) protocol over TLS
+* ~~Support mosquitto (MQTT) protocol over TLS~~
 
 * Intercom/paging support 
 
