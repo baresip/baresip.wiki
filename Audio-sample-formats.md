@@ -57,7 +57,6 @@ at any time. Modules in alphabetical order.
 | gtk_mod      | S16 | -       | -     |
 | plc          | S16 | -       | -     |
 | sndfile      | S16 | -       | Float |
-| speex_aec    | S16 | -       | -     |
 | speex_pp     | S16 | -       | -     |
 | vumeter      | S16 | -       | Float |
 | webrtc_aec   | S16 | -       | Float |
