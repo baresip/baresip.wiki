@@ -55,6 +55,7 @@ Modules without a maintainer name is maintained by @alfredh.
 | jack          | JACK Audio Connection Kit audio-driver | |
 | l16           | L16 audio codec | |
 | menu          | Interactive menu | |
+| mixausrc      | Audio source mixer | Christian Spielberger |
 | mpa           | MPA Speech and Audio Codec | |
 | mqtt          | MQTT (Message Queue Telemetry Transport) module | |
 | mwi           | Message Waiting Indication | |
