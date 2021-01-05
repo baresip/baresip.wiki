@@ -65,7 +65,7 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 * Add support for attended call transfer.
 
 * Add support for conference [Ralf Weinbrecher / https://github.com/rwbr]
-
+* add examples for the different control interfaces and outputs, for easier choice of web/tcp/event/CLI parsing. (Matthias Šubik)
 
 ## Security
 
