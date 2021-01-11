@@ -112,9 +112,9 @@ W
 X      Call resume
 Y
 Z
-[      Set presence status online
+[      
 \
-]      Set presence status offline
+]      
 ^
 _
 `
