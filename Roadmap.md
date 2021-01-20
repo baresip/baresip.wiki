@@ -44,6 +44,8 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 
 * Add a module that supports RTP Multicast paging from Algo, CyberData and Polycom devices (sometimes called Multicast Slaves)
 
+* Add support for SCTP in addition to UDP, TCP and TLS.
+
 ## Signaling
 
 * ~~Add support for Websocket-transport for SIP (RFC 7118)
