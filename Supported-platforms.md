@@ -24,6 +24,7 @@
 | OpenWRT          |  https://github.com/openwrt/telephony        | Jiri Slachta |
 | RHEL 7           | `yum install epel-release`, then `yum install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
 | RHEL 8           | `dnf install epel-release`, then `dnf install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
+| Raspberry Pi OS  |                                              | [Andrew Webster](https://github.com/webstean      |
 | Ubuntu 14.04     |                                              | (Not sup)    |
 | Ubuntu 15.04     |                                              |              |
 | Ubuntu 16.04 (Xenial)|                                              | Mr. Travis   |
