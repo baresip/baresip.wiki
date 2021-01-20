@@ -15,7 +15,7 @@ For more details please check out [README](https://github.com/alfredh/baresip/bl
 * Video codecs: 
   - *`H.263`, `H.264`, `H.265`, `MPEG4`, `VP8`, `VP9`*
 * Audio drivers: 
-  - *`Alsa`, `Coreaudio`, `Gstreamer`, `OpenSLES`, `OSS`, `Portaudio`, `Windows wave`*
+  - *`Alsa`, `Pulseaudio`, `Coreaudio`, `Gstreamer`, `OpenSLES`, `OSS`, `Portaudio`, `Windows wave`*
 * Video sources: 
   - *`FFmpeg avformat`, `Gstreamer`, `MacOSX qtcapture`, `MacOSX quicktime`, `Video4Linux/Video4Linux2`, `X11 Grabber`*
 * Video output modules: 
