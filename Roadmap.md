@@ -88,7 +88,7 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 
 * ~~Support mosquitto (MQTT) protocol over TLS~~
 
-* Intercom/paging support 
+* Intercom/paging/MOH support 
 
   (https://tools.ietf.org/html/rfc5373 (?))
   
@@ -97,6 +97,7 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
   - ";intercom=true" is added to the INVITE
 
   See: https://freeswitch.org/confluence/display/FREESWITCH/Intercom
+  See: https://tools.ietf.org/html/rfc5359 - Session Initiation Protocol Service Examples
 
 * Implement audio priority for the audio_player so that a page/intercom can be heard during an active call (for example).
 
