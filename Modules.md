@@ -65,7 +65,7 @@ Modules without a maintainer name is maintained by @alfredh.
 | opengles      | OpenGLES video output | |
 | opensles      | OpenSLES audio driver | |
 | opus          | OPUS Interactive audio codec | |
-| oss           | Open Sound System (OSS) audio driver | |
+| oss           | Open Sound System (OSS) audio driver | (Deprecated) |
 | pcp           | Port Control Protocol (PCP) module | |
 | plc           | Packet Loss Concealment (PLC) using spandsp | |
 | portaudio     | Portaudio driver | |
