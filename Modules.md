@@ -35,7 +35,7 @@ Modules without a maintainer name is maintained by @alfredh.
 | ebuacip       | EBU ACIP (Audio Contribution over IP) Profile | Ola Palm, Jim Eld |
 | echo          | Echo server module | [sreimers](https://github.com/sreimers/) |
 | evdev         | Linux input driver | |
-| fakevideo     | Fake video input/output driver | |
+| fakevideo     | Fake video input/output driver | Gary Metalle |
 | g711          | G.711 audio codec | |
 | g722          | G.722 audio codec | |
 | g7221         | G.722.1 audio codec | |
