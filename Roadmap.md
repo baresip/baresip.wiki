@@ -9,6 +9,8 @@ You are welcome to add entries, please add your name next to it [My name]
 * Enhance audio pipeline to support sample-rate conversion, add modules
   using external resamplers (e.g. libresample)
 
+* audiounit: upgrade to latest iOS AVAudioSession API
+
 
 ## Video
 
