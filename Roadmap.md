@@ -11,6 +11,8 @@ You are welcome to add entries, please add your name next to it [My name]
 
 * audiounit: upgrade to latest iOS AVAudioSession API
 
+* webrtc_aec: upgrade to the latest WebRTC SDK API
+
 
 ## Video
 
