@@ -42,7 +42,7 @@ Modules without a maintainer name is maintained by @alfredh.
 | g726          | G.726 audio codec | |
 | gsm           | GSM audio codec | |
 | gst           | Gstreamer 1.0 audio source | [RobertMi21](https://github.com/RobertMi21) |
-| gst_video1    | Gstreamer 1.0 video codec | |
+| gst_video     | Gstreamer 1.0 video codec | |
 | gtk           | GTK+ 2.0 UI | Unmaintained |
 | gzrtp         | ZRTP module using GNU ZRTP C++ library | |
 | h265          | H.265 video codec | |
