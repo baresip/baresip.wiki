@@ -26,7 +26,7 @@ Modules without a maintainer name is maintained by @alfredh.
 | cons          | UDP/TCP console UI driver | |
 | contact       | Contacts module | |
 | coreaudio     | Apple macOS Coreaudio driver | |
-| ctrl_dbus     | Communication channel to control and monitor Baresip via DBUS | Christian Spielberger |
+| ctrl_dbus     | Communication channel to control and monitor Baresip via DBUS | [cspiel1](https://github.com/cspiel1) |
 | ctrl_tcp      | TCP control interface using JSON payload | [jmillan](https://github.com/jmillan/)|
 | debug_cmd     | Debug commands | |
 | directfb      | DirectFB video display module | Gary Metalle |
