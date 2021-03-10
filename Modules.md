@@ -34,30 +34,31 @@ Modules without a maintainer name is maintained by @alfredh.
 | dtls_srtp     | DTLS-SRTP end-to-end encryption | |
 | ebuacip       | EBU ACIP (Audio Contribution over IP) Profile | Ola Palm, Jim Eld |
 | echo          | Echo server module | [sreimers](https://github.com/sreimers/) |
-| evdev         | Linux input driver | |
+| evdev         | Linux input driver | [cspiel1](https://github.com/cspiel1) |
 | fakevideo     | Fake video input/output driver | Gary Metalle |
 | g711          | G.711 audio codec | |
 | g722          | G.722 audio codec | |
 | g7221         | G.722.1 audio codec | |
 | g726          | G.726 audio codec | |
 | gsm           | GSM audio codec | |
-| gst1          | Gstreamer 1.0 audio source | |
+| gst           | Gstreamer 1.0 audio source | [RobertMi21](https://github.com/RobertMi21) |
 | gst_video1    | Gstreamer 1.0 video codec | |
 | gtk           | GTK+ 2.0 UI | Unmaintained |
 | gzrtp         | ZRTP module using GNU ZRTP C++ library | |
 | h265          | H.265 video codec | |
 | httpd         | HTTP webserver UI-module | |
-| httpreq       | HTTP request client connection | Christian Spielberger |
-| i2s           | I2S (Inter-IC Sound) audio driver | Christian Spielberger |
+| httpreq       | HTTP request client connection | [cspiel1](https://github.com/cspiel1) |
+| i2s           | I2S (Inter-IC Sound) audio driver | [cspiel1](https://github.com/cspiel1) |
 | ice           | ICE protocol for NAT Traversal | |
 | ilbc          | iLBC audio codec | |
 | isac          | iSAC audio codec | |
 | jack          | JACK Audio Connection Kit audio-driver | |
 | l16           | L16 audio codec | |
 | menu          | Interactive menu | |
-| mixausrc      | Audio source mixer | Christian Spielberger |
+| mixausrc      | Audio source mixer | [cspiel1](https://github.com/cspiel1) |
 | mpa           | MPA Speech and Audio Codec | |
 | mqtt          | MQTT (Message Queue Telemetry Transport) module | |
+| multicast     | Multicast RTP streaming | [cHuberCoffee](https://github.com/cHuberCoffee) |
 | mwi           | Message Waiting Indication | |
 | natpmp        | NAT Port Mapping Protocol (NAT-PMP) module | |
 | omx           | OpenMAX IL video display module | |
@@ -75,7 +76,7 @@ Modules without a maintainer name is maintained by @alfredh.
 | rst           | Radio streamer using mpg123 | |
 | sdl2          | Simple DirectMedia Layer v2 (SDL2) video output driver | |
 | selfview      | Video selfview module | |
-| serreg        | Serial registration mode | Christian Spielberger |
+| serreg        | Serial registration mode | [cspiel1](https://github.com/cspiel1) |
 | snapshot      | Save video-stream as PNG images | |
 | sndfile       | Audio dumper using libsndfile | |
 | sndio         | Audio driver for OpenBSD | |
