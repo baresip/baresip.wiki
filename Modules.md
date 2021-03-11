@@ -7,6 +7,7 @@ Modules without a maintainer name is maintained by @alfredh.
 
 | Module        | Description                                        | Maintainer |
 | ------------- | -------------------------------------------------- | ---------- |
+| aac           | Advanced Audio Codec                               |            |
 | account       | Account loader | |
 | alsa          | ALSA audio driver | |
 | amr           | Adaptive Multi-Rate (AMR) audio codec | |
