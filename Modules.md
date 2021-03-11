@@ -17,26 +17,26 @@ Modules without a maintainer name is maintained by @alfredh.
 | ausine        |  Audio sine wave input module | [sreimers](https://github.com/sreimers/) |
 | auloop        | Audio-loop test module | |
 | avcapture     | Video source using iOS AVFoundation video capture | |
-| avcodec       | Video codec using FFmpeg/libav libavcodec | |
-| avfilter      | Video filter using FFmpeg/libav libavfilter | [mkurkov](https://github.com/mkurkov/) |
-| avformat      | Video source using FFmpeg/libav libavformat | |
+| avcodec       | Video codec using FFmpeg/libav libavcodec         | @alfredh |
+| avfilter      | Video filter using FFmpeg/libav libavfilter       | [mkurkov](https://github.com/mkurkov/) |
+| avformat      | Video source using FFmpeg/libav libavformat       | |
 | b2bua         | Back-to-Back User-Agent (B2BUA) module | |
-| cairo         | Cairo video source | |
+| cairo         | Cairo video source                                | (deprecate?) |
 | codec2        | Codec2 low bit rate speech codec | |
 | cons          | UDP/TCP console UI driver | |
 | contact       | Contacts module | |
-| coreaudio     | Apple macOS Coreaudio driver | |
+| coreaudio     | Apple macOS Coreaudio driver                      | @alfredh |
 | ctrl_dbus     | Communication channel to control and monitor Baresip via DBUS | [cspiel1](https://github.com/cspiel1) |
 | ctrl_tcp      | TCP control interface using JSON payload | [jmillan](https://github.com/jmillan/)|
 | debug_cmd     | Debug commands | |
 | directfb      | DirectFB video display module | Gary Metalle |
 | dshow         | Windows DirectShow video source | |
-| dtls_srtp     | DTLS-SRTP end-to-end encryption | |
+| dtls_srtp     | DTLS-SRTP end-to-end encryption               | @alfredh |
 | ebuacip       | EBU ACIP (Audio Contribution over IP) Profile | Ola Palm, Jim Eld |
 | echo          | Echo server module | [sreimers](https://github.com/sreimers/) |
 | evdev         | Linux input driver | [cspiel1](https://github.com/cspiel1) |
 | fakevideo     | Fake video input/output driver | Gary Metalle |
-| g711          | G.711 audio codec | |
+| g711          | G.711 audio codec | @alfredh |
 | g722          | G.722 audio codec | |
 | g7221         | G.722.1 audio codec | |
 | g726          | G.726 audio codec | |
@@ -45,13 +45,11 @@ Modules without a maintainer name is maintained by @alfredh.
 | gst_video     | Gstreamer 1.0 video codec | |
 | gtk           | GTK+ 2.0 UI | Unmaintained |
 | gzrtp         | ZRTP module using GNU ZRTP C++ library | |
-| h265          | H.265 video codec | |
 | httpd         | HTTP webserver UI-module | |
 | httpreq       | HTTP request client connection | [cspiel1](https://github.com/cspiel1) |
 | i2s           | I2S (Inter-IC Sound) audio driver | [cspiel1](https://github.com/cspiel1) |
-| ice           | ICE protocol for NAT Traversal | |
-| ilbc          | iLBC audio codec | |
-| isac          | iSAC audio codec | |
+| ice           | ICE protocol for NAT Traversal | @alfredh |
+| ilbc          | iLBC audio codec | (deprecate?) |
 | jack          | JACK Audio Connection Kit audio-driver | |
 | l16           | L16 audio codec | |
 | menu          | Interactive menu | |
@@ -63,9 +61,8 @@ Modules without a maintainer name is maintained by @alfredh.
 | natpmp        | NAT Port Mapping Protocol (NAT-PMP) module | |
 | omx           | OpenMAX IL video display module | |
 | opengl        | OpenGL video output | |
-| opengles      | OpenGLES video output | |
 | opensles      | OpenSLES audio driver | |
-| opus          | OPUS Interactive audio codec | |
+| opus          | OPUS Interactive audio codec | @alfredh |
 | oss           | Open Sound System (OSS) audio driver | (Deprecated) |
 | pcp           | Port Control Protocol (PCP) module | |
 | plc           | Packet Loss Concealment (PLC) using spandsp | |
@@ -74,7 +71,7 @@ Modules without a maintainer name is maintained by @alfredh.
 | presence      | Presence module | |
 | rtcpsummary   | RTCP summary module | |
 | rst           | Radio streamer using mpg123 | |
-| sdl2          | Simple DirectMedia Layer v2 (SDL2) video output driver | |
+| sdl           | Simple DirectMedia Layer v2 (SDL2) video output driver | |
 | selfview      | Video selfview module | |
 | serreg        | Serial registration mode | [cspiel1](https://github.com/cspiel1) |
 | snapshot      | Save video-stream as PNG images | |
