@@ -6,9 +6,6 @@ You are welcome to add entries, please add your name next to it [My name]
 
 * Add support for G.729 audio codec (Free License)
 
-* Enhance audio pipeline to support sample-rate conversion, add modules
-  using external resamplers (e.g. libresample)
-
 * audiounit: upgrade to latest iOS AVAudioSession API
 
 * webrtc_aec: upgrade to the latest WebRTC SDK API
@@ -52,10 +49,8 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 
 * Add support for SCTP in addition to UDP, TCP and TLS.
 
-## Signaling
 
-* ~~Add support for Websocket-transport for SIP (RFC 7118)
-  https://github.com/alfredh/baresip/issues/92~~
+## Signaling
 
 * Private Extensions to the Session Initiation Protocol (SIP) for
   Asserted Identity within Trusted Networks
@@ -78,9 +73,10 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 
 * Add examples for the different control interfaces and outputs, for easier choice of web/tcp/event/CLI parsing. (Matthias Šubik)
 
+
 ## Security
 
-* Add support for SIP over TLS SNI (Server Name Indication)
+* ~~Add support for SIP over TLS SNI (Server Name Indication)~~
 
 * SIP/TLS Verify server certificate.
   https://tools.ietf.org/html/rfc5922
@@ -95,9 +91,7 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 * Add support for SIP stack multi-homing (listen on all IP addresses and in outgoing requests
   choose source IP address based on OS route to destination address)
 
-* ~~Support mosquitto (MQTT) protocol over TLS~~
-
-* Intercom/paging/MOH support 
+* ~~Intercom/paging/MOH support ~~
 
   (https://tools.ietf.org/html/rfc5373 (?))
   
@@ -112,10 +106,9 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 
 * Add a command to (un)register UA [jose1711]
 
-* Deprecate or remove RFC 5168 XML Schema for Media Control
-* add support for sending DTMF tones for A B C D
+* Add support for sending DTMF tones for A B C D
 
 
 ## WebRTC Protocols
 
-* Bundle (https://tools.ietf.org/html/draft-ietf-mmusic-sdp-bundle-negotiation-54)
+* Bundle (https://tools.ietf.org/html/rfc8843)
