@@ -61,7 +61,6 @@ Modules without a maintainer name is maintained by @alfredh.
 | mwi           | Message Waiting Indication | |
 | natpmp        | NAT Port Mapping Protocol (NAT-PMP) module | |
 | omx           | OpenMAX IL video display module | |
-| opengl        | OpenGL video output | |
 | opensles      | OpenSLES audio driver | |
 | opus          | OPUS Interactive audio codec | @alfredh |
 | oss           | Open Sound System (OSS) audio driver | (Deprecated) |
