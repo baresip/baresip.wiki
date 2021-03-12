@@ -10,6 +10,8 @@ You are welcome to add entries, please add your name next to it [My name]
 
 * webrtc_aec: upgrade to the latest WebRTC SDK API
 
+* move aulevel api/functions to librem
+
 
 ## Video
 
@@ -19,6 +21,8 @@ You are welcome to add entries, please add your name next to it [My name]
   Merge v4l2.so and v4l2_codec.so modules.
 
 * sdl: Preserve aspect ratio in video display (fullscreen mode)
+
+* move h264 api/functions to librem
 
 
 ## Media
