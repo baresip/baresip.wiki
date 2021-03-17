@@ -1,5 +1,5 @@
 # Multicast module usage:
-The module/multicast is an easy to use tool to send and receive RTP streams without the need of SIP and SDP. The main use-case are announcements. This means the multicast module sends an RTP stream to a multicast IP address. On the other side there are multiple listeners that binds to this multicast address and play the announcement simultaneously. Users are able to start an arbitrary number of outgoing RTP streams. To receive streams, the module implements a receiver including a priority logic, since mixing multiple incoming streams makes no sense. The multicast receiver logic holds up to 255 different listeners configured via the baresip commands defined later on this page or the baresip config file. A listener is configured by IP address, port number and a positive priority value. This tuple has to be unique. The listener with the priority 1 is the most important. An incoming RTP stream with priority 1 will stop all other multicast listeners. While a SIP call has an even higher priority.
+The module/multicast is an easy to use tool to send and receive RTP streams without the need of SIP and SDP. The main use-case are announcements. This means the multicast module sends an RTP stream to a multicast IP address. On the other side there are multiple listeners that binds to this multicast address and play the announcement simultaneously. Users are able to start an arbitrary number of outgoing RTP streams. To receive streams, the module implements a receiver including a priority logic, since mixing multiple incoming streams makes no sense. The multicast receiver logic holds up to 255 different listeners configured via the baresip commands defined later on this page or the baresip config file. A listener is configured by IP address, port number and a positive priority value. This tuple has to be unique. The listener with the priority 1 is the most important. An incoming RTP stream with priority 1 will stop all other multicast listeners. The section **Call priority** describes the interaction with incoming, outgoing and established calls.
 
 ## Information command:
 * `/mcinfo`: Shows all multicast relevant information
@@ -26,6 +26,13 @@ From time to time it is useful to configure a predefined list of multicast recei
 * multicast_listener <IPv4|IPv6>:\<PORT\>
 
 The line numbers are directly connected to its priorities. In the example above, one configured the two receivers with priority **1** and **4** while **2** and **3** are empty. A user may configure the empty priorities later on with the command `/mcreg` or change some priorities.
+
+## Call priority:
+With the call priority, a user can define multicast streams which does have a higher priority than a call. It is enabled by adding the following line in the baresip config file.
+* multicast_call_prio <0-255>
+
+To ensure the highest priority for a call, just remove the config parameter or assign the value 0.
+If a stream is running with higher priority than a call, the module prevent all incoming calls by returning the SIP code 480. In the same time the module prevents the user to initiate outgoing calls. Call which are already established are set onhold until the high priority stream is done. The call is resumed automatically.
 
 ## Supported Audio codecs:
 * PCMU (codec module G711)
