@@ -418,7 +418,7 @@ default: 0
 ### `dns_server`
 value: <IP>:<port>
 
-Optionally specify up to four DNS server. If not specified they are retrieved
+Optionally specify up to four static DNS server. If not specified they are retrieved
 from the system (e.g. /etc/resolve.conf)
 
 default: not specified
@@ -426,8 +426,7 @@ default: not specified
 ### `dns_fallback`
 value: <IP>:<port>
 
-Same like `dns_server`. Have to ask @sreimers what was his intention. The
-"fallback" flag seems to have no influence.
+If no dns server is detected the dns_fallback is used.
 
 default: not specified
 
