@@ -426,7 +426,7 @@ default: not specified
 ### `dns_fallback`
 value: <IP>:<port>
 
-If no dns server is detected the dns_fallback is used.
+If no dns server is detected/available the dns_fallback is used (extends the system ones).
 
 default: not specified
 
