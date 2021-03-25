@@ -419,7 +419,7 @@ default: 0
 value: <IP>:<port>
 
 Optionally specify up to four static DNS server. If not specified they are retrieved
-from the system (e.g. /etc/resolve.conf)
+from the system (e.g. /etc/resolv.conf)
 
 default: not specified
 
