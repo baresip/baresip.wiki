@@ -12,7 +12,6 @@ You are welcome to add entries, please add your name next to it [My name]
 
 * move aulevel api/functions to librem
 
-
 ## Video
 
 * Video recording using video filter with hardware encoding
@@ -48,8 +47,6 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 
 * Add support for tunneling of RTP/UDP over TURN over TCP/TLS.
   (UDP transport from TURN Server to Peer).
-
-* Add a module that supports RTP Multicast paging from Algo, CyberData and Polycom devices (sometimes called Multicast Slaves)
 
 * Add support for SCTP in addition to UDP, TCP and TLS.
 
@@ -106,11 +103,11 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
   See: https://freeswitch.org/confluence/display/FREESWITCH/Intercom
   See: https://tools.ietf.org/html/rfc5359 - Session Initiation Protocol Service Examples
 
-* Implement audio priority for the audio_player so that a page/intercom can be heard during an active call (for example).
-
 * Add a command to (un)register UA [jose1711]
 
 * Add support for sending DTMF tones for A B C D
+
+* libre: A lot of small SIP speakers don't enforce even UDP port number for RTP, so should baresip?
 
 
 ## WebRTC Protocols
