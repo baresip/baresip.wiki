@@ -18,7 +18,7 @@ The file config in the configuration directory supports these settings for the
 core of baresip. Configuration settings that are module specific can be found
 on the wiki pages of the specific modules.
 
-### poll\_method
+### `poll_method`
 values: `epoll, kqueue, poll, select`
 
 The polling method used.
@@ -26,38 +26,43 @@ The polling method used.
 default: baresip detects the best polling method available on the system.
 
 
-### sip\_listen
+### `sip_listen`
 typical value: `0.0.0.0:5060`
 
 Optionally specify the local IP address and port to listen on incoming SIP
-requests. For TLS the port number +1 will be applied.
+requests. For TLS the port number +1 will be applied. If not set baresip opens
+a UDP, a TCP socket with arbitrary port number _p_. Each for the local IPv4 and
+IPv6 address. Additionally an IPv4 and an IPv6 socket for TLS are opened onport
+_p_+1.
 
 E.g. to bind to socket 5060 use:
 ```
 sip_listen 0.0.0.0:5060
 ```
 
-default: Not set. Which means that baresip opens a UDP, a TCP socket and if
-with arbitrary port number _p_. Each for the local IPv4 and IPv6 address.
-Additionally an IPv4 and an IPv6 socket for TLS are opened on port _p_+1.
+This opens UDP and TCP sockets on port 5060 for IPv4 and IPv6 on the local IP
+address of the network interface specified with `net_interface`. And this opens
+also two TCP socket for TLS on port 5061, one for IPv4 and one for IPv6.
 
-### sip\_certificate
+default: not set.
+
+### `sip_certificate`
 typical value: `cert.pem`
 
 TLS certificate used to identify this device.
 
-default: Not set.
+default: not set.
 
-### sip\_cafile
+### `sip_cafile`
 typical value: `/etc/ssl/certs/ca-certificates.crt`
 
 TLS trusted certificate file that may contain multiple CA certificates in PEM
 format.
 
-default: Not set.
+default: not set.
 
-### sip\_trans\_def
-values: udp, tcp, tls, ws, wss
+### `sip_trans_def`
+values: `udp, tcp, tls, ws, wss`
 
 The default transport protocol for outgoing peer-to-peer calls. This is used
 only if there are multiple local accounts (regint=0) with different transport
@@ -78,8 +83,8 @@ sip_trans_def		tls
 
 default: `udp`
 
-### sip\_verify\_server
-values: yes, no
+### `sip_verify_server`
+values: `yes, no`
 
 Set this to yes if for SIP TLS the peer certificate should be verified.
 A value of `no` means that the peer is not verified. Then SIP TLS security is
@@ -87,14 +92,14 @@ reduced to only encrypt the SIP packets.
 
 default: `no`
 
-### call\_local\_timeout
+### `call_local_timeout`
 values in seconds.
 
 Local timeout for incoming calls.
 
 default: 120
 
-### call\_max\_calls
+### `call_max_calls`
 values: positive integer
 
 Maximum number of calls allowed. Used to reject incoming calls.
@@ -102,10 +107,82 @@ Maximum number of calls allowed. Used to reject incoming calls.
 default: 4 
 
 
-### call\_hold\_other\_calls
-values: yes, no
+### `call_hold_other_calls`
+values: `yes, no`
 
 Ensures that only one call can be active (established and not put on-hold
 locally).
 
-default: yes
+default: `yes`
+
+### `audio_path`
+
+The path where the audio files for the ring, ringback and error tones are
+located.
+
+default: `/usr/local/share/baresip`
+
+### `audio_player`
+value: `<module>,<device>`
+
+The baresip module and the speaker device used for audio playback of incoming
+speech and the ring, ringback and error tones.
+
+default: `alsa,default`
+
+### `audio_source`
+value: `<module>,<device>`
+
+The baresip module and the microphone device used for audio recording of the
+local speech.
+
+default: `alsa,default`
+
+### `audio_alert`
+value: `<module>,<device>`
+
+The baresip module and the speaker device used for audio playback of the signal
+tone for an incoming SIP text message.
+
+default: `alsa,default`
+
+### `ausrc_srate`
+
+typical values: 16000, 32000, 48000, ...
+
+Optionally bind the audio sample rate for the microphone recording to a
+specified value. If not set, the sample rate is chosen to fit the codecs sample
+rate. Thus no re-sampling has to be done.
+
+default: not set
+
+### `auplay_srate`
+
+typical values: 16000, 32000, 48000, ...
+
+Optionally bind the audio sample rate for the microphone recording to a
+specified value. If not set, the sample rate is chosen to fit the codecs sample
+rate. Thus no re-sampling has to be done.
+
+default: not set
+
+### `ausrc_channels`
+typical values: 0, 1, 2
+
+Optionally set the number of channels of the microphone. A value of zero means
+that the channel number is chosen to fit the codecs channel number. Thus no
+re-sampling has to be done.
+
+default: 0
+
+### `auplay_channels`
+typical values: 0, 1, 2
+
+Optionally set the number of channels of the speaker device. A value of zero
+means that the channel number is chosen to fit the codecs channel number. Thus
+no re-sampling has to be done.
+
+default: 0
+
+
+soon more ...
