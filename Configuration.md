@@ -148,7 +148,7 @@ default: `alsa,default`
 
 ### `ausrc_srate`
 
-typical values: 16000, 32000, 48000, ...
+typical values: `16000, 32000, 48000, ...`
 
 Optionally bind the audio sample rate for the microphone recording to a
 specified value. If not set, the sample rate is chosen to fit the codecs sample
@@ -158,7 +158,7 @@ default: not set
 
 ### `auplay_srate`
 
-typical values: 16000, 32000, 48000, ...
+typical values: `16000, 32000, 48000, ...`
 
 Optionally bind the audio sample rate for the microphone recording to a
 specified value. If not set, the sample rate is chosen to fit the codecs sample
@@ -167,22 +167,90 @@ rate. Thus no re-sampling has to be done.
 default: not set
 
 ### `ausrc_channels`
-typical values: 0, 1, 2
+typical values: `0, 1, 2`
 
 Optionally set the number of channels of the microphone. A value of zero means
 that the channel number is chosen to fit the codecs channel number. Thus no
 re-sampling has to be done.
 
-default: 0
+default: `0`
 
 ### `auplay_channels`
-typical values: 0, 1, 2
+typical values: `0, 1, 2`
 
 Optionally set the number of channels of the speaker device. A value of zero
 means that the channel number is chosen to fit the codecs channel number. Thus
 no re-sampling has to be done.
 
-default: 0
+default: `0`
 
+### `audio_txmode`
+values: `poll, thread`
 
-soon more ...
+default: `poll`
+
+### `audio_level`
+values: no
+
+default: `no`
+
+### `ausrc_format`
+values: `s16, float, s24_3le`
+
+Sample format of the microphone device.
+
+default: `s16`
+
+### `auplay_format`
+values: `s16, float, s24_3le`
+
+Sample format of the speaker device.
+
+default: `s16`
+
+### `auenc_format`
+values: `s16, float, s24_3le`
+
+Sample format of the audio encoder.
+
+default: `s16`
+
+### `audec_format`
+values: `s16, float, s24_3le`
+
+Sample format of the audio decoder.
+
+default: `s16`
+
+### `audio_buffer`
+values: `<min>-<max>`
+
+Optionally change the default audio buffer for the remote speech located before
+the speaker device. Note: See also setting `jitter_buffer_delay`!
+
+default: 20-160		# ms
+
+### `video_source`
+value: `<module>,<device>`
+typical value: `v4l2,/dev/video0`
+
+The camera module and device used for SIP video calls.
+
+default: not set
+
+### `video_display`
+value: `<module>,<device>`
+typical value: `v4l2,/dev/video0`
+
+The video display module and device used for SIP video calls.
+
+default: not set
+
+### `video_size`
+value: `<width>,<height>`
+
+The camera and encoding resolution. Is also used for video decoding and depends
+on the decoder how it is used.
+
+default: `640,480`
+
