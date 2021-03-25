@@ -18,6 +18,7 @@ The file config in the configuration directory supports these settings for the
 core of baresip. Configuration settings that are module specific can be found
 on the wiki pages of the specific modules.
 
+## Core
 ### `poll_method`
 values: `epoll, kqueue, poll, select`
 
@@ -25,7 +26,7 @@ The polling method used.
 
 default: baresip detects the best polling method available on the system.
 
-
+## SIP
 ### `sip_listen`
 typical value: `0.0.0.0:5060`
 
@@ -66,7 +67,7 @@ values: `udp, tcp, tls, ws, wss`
 
 The default transport protocol for outgoing peer-to-peer calls. This is used
 only if there are multiple local accounts (regint=0) with different transport
-protocol.
+protocols.
 
 E.g. If you want to allow for outgoing peer-to-peer calls only TLS, then
 specify an account:
@@ -92,6 +93,7 @@ reduced to only encrypt the SIP packets.
 
 default: `no`
 
+## Call
 ### `call_local_timeout`
 values in seconds.
 
@@ -115,12 +117,15 @@ locally).
 
 default: `yes`
 
+## Audio
 ### `audio_path`
+value: `<path>`
+typical value: `/usr/local/share/baresip`
 
-The path where the audio files for the ring, ringback and error tones are
-located.
+Optionally you may specify the path where the audio files for the ring,
+ringback and error tones are located.
 
-default: `/usr/local/share/baresip`
+default: depends on the build target system
 
 ### `audio_player`
 value: `<module>,<device>`
@@ -187,10 +192,20 @@ default: `0`
 ### `audio_txmode`
 values: `poll, thread`
 
+The RTP transmission mode for audio.
+- `poll`: The microphone read thread also does RTP sending. Should be
+                    used for low latency sending.
+- `thread`: A separate thread for RTP sending reduces the jitter for outgoing
+            audio RTP packets. Should be used if the audio source device
+            (the microphone) has too high jitter.
+
 default: `poll`
 
 ### `audio_level`
-values: no
+values: `yes, no`
+
+Enables client-to-mixer audio level RTP Header Extension. The audio volume is
+computed and sent with the RTP packet.
 
 default: `no`
 
@@ -226,21 +241,26 @@ default: `s16`
 values: `<min>-<max>`
 
 Optionally change the default audio buffer for the remote speech located before
-the speaker device. Note: See also setting `jitter_buffer_delay`!
+the speaker device. The audio buffer has to be chosen large enough to
+compensate the expected network jitter, except the adaptive jitter buffer is
+used.
+
+Note: See also settings `jitter_buffer_type` and `jitter_buffer_delay`!
 
 default: 20-160		# ms
 
+## Video
 ### `video_source`
-value: `<module>,<device>`
-typical value: `v4l2,/dev/video0`
+- value: `<module>,<device>`
+- typical value: `v4l2,/dev/video0`
 
 The camera module and device used for SIP video calls.
 
 default: not set
 
 ### `video_display`
-value: `<module>,<device>`
-typical value: `v4l2,/dev/video0`
+- value: `<module>,<device>`
+- typical value: `v4l2,/dev/video0`
 
 The video display module and device used for SIP video calls.
 
@@ -249,8 +269,251 @@ default: not set
 ### `video_size`
 value: `<width>,<height>`
 
-The camera and encoding resolution. Is also used for video decoding and depends
-on the decoder how it is used.
+The camera resolution. Is also used for video filters and depends on the
+filter module how it is used.
 
 default: `640,480`
 
+### `video_bitrate`
+value: a integer in `[bit/s]`
+
+The upper limit for bit rate of the outgoing video stream used by the encoder
+and to compute a burst value to limit the number of RTP packets sent in one
+burst.
+
+default: `1000000`
+
+### `video_fps`
+value: a float in `[frames/s]`
+
+The video frame rate that will be offered during the SDP handshake. It will
+also be used if no frame rate was handled out during SDP handshake for:
+- the camera frame rate
+- the encoder frame rate
+- for optional video filters
+
+default:  `30`
+
+### `video_fullscreen`
+values: `yes, no`
+
+Full screen flag for the video display.
+
+default: yes
+
+### `videnc_format`
+values: `yuv420p,yuyv422,uyvy422,rgb32,argb,rgb565,rgb555,nv12,nv21,yuv444p`
+
+Video camera and encoding pixel format. Also used for optional video filters.
+If, however the camera pixel format does not match the configured value, then a
+software pixel format conversion is applied before encoding.
+
+default: `yuv420p`
+
+## AVT - Audio/Video Transport
+### `rtp_tos`
+
+Type Of Service (TOS) setting for RTP socket
+
+default: `184`
+
+### `rtp_ports`
+value: `<min>-<max>`
+
+The port range for RTP listen sockets.
+
+default: `1024-49152`
+
+### `rtp_bandwidth`
+- value: `<min>,<max>` in `[kbit/s]`
+- typical value: `512-1024`
+
+Optionally you may specify the RTP bandwidth that will be put in the SDP media
+as bandwidth field for audio and video. If specified then the bandwidth for
+audio is set to a fixed value of `128 kbit/s`. The video gets the bandwidth
+`rtp_bandwidth - 128 kbit/s`.
+
+default: not set
+
+### `rtcp_mux`
+value: `yes, no`
+
+Flag for RFC-5761 RTCP multiplexing. This enables multiplexing of RTP data and
+control packets on a single port.
+
+default: no
+
+### `jitter_buffer_type`
+value: `off, fixed, adaptive`
+
+Select the type of jitter buffer used for incoming RTP audio.
+- `off`: No jitter buffer is used.
+- `fixed`: The jitter buffer has fixed size and only does packet reordering.
+- `adaptive`: The jitter buffer has a dynamic size which is controlled by
+              the jitter computed from the packet arrival time.
+
+In the adaptive mode the put and get to and from the jitter buffer are done in
+different threads. This helps to avoid buffer underruns during writing samples
+to the audio speaker device. This method also does packet reordering like in
+fixed mode.
+
+default: `fixed`
+
+### `jitter_buffer_delay`
+value: `<min>-<max>` in number of packets
+
+The size of the jitter buffer. If a `fixed` jitter buffer type is used then
+most of the time there will be `min` or `min + 1` packets in the jitter buffer.
+After a packet is put into the jitter buffer immediately one packet is taken
+out of it and decoded. Re-ordering can be done only if enough packets are in
+the buffer. So `min` has to be big enough.
+
+If the adaptive jitter buffer is used, then the `min` value can be `1` to have
+a low latency. If the incoming RTP packets have a high jitter, then the number
+of packets will be increased up to `max`.
+
+Note: After the jitter buffer packets are decoded they are put into an audio
+buffer. If the fixed jitter buffer is used or none, then this audio buffer
+should be chosen big enough to compensate the network jitter. If the adaptive
+jitter buffer is used, the audio buffer can be chosen minimal for a low audio
+latency.
+
+default: `fixed`
+
+### `jitter_buffer_wish`
+value: integer for the number of packets
+
+The optional wish size of the jitter buffer is used in the adaptive jitter
+buffer mode.
+It waits at the start of the RTP stream until the specified number of packets
+had been collected before the first packet is provided to the audio decoder.
+
+This value should be in the range of the `jitter_buffer_delay`. This setting
+can be specified if the network or the incoming RTP stream is expect to have
+a high jitter. In this case buffer underruns at the beginning can be avoided
+by an adequate value for this setting.
+
+A value of zero means that `jitter_buffer_delay min` is used also for the wish
+size.
+
+default: 0
+
+### `rtp_stats`
+values: `yes, no`
+
+Flag for an optional RTP statistics output at the end of the call.
+
+default: `no`
+
+### `rtp_timeout`
+value: integer in `[s]`
+
+A optional timeout for incoming RTP packets after which a call should be
+terminated. A value of zero means that there is no timeout and a call without
+incoming RTP is kept running until terminated manually.
+
+default: 0
+
+## Network
+### `dns_server`
+value: <IP>:<port>
+
+Optionally specify up to four DNS server. If not specified they are retrieved
+from the system (e.g. /etc/resolve.conf)
+
+default: not specified
+
+### `dns_fallback`
+value: <IP>:<port>
+
+Same like `dns_server`. Have to ask @sreimers what was his intention. The
+"fallback" flag seems to have no influence.
+
+default: not specified
+
+### `net_interface`
+- value: a string
+- typical value: `eth0`
+
+Optionally you may specify the network interface used. If not specified baresip
+will detect the network interface that is connected to the internet.
+
+default: not specified
+
+##  Play tones
+### `file_ausrc`
+value: `<module>`
+typical values: `gst`,`aufile`, or any audio source that reads from a file
+
+Optionally you may specify a module that should be used to read and decode an
+audio file in order to play ring or other tones. If not specified the internal
+WAV file reader that is provided by the library rem is used.
+
+Note: If the internal WAV file reader is used, then the whole WAV file is read
+and hold in RAM. Then the playback is done. Where as if `file_ausrc` is set,
+then reading and decoding of samples is done in junks which are written to the
+audio speaker immediately.
+
+default: not specified
+### `file_srate`
+typical values: `8000,16000,32000,...`
+
+Optional sample rate for tones played with module defined with `file_ausrc`.
+It depends on the module used if this setting is used or not. E.g.
+- module `aufile` is able to read the sample rate form the WAV header and use
+  this for the playback,
+- in contrast to module `gst`. This uses `16000` as default sample rate which
+  can be overwritten by this setting. If the sample rate of the file does not
+  match this setting, gstreamer will do re-sampling.
+
+### `file_channels`
+values: `1, 2`
+
+Optional number of channels for tones played with module specified with
+`file_ausrc`. Similar statements as for `file_srate` apply also here.
+
+## Loading modules
+
+There are three different kinds of modules
+- normal modules: Are loaded and initialized first and hold in a module list.
+  These kind of modules implement baresip audio/video sources, filter, codecs
+  and player. They may also register User-Interfaces or media encryption
+  processors. Sometimes they also register commands.
+
+- temporary modules: Are loaded at startup and after initialization immediately
+  unloaded. They are not kept in the module list.
+
+- application modules: Are loaded and initialized last and also put in the
+  module list. They contain application specific functions. The main purpose of
+  an application module is to register commands that define the API to the user
+  or an external application process. These commands can be called via a
+  User-Interface module by the user or by a module that provides an interprocess
+  communication channel.
+
+
+### `module_path`
+value: <path>
+typical value: `/usr/local/lib/baresip/modules`
+
+Optionally specify the path where your module libraries are located.
+
+default: depends on the build target system
+
+### `module`
+value: <module>.so
+
+Loads a normal module.
+
+### `module_tmp`
+value: <module>.so
+
+Loads a temporary module.
+
+### `module_app`
+value: <module>.so
+
+Loads an application module.
+
+## Accounts 
+
+... comming soon ...
