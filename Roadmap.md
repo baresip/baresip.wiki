@@ -8,7 +8,7 @@ You are welcome to add entries, please add your name next to it [My name]
 
 * audiounit: upgrade to latest iOS AVAudioSession API
 
-* webrtc_aec: upgrade to the latest WebRTC SDK API
+* webrtc_aec: upgrade to the latest WebRTC SDK API (not a small task)
 
 * move aulevel api/functions to librem
 
@@ -17,10 +17,6 @@ You are welcome to add entries, please add your name next to it [My name]
 
 * Add video codec (enum vidcodec_id) to vidsrc API. Enable video passthrough in avformat.so
   Merge v4l2.so and v4l2_codec.so modules.
-
-* ~~sdl: Preserve aspect ratio in video display (fullscreen mode)~~
-
-* move h264 api/functions to librem
 
 * Video recording using video filter with hardware encoding
 
