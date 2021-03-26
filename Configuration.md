@@ -13,10 +13,18 @@ In your config directory you find these files:
 | contacts | Contacts (address book) |
 | uuid     | Universally Unique Identifier |
 
-## Global configuration
-The file config in the configuration directory supports these settings for the
-core of baresip. Configuration settings that are module specific can be found
-on the wiki pages of the specific modules.
+The file config in the configuration directory supports the following settings
+for the core of baresip whose code is located in the `src` directory.
+Configuration settings that are module specific can be found on the wiki pages
+of the specific modules.
+
+The accounts file is documented here
+[Accounts](https://github.com/baresip/baresip/wiki/Accounts).
+
+You find an example for the config file in the baresip repository in:
+```
+docs/examples/config
+```
 
 ## Core
 ### `poll_method`
@@ -416,7 +424,7 @@ default: 0
 
 ## Network
 ### `dns_server`
-value: <IP>:<port>
+value: `<IP>:<port>`
 
 Optionally specify up to four static DNS server. If not specified they are retrieved
 from the system (e.g. /etc/resolv.conf)
@@ -424,9 +432,9 @@ from the system (e.g. /etc/resolv.conf)
 default: not specified
 
 ### `dns_fallback`
-value: <IP>:<port>
+value: `<IP>:<port>`
 
-If no dns server is detected/available the dns_fallback is used (extends the system ones).
+If no dns server is detected/available the `dns_fallback` is used (extends the system ones).
 
 default: not specified
 
@@ -512,7 +520,3 @@ Loads a temporary module.
 value: <module>.so
 
 Loads an application module.
-
-## Accounts 
-
-... comming soon ...
