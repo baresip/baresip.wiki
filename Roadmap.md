@@ -10,7 +10,7 @@ You are welcome to add entries, please add your name next to it [My name]
 
 * webrtc_aec: upgrade to the latest WebRTC SDK API (not a small task)
 
-* move aulevel api/functions to librem
+* ~~move aulevel api/functions to librem~~
 
 
 ## Video
