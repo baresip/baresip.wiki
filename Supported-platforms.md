@@ -25,10 +25,10 @@
 | RHEL 7           | `yum install epel-release`, then `yum install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
 | RHEL 8           | `dnf install epel-release`, then `dnf install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
 | Raspberry Pi OS  |                                              | [Andrew Webster](https://github.com/webstean)     |
-| Ubuntu 14.04     |                                              | (Not sup)    |
-| Ubuntu 15.04     |                                              |              |
-| Ubuntu 16.04 (Xenial)|                                              | Mr. Travis   |
+| Ubuntu 16.04 (Xenial)|                                              | (Not sup)   |
 | Ubuntu 17.04 (Zesty) | https://packages.ubuntu.com/zesty/baresip | Debian VoIP team |
+| Ubuntu 18.04 (Bionic) | https://packages.ubuntu.com/bionic/baresip |              |
+| Ubuntu 20.04 (Focal)  | https://packages.ubuntu.com/focal/baresip   |              |
 | Ubuntu mobile (15.04) | http://www.unixarea.de/bq-baresip.tgz | [Matthias Apitz](guru@unixarea.de) | 
 ----
 
