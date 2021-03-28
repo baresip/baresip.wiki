@@ -41,8 +41,6 @@ at any time. Modules in alphabetical order.
 | av1            | YUV420P | -       | -       | -       | -    | -    | -    | -     | -      | -      |
 | avcodec        | YUV420P | YUV444P | -       | -       | NV12 | NV21 | -    | -     | -      | -      |
 | gst_video      | YUV420P | -       | -       | -       | -    | -    | -    | -     | -      | -      |
-| gst_video1     | YUV420P | -       | -       | -       | -    | -    | -    | -     | -      | -      |
-| h265           | YUV420P | YUV444P | -       | -       | NV12 | NV21 | -    | -     | -      | -      |
 | v4l2_codec     | -       | -       | -       | -       | -    | -    | -    | -     | -      | -      | Opaque |
 | vp8            | YUV420P | -       | -       | -       | -    | -    | -    | -     | -      | -      |
 | vp9            | YUV420P | -       | -       | -       | -    | -    | -    | -     | -      | -      |
