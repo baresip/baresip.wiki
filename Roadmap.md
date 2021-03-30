@@ -4,11 +4,11 @@ You are welcome to add entries, please add your name next to it [My name]
 
 ## Audio
 
-* Add support for G.729 audio codec (Free License)
-
 * audiounit: upgrade to latest iOS AVAudioSession API
 
 * webrtc_aec: upgrade to the latest WebRTC SDK API (not a small task)
+
+* Add support for G.729 audio codec (Free License)
 
 
 ## Video
@@ -28,11 +28,6 @@ and only read the settings from local config when calling another party
 
 
 ## Media transport
-
-* Congestion control. candidates:
-  - https://tools.ietf.org/html/draft-ietf-rmcat-gcc-02 (Preferred)
-  - https://tools.ietf.org/html/draft-ietf-rmcat-nada-13
-  - https://github.com/EricssonResearch/scream
 
 * Improve packetloss handling for video and/or add support for FEC/retransmission.
 
@@ -95,3 +90,5 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 ## WebRTC Protocols
 
 * Bundle (https://tools.ietf.org/html/rfc8843)
+
+* Congestion control. https://tools.ietf.org/html/draft-ietf-rmcat-gcc-02
