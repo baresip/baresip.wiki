@@ -8,8 +8,6 @@ You are welcome to add entries, please add your name next to it [My name]
 
 * webrtc_aec: upgrade to the latest WebRTC SDK API (not a small task)
 
-* Add support for G.729 audio codec (Free License)
-
 
 ## Video
 
