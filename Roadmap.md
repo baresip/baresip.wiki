@@ -6,7 +6,6 @@ You are welcome to add entries, please add your name next to it [My name]
 
 * audiounit: upgrade to latest iOS AVAudioSession API
 
-* webrtc_aec: upgrade to the latest WebRTC SDK API (not a small task)
 
 
 ## Video
@@ -85,6 +84,9 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 
 * libre: A lot of small SIP speakers don't enforce even UDP port number for RTP, so should baresip?
 
+* webrtc_aec: upgrade to the latest WebRTC SDK API (use webrtc::AudioProcessing api)
+  investigate usage of webrtc-audio-processing package
+  (needs help and support from the community)
 
 ## WebRTC Protocols
 
