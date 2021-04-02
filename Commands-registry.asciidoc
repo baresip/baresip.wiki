@@ -93,11 +93,11 @@ D      Dial current contact
 E      Cycle video encoder
 F
 G
-H      Hold previous call
+H
 I      Send Re-INVITE
 J
 K
-L      Resume previous call
+L
 M      Message current contact
 N
 O
