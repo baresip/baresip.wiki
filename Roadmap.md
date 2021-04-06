@@ -7,33 +7,32 @@ You are welcome to add entries, please add your name next to it [My name]
 * audiounit: upgrade to latest iOS AVAudioSession API
 
 
-
 ## Video
 
-* Add video codec (enum vidcodec_id) to vidsrc API. Enable video passthrough in avformat.so
-  Merge v4l2.so and v4l2_codec.so modules.
+* Add support in vidsrc API to receive compressed video frames (e.g. H264, VP8, etc)
+  Enable video passthrough in avformat.so module.
+  Merge v4l2.so and v4l2_codec.so modules, add preferred format to API
+  Decide location of each video packetizer (in the core or each module)
 
-* Video recording using video filter with hardware encoding
+* Save send/receive video-stream using video filter (hardware encoding?)
+  Can .y4m file be used as container?
 
 
 ## Media
 
 * Add support for audio/video playout with timestamp synchronization (lip sync)
 
-* Always try to mirror the dynamic RX fmtp settings for TX encoding (and fmtp signalisation) as callee
-and only read the settings from local config when calling another party
-
 
 ## Media transport
 
 * Improve packetloss handling for video and/or add support for FEC/retransmission.
 
+* Add support for tunneling of RTP/UDP over TURN over TCP/TLS.
+  (UDP transport from TURN Server to Peer).
+
 * Add support for loss-tolerant RTP payload for ISO MPEG-1/2 Layer III Audio "MPA-ROBUST" (RFC 5219)
 https://tech.ebu.ch/docs/tech/tech3326.pdf
 https://www.rfc-editor.org/rfc/rfc5219.txt
-
-* Add support for tunneling of RTP/UDP over TURN over TCP/TLS.
-  (UDP transport from TURN Server to Peer).
 
 * Add support for SCTP in addition to UDP, TCP and TLS.
 
@@ -57,9 +56,10 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 
 * Add support for attended call transfer.
 
-* Add support for conference [Ralf Weinbrecher / https://github.com/rwbr]
 
-* Add examples for the different control interfaces and outputs, for easier choice of web/tcp/event/CLI parsing. (Matthias Šubik)
+## Applications
+
+* Add support for audio conference [Ralf Weinbrecher / https://github.com/rwbr]
 
 
 ## Security
@@ -87,6 +87,9 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 * webrtc_aec: upgrade to the latest WebRTC SDK API (use webrtc::AudioProcessing api)
   investigate usage of webrtc-audio-processing package
   (needs help and support from the community)
+
+* Add examples for the different control interfaces and outputs, for easier choice of web/tcp/event/CLI parsing. (Matthias Šubik)
+
 
 ## WebRTC Protocols
 
