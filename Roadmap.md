@@ -10,9 +10,9 @@ You are welcome to add entries, please add your name next to it [My name]
 ## Video
 
 * Add support in vidsrc API to receive compressed video frames (e.g. H264, VP8, etc)
-  Enable video passthrough in avformat.so module.
-  Merge v4l2.so and v4l2_codec.so modules, add preferred format to API
-  Decide location of each video packetizer (in the core or each module)
+  - Enable video passthrough in avformat.so module.
+  - Merge v4l2.so and v4l2_codec.so modules, add preferred format to API
+  - Decide location of each video packetizer (in the core or each module)
 
 * Save send/receive video-stream using video filter (hardware encoding?)
   Can .y4m file be used as container?
