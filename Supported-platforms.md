@@ -19,7 +19,7 @@
 | FreeBSD 10.1     | http://www.freshports.org/audio/baresip/     |              |
 | iOS              | https://github.com/baresip/baresip-ios       |              |
 | Mac OS X         | `brew install baresip` or `port install baresip` |              |
-| Mingw32          | https://github.com/baresip/baresip-win32     |            |
+| mingw-w64          | https://github.com/baresip/baresip-win32     | [sreimers](https://github.com/sreimers) |
 | OpenBSD 5.7      | http://ports.su/telephony/baresip/baresip    | [Dmitrij D. Czarkoff](http://github.com/czarkoff) |
 | OpenWRT          |  https://github.com/openwrt/telephony        | Jiri Slachta |
 | RHEL 7           | `yum install epel-release`, then `yum install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
