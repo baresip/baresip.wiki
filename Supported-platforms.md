@@ -5,7 +5,7 @@
 
 | Platform/OS:     | Package:                                     |  Maintainer: |
 | ---------------- | -------------------------------------------- | ------------ |
-| Android 5.0+     | https://github.com/alfredh/baresip-android   | Alfred       |
+| Android 5.0+     | https://github.com/baresip/baresip-android   |              |
 | Arch Linux       | https://aur.archlinux.org/packages/baresip/  | [Dmitrij D. Czarkoff](http://github.com/czarkoff) |
 | CentOS 7         | `yum install epel-release`, then `yum install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
 | CentOS 8         | `dnf install epel-release`, then `dnf install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
@@ -17,19 +17,19 @@
 | Fedora 34        | `dnf install baresip`                        | [Robert Scheck](https://github.com/robert-scheck)  |
 | Fedora Rawhide   | `dnf install baresip`                        | [Robert Scheck](https://github.com/robert-scheck)  |
 | FreeBSD 10.1     | http://www.freshports.org/audio/baresip/     |              |
-| iOS              | https://github.com/alfredh/baresip-ios       | Alfred       |
-| Mac OS X         | `brew install baresip` or `port install baresip` | Alfred       |
-| Mingw32          | http://www.creytiv.com/pub/bin/win32/        | Alfred     |
+| iOS              | https://github.com/baresip/baresip-ios       |              |
+| Mac OS X         | `brew install baresip` or `port install baresip` |              |
+| Mingw32          | https://github.com/baresip/baresip-win32     |            |
 | OpenBSD 5.7      | http://ports.su/telephony/baresip/baresip    | [Dmitrij D. Czarkoff](http://github.com/czarkoff) |
 | OpenWRT          |  https://github.com/openwrt/telephony        | Jiri Slachta |
 | RHEL 7           | `yum install epel-release`, then `yum install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
 | RHEL 8           | `dnf install epel-release`, then `dnf install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
 | Raspberry Pi OS  |                                              | [Andrew Webster](https://github.com/webstean)     |
-| Ubuntu 16.04 (Xenial)|                                              | (Not sup)   |
-| Ubuntu 17.04 (Zesty) | https://packages.ubuntu.com/zesty/baresip | Debian VoIP team |
-| Ubuntu 18.04 (Bionic) | https://packages.ubuntu.com/bionic/baresip |              |
-| Ubuntu 20.04 (Focal)  | https://packages.ubuntu.com/focal/baresip   |              |
-| Ubuntu mobile (15.04) | http://www.unixarea.de/bq-baresip.tgz | [Matthias Apitz](guru@unixarea.de) | 
+| Ubuntu 16.04 (Xenial) |                                            | (Not sup)        |
+| Ubuntu 17.04 (Zesty)  | https://packages.ubuntu.com/zesty/baresip  | Debian VoIP team |
+| Ubuntu 18.04 (Bionic) | https://packages.ubuntu.com/bionic/baresip |                  |
+| Ubuntu 20.04 (Focal)  | https://packages.ubuntu.com/focal/baresip  |                  |
+| Ubuntu mobile (15.04) | http://www.unixarea.de/bq-baresip.tgz      | [Matthias Apitz](guru@unixarea.de) | 
 ----
 
 Not Supported: Cygwin,SymbianOS
