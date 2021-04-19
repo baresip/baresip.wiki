@@ -9,9 +9,9 @@
 | Arch Linux       | https://aur.archlinux.org/packages/baresip/  | [Dmitrij D. Czarkoff](http://github.com/czarkoff) |
 | CentOS 7         | `yum install epel-release`, then `yum install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
 | CentOS 8         | `dnf install epel-release`, then `dnf install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
-| Debian 8.0 (Jessie) | http://www.creytiv.com/pub/bin/debian/jessie/ | Alfred      |
+| Debian 8.0 (Jessie) |                                               | (End-of-life)    |
 | Debian 9.0 (Stretch)| https://packages.debian.org/stretch/baresip   | Debian VoIP team |
-| Debian 10.0 (Buster)| https://packages.debian.org/buster/baresip  | Debian VoIP team |
+| Debian 10.0 (Buster)| https://packages.debian.org/buster/baresip    | Debian VoIP team |
 | Fedora 32        | `dnf install baresip`                        | [Robert Scheck](https://github.com/robert-scheck)  |
 | Fedora 33        | `dnf install baresip`                        | [Robert Scheck](https://github.com/robert-scheck)  |
 | Fedora 34        | `dnf install baresip`                        | [Robert Scheck](https://github.com/robert-scheck)  |
@@ -60,7 +60,7 @@ Not Supported: Cygwin,SymbianOS
 ### Supported versions of OpenSSL:
 
 - OpenSSL version 1.0.1 (Not supported)
-- OpenSSL version 1.0.2
+- OpenSSL version 1.0.2 (Not supported)
 - OpenSSL version 1.1.0
 - OpenSSL version 1.1.1
 - LibreSSL version 2.x
