@@ -101,6 +101,7 @@ If you have used Baresip with a specific endpoint, please add your results to th
 | Firefox  | 82.0.2        | OK    | Opus           | VP8,H264| DTLS-SRTP |              |
 | Firefox  | 85.0.2        | OK    | Opus           | VP8,H264| DTLS-SRTP |              |
 | Firefox  | 87            | OK    | Opus           | H264    | DTLS-SRTP |              |
+| Firefox  | 88            | OK    | Opus           | H264    | DTLS-SRTP |              |
 
 
 ----
