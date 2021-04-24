@@ -46,4 +46,4 @@ In case you are using the GTK+ module of Baresip, the result after the conversio
 ![Screenshot of result](images/screenshot-fritzbox2baresip-result.png)
 
 ## Design
-This tool relies explicitly on the XML phone book rather on [TR-064](https://avm.de/service/schnittstellen/) (Technical Report 064), because safety-conscious users might have disabled TR-064 explicitly. Patches for additional TR-064 support are welcome tough.
+This tool has been implemented using the [KISS principle](https://en.wikipedia.org/wiki/KISS_principle) and relies explicitly on the XML phone book rather on [TR-064](https://avm.de/service/schnittstellen/) (Technical Report 064), because safety-conscious users might have disabled TR-064 explicitly. Patches for additional TR-064 support are welcome tough.
