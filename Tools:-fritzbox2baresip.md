@@ -3,6 +3,11 @@
 ## General
 Small Python script to convert the XML telephone book from an AVM FRITZ!Box into the contact format of Baresip.
 
+## Get it
+The latest version of [fritzbox2baresip](https://raw.githubusercontent.com/baresip/baresip/master/tools/fritzbox2baresip) can always be downloaded directly from the default development Git branch.
+
+Some Linux distributions even include this helper script as part of their baresip RPM packages.
+
 ## Usage
 
 ### Export from FRITZ!Box
