@@ -1,20 +1,19 @@
 # How-To Install Baresip (stable)
 
-## Download And Install from Creytiv.com
+## Download And Install from github
 To build baresip core and the modules we are using GNU Make. External dependencies are automatically detected by the makefile. **libre** and **librem** must be installed first.
 
 | libre | librem | baresip |
 | --- | --- | --- | 
-| [About](http://creytiv.com/re.html) | [About](http://creytiv.com/rem.html) | [About](http://creytiv.com/baresip.html) |
-| [Download](http://creytiv.com/pub/)  | [Download](http://creytiv.com/pub/) | [Download](http://creytiv.com/pub/) |
+| [Download](https://github.com/baresip/re/releases)  | [Download](https://github.com/baresip/rem/releases) | [Download](https://github.com/baresip/baresip/releases) |
 
 ### 1. LIBRE
 
 *Libre is a portable and generic library for real-time communications with async IO support and a complete SIP stack with support for SDP, RTP/RTCP, STUN/TURN/ICE, BFCP and DNS Client.*
 
-Download & Unpack the latest stable package from http://creytiv.com/pub/
+Download & Unpack the latest stable package from https://github.com/baresip/re/releases
 
-*Example: re-latest.gz*
+*Example: v2.0.1.tar.gz*
 
 ```
   $ cd re
@@ -27,9 +26,9 @@ Download & Unpack the latest stable package from http://creytiv.com/pub/
 ### 2. LIBREM
 *Librem is a portable and generic library for real-time audio and video processing.*
 
-Download & Unpack the latest stable package from http://creytiv.com/pub/
+Download & Unpack the latest stable package from https://github.com/baresip/rem/releases
 
-*Example: rem-latest.gz*
+*Example: v1.0.0.tar.gz*
 
 ```
   $ cd rem
@@ -42,9 +41,9 @@ Download & Unpack the latest stable package from http://creytiv.com/pub/
 ### 3. BARESIP
 *Baresip is a portable and modular SIP User-Agent with audio and video support.*
 
-Download & Unpack the latest stable package from http://creytiv.com/pub/
+Download & Unpack the latest stable package from https://github.com/baresip/baresip/releases
 
-*Example: baresip-0.4.20.tar.gz*
+*Example: v1.1.0.tar.gz*
 
 ```
   $ cd baresip
@@ -63,6 +62,6 @@ You can now edit the files *"config"* and *"accounts"* to customize your install
 
 * Sample configurations:
 
-  - [accounts](https://github.com/alfredh/baresip/blob/master/docs/examples/accounts)
-  - [config](https://github.com/alfredh/baresip/blob/master/docs/examples/config)
-  - [contacts](https://github.com/alfredh/baresip/blob/master/docs/examples/contacts)
+  - [accounts](https://github.com/baresip/baresip/blob/master/docs/examples/accounts)
+  - [config](https://github.com/baresip/baresip/blob/master/docs/examples/config)
+  - [contacts](https://github.com/baresip/baresip/blob/master/docs/examples/contacts)
