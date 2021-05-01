@@ -22,7 +22,6 @@ Modules without a maintainer name is maintained by @alfredh.
 | avfilter      | Video filter using FFmpeg/libav libavfilter       | [mkurkov](https://github.com/mkurkov/) |
 | avformat      | Video source using FFmpeg/libav libavformat       | |
 | b2bua         | Back-to-Back User-Agent (B2BUA) module | |
-| cairo         | Cairo video source                                | (deprecate?) |
 | codec2        | Codec2 low bit rate speech codec | |
 | cons          | UDP/TCP console UI driver | |
 | contact       | Contacts module | |
@@ -63,7 +62,6 @@ Modules without a maintainer name is maintained by @alfredh.
 | omx           | OpenMAX IL video display module | |
 | opensles      | OpenSLES audio driver | |
 | opus          | OPUS Interactive audio codec | @alfredh |
-| oss           | Open Sound System (OSS) audio driver | (Deprecated) |
 | pcp           | Port Control Protocol (PCP) module | |
 | plc           | Packet Loss Concealment (PLC) using spandsp | |
 | portaudio     | Portaudio driver | |
