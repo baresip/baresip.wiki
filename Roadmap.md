@@ -9,7 +9,7 @@ You are welcome to add entries, please add your name next to it [My name]
 
 ## Video
 
-* Add support in vidsrc API to receive compressed video frames (e.g. H264, VP8, etc)
+* ~~Add support in vidsrc API to receive compressed video frames (e.g. H264, VP8, etc)~~
   - Enable video passthrough in avformat.so module.
   - Merge v4l2.so and v4l2_codec.so modules, add preferred format to API
   - Decide location of each video packetizer (in the core or each module)
@@ -80,7 +80,7 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 
 * Add a command to (un)register UA [jose1711]
 
-* Add support for sending DTMF tones for A B C D
+* ~~Add support for sending DTMF tones for A B C D~~
 
 * libre: A lot of small SIP speakers don't enforce even UDP port number for RTP, so should baresip?
 
