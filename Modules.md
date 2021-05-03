@@ -50,7 +50,7 @@ Modules without a maintainer name is maintained by @alfredh.
 | i2s           | I2S (Inter-IC Sound) audio driver | [cspiel1](https://github.com/cspiel1) |
 | ice           | ICE protocol for NAT Traversal | @alfredh |
 | ilbc          | iLBC audio codec | (deprecate?) |
-| jack          | JACK Audio Connection Kit audio-driver | |
+| jack          | JACK Audio Connection Kit audio-driver | [srperens](https://github.com/srperens) |
 | l16           | L16 audio codec | |
 | menu          | Interactive menu | |
 | mixausrc      | Audio source mixer | [cspiel1](https://github.com/cspiel1) |
