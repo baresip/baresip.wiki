@@ -78,7 +78,7 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 
 ## Various
 
-* Add a command to (un)register UA [jose1711]
+* ~~Add a command to (un)register UA [jose1711]~~
 
 * ~~Add support for sending DTMF tones for A B C D~~
 
