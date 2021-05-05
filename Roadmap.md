@@ -59,7 +59,7 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 
 ## Applications
 
-* Add support for audio conference [Ralf Weinbrecher / https://github.com/rwbr]
+* Add support for audio conference [Ralf Weinbrecher / https://github.com/rwbr] [PR](https://github.com/baresip/baresip/pull/1411)
 
 
 ## Security
