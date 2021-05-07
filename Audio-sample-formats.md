@@ -14,7 +14,6 @@ at any time. Modules in alphabetical order.
 | gst          | S16 | -       | -     |
 | jack         | -   | -       | Float |
 | opensles     | S16 | -       | n/a   |
-| oss          | S16 | n/a     | n/a   |
 | portaudio    | S16 | -       | Float |
 | pulse        | S16 | -       | Float |
 | rst          | S16 | S24_3LE | Float |
@@ -38,8 +37,6 @@ underlying library:
 | g7221        | S16 | -       | -     |
 | g726         | S16 | -       | -     |
 | gsm          | S16 | -       | -     |
-| ilbc         | S16 | -       | -     |
-| isac         | ?   | -       | -     |
 | l16          | S16 | -       | -     |
 | mpa          | S16 | -       | Float |
 | opus         | S16 | -       | Float |
