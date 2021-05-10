@@ -53,7 +53,7 @@ The accounts can be split into two main groups that are separated by the
 address parameter `regint`.
 - `regint=n` accounts with a positive `n` will create a User-Agent for the
   registration at a SIP-registrar. Thus the User-Agent starts to send SIP
-  REGISTER packets periodically. Default: 3600 seconds (+ random value between 0-255 seconds)
+  REGISTER packets periodically. Default: 3600 seconds (plus a random value between 0-255 seconds)
 - `regint=0` accounts are local accounts. The created User-Agent will not start
   registration requests. Local accounts can be used for peer-to-peer calls
   between two SIP clients.
