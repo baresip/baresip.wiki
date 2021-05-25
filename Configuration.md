@@ -114,12 +114,12 @@ default: 160
  |   PRECEDENCE    |          TOS          | MBZ |
  +-----+-----+-----+-----+-----+-----+-----+-----+
 ```
-- TOS:
- bit 4 - low delay
- bit 3 - high throughput
- bit 2 - high reliability
- bit 1 - low cost
-- MBZ:
+- TOS:  
+ bit 4 - low delay  
+ bit 3 - high throughput  
+ bit 2 - high reliability  
+ bit 1 - low cost  
+- MBZ:  
  bit 0 - zero
 
 ## Call
