@@ -101,6 +101,27 @@ reduced to only encrypt the SIP packets.
 
 default: `no`
 
+### `sip_tos`
+values: byte
+
+Type of service field of the IPv4 header.
+
+default: 160
+
+```
+    7     6     5     4     3     2     1     0
+ +-----+-----+-----+-----+-----+-----+-----+-----+
+ |   PRECEDENCE    |          TOS          | MBZ |
+ +-----+-----+-----+-----+-----+-----+-----+-----+
+```
+- TOS:
+ bit 4 - low delay
+ bit 3 - high throughput
+ bit 2 - high reliability
+ bit 1 - low cost
+- MBZ:
+ bit 0 - zero
+
 ## Call
 ### `call_local_timeout`
 values in seconds.
