@@ -18,14 +18,18 @@ The top of the example tells:
 #    ;transport={udp,tcp,tls}
 #
 #  addr-params:
-#    ;answermode={manual,early,auto}
+#    ;answermode={manual,early,auto,early-audio,early-video}
 #    ;answerdelay=0
 #    ;audio_codecs=opus/48000/2,pcma,...
+#    ;audio_source=alsa,default
+#    ;audio_player=alsa,default
 #    ;sip_autoanswer={yes, no}
 #    ;dtmfmode={rtpevent, info}
 #    ;auth_user=username
 #    ;auth_pass=password
 #    ;call_transfer=no
+#    ;cert=cert.pem
+#    ;mediaaf={ipv4,ipv6,auto}
 #    ;mediaenc={srtp,srtp-mand,srtp-mandf,dtls_srtp,zrtp}
 #    ;medianat={stun,turn,ice}
 #    ;mwi=no
@@ -39,6 +43,8 @@ The top of the example tells:
 #    ;pubint=0 (publishing off)
 #    ;regq=0.5
 #    ;sipnat={outbound}
+#    ;stunuser=STUN/TURN/ICE-username
+#    ;stunpass=STUN/TURN/ICE-password
 #    ;stunserver=stun:[user:pass]@host[:port]
 #    ;video_codecs=h264,h263,...
 ```
@@ -73,8 +79,12 @@ values: `manual,early,auto`
 The answer mode for incoming calls.
 - `manual`: The user has to answer the call and the device is ringing.
 - `early`:  The user has to answer the call. The device is not ringing, instead
-            early media will be requested from the peer.
+            early media audio+video will be requested from the peer.
 - `auto`:   The call is answered immediately. See also `answerdelay`!
+- `early-audio`:  The user has to answer the call. The device is not ringing, instead
+            early audio will be requested from the peer.
+- `early-video`:  The user has to answer the call. The device is ringing and early video will be requested from the peer.
+
 
 default: `manual`
 
@@ -101,6 +111,20 @@ restrict the supported audio codecs (offered in SDP).
 
 default: All available audio codecs are offered in SDP.
 
+## `audio_source`
+value: <module, device>
+
+Selects the audio source (the microphone) for the specified account. This override the setting `audio_source` in the config file.
+
+default: not set
+
+## `audio_player`
+value: <module, device>
+
+Selects the audio player (the speaker) for the specified account. This override the setting `audio_player` in the config file.
+
+default: not set
+
 ## `sip_autoanswer`
 value: `yes, no`
 
@@ -114,6 +138,16 @@ unauthorized surveillance by the remote. The beep tone can be turned of by
 setting `sip_autoanswer_beep=no` in the config file.
 
 default: `no`
+
+## `sip_autoanswer_beep`
+value: `off, on, local`
+
+Decides if a local beep should be played before a call with a SIP auto answer header is answered automatically.
+- `off`: No local beep is played. This setting is useful if the SIP proxy plays the start beep inbound.
+- `on`: A beep tone is played before the call is answered automatically. The locally configured audio file can be overwritten with the SIP Alert-Info header URL.
+- `local`: The locally configured beep tone is played.
+
+default: `on`
 
 ## `dtmfmode`
 value: `rtpevent, info`
@@ -145,6 +179,21 @@ Call transfer allowed flag. If `yes`:
 - "Refer-To" headers are handled
 
 default: `yes`
+
+## `cert`
+value: <pem-file>
+
+The SIP TLS client certificate+keyfile for the account.
+
+default: not set
+
+## `mediaaf`
+values: `ipv4,ipv6,auto`
+
+The preferred media address family of the account.
+
+default: `auto` which means same address family like the SIP registration, or `ipv4` for registrar-less accounts if `ipv4` is available.
+
 ## `mediaenc`
 values: `srtp,srtp-mand,srtp-mandf,dtls_srtp,zrtp`
 
@@ -267,6 +316,18 @@ value: `outbound`
 If `sipnat=outbound` SIP extensions "path" and "outbound" are added and
 REGISTER packets are sent for outbound and outbound2. Additionally keep alive
 packets are sent to hold the NAT tunnels open.
+
+default: not set
+## `stunuser`
+value: `<user>`
+
+The username for STUN/TURN/ICE.
+
+default: not set
+## `stunpass`
+value: `<password>`
+
+The password for STUN/TURN/ICE.
 
 default: not set
 ## `stunserver`
