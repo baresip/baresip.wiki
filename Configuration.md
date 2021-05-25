@@ -106,7 +106,7 @@ values: byte
 
 Type of service field of the IPv4 header.
 
-default: 160
+default: `0xa0`=`160`
 
 ```
     7     6     5     4     3     2     1     0
@@ -342,9 +342,14 @@ default: `yuv420p`
 ## AVT - Audio/Video Transport
 ### `rtp_tos`
 
-Type Of Service (TOS) setting for RTP socket
+Type Of Service (TOS) setting for audio RTP socket
 
-default: `184`
+default: `0xb8`=`184`
+### `rtp_video_tos`
+
+Type Of Service (TOS) setting for video RTP socket
+
+default: `0x88`=`136`
 
 ### `rtp_ports`
 value: `<min>-<max>`
