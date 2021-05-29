@@ -47,6 +47,7 @@ The top of the example tells:
 #    ;stunpass=STUN/TURN/ICE-password
 #    ;stunserver=stun:[user:pass]@host[:port]
 #    ;video_codecs=h264,h263,...
+#    ;extra="extra parameters"
 ```
 
 All parameters listed are optional.
@@ -343,3 +344,12 @@ You may specify multiple codecs separated by comma. Specify the codecs to
 restrict the supported video codecs (offered in SDP).
 
 default: All available video codecs are offered in SDP.
+
+## `extra`
+- value: string
+- typical value: `param1=value1;param2=value2;...`
+
+Extra account parameters.
+
+default: not set
+
