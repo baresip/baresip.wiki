@@ -90,7 +90,7 @@ The answer mode for incoming calls.
 default: `manual`
 
 ## `answerdelay`
-values: `0,1,2,...` in `[s]`
+values: `0,100,200,...` in `[ms]`
 
 An incoming call will be answered after the specified delay. Also for answer
 mode auto the automatic answer will be delayed. A value of zero disables the
