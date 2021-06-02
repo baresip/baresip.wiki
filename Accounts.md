@@ -75,26 +75,25 @@ default: `udp`
 
 
 ## `answermode`
-values: `manual,early,auto`
+values: `manual,early,early-audio,early-video,auto`
 
-The answer mode for incoming calls.
+The answer mode for incoming calls. See also `answerdelay` and `sip_autoanswer`!
 - `manual`: The user has to answer the call and the device is ringing.
 - `early`:  The user has to answer the call. The device is not ringing, instead
             early media audio+video will be requested from the peer.
-- `auto`:   The call is answered immediately. See also `answerdelay`!
-- `early-audio`:  The user has to answer the call. The device is not ringing, instead
-            early audio will be requested from the peer.
+- `early-audio`:  The user has to answer the call. The device is not ringing, instead early audio will be requested from the peer.
 - `early-video`:  The user has to answer the call. The device is ringing and early video will be requested from the peer.
-
+- `auto`:   The call is answered immediately. (For this mode `answerdelay` or `sip_auütoanswer` have no influence.)
 
 default: `manual`
 
 ## `answerdelay`
 values: `0,100,200,...` in `[ms]`
 
-An incoming call will be answered after the specified delay. Also for answer
-mode auto the automatic answer will be delayed. A value of zero disables the
-delayed answer.
+Except for mode `auto` it is possible to specify additionally an `answerdelay`. 
+An incoming call will be answered after the specified delay. A value of zero
+disables the delayed answer. If specified, the user is still able to answer the
+call before the answer delay elapsed.
 
 default: `0` (disabled)
 
@@ -136,7 +135,9 @@ delay.
 
 Before the call is answered a beep tone is played in order to avoid
 unauthorized surveillance by the remote. The beep tone can be turned of by
-setting `sip_autoanswer_beep=no` in the config file.
+setting address parameter `sip_autoanswer_beep=no`.
+
+Note: If `answermode=auto` then this setting is ignored.
 
 default: `no`
 
