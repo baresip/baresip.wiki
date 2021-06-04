@@ -49,7 +49,6 @@ Modules without a maintainer name is maintained by @alfredh.
 | httpreq       | HTTP request client connection | [cspiel1](https://github.com/cspiel1) |
 | i2s           | I2S (Inter-IC Sound) audio driver | [cspiel1](https://github.com/cspiel1) |
 | ice           | ICE protocol for NAT Traversal | @alfredh |
-| ilbc          | iLBC audio codec | (deprecate?) |
 | jack          | JACK Audio Connection Kit audio-driver | [srperens](https://github.com/srperens) |
 | l16           | L16 audio codec | |
 | menu          | Interactive menu | |
