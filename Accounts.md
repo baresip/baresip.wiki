@@ -308,7 +308,7 @@ default: `0`, publishing off
 ## `regq`
 value: string
 
-Registration Q-value. A string for the SIP REGISTER parameter `;q=%s`.
+Registration Q-value. A string for the SIP REGISTER parameter `;q=%s`. See [RFC-4596](https://datatracker.ietf.org/doc/html/rfc4596#section-3.3)!
 
 default: not set
 
