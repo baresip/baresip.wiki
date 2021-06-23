@@ -24,6 +24,7 @@ The top of the example tells:
 #    ;audio_source=alsa,default
 #    ;audio_player=alsa,default
 #    ;sip_autoanswer={yes, no}
+#    ;sip_autoanswer_beep={on, off, local}
 #    ;dtmfmode={rtpevent, info}
 #    ;auth_user=username
 #    ;auth_pass=password
