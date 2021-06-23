@@ -351,7 +351,7 @@ default: All available video codecs are offered in SDP.
 - value: string
 - typical value: `param1=value1,param2=value2,...`
 
-Extra account parameters.
+Extra account parameters. The format of the value is free, but must not contain any `;` because this is the separator for the `addr-params`.
 
 default: not set
 
