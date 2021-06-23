@@ -348,7 +348,7 @@ default: All available video codecs are offered in SDP.
 
 ## `extra`
 - value: string
-- typical value: `param1=value1;param2=value2;...`
+- typical value: `param1=value1,param2=value2,...`
 
 Extra account parameters.
 
