@@ -278,6 +278,13 @@ Note: See also settings `jitter_buffer_type` and `jitter_buffer_delay`!
 
 default: 20-160		# ms
 
+### `audio_telev_pt`
+values: int
+
+Payload type for telephone-event.
+
+default: 101
+
 ## Video
 ### `video_source`
 - value: `<module>,<device>`
