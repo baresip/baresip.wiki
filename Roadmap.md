@@ -49,7 +49,9 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 
 * Add support for SIP Replaces header (RFC 3891)
 
-* Add support for attended call transfer.
+* Add support for attended call transfer
+
+* Add support for SIP outbound reg-id (RFC 5626)
 
 
 ## Applications
