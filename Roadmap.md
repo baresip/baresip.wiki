@@ -51,8 +51,6 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 
 * Add support for attended call transfer
 
-* Add support for SIP outbound reg-id (RFC 5626)
-
 
 ## Applications
 
