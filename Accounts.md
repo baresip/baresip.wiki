@@ -23,6 +23,7 @@ The top of the example tells:
 #    ;audio_codecs=opus/48000/2,pcma,...
 #    ;audio_source=alsa,default
 #    ;audio_player=alsa,default
+#    ;autelev_pt=101
 #    ;sip_autoanswer={yes, no}
 #    ;sip_autoanswer_beep={on, off, local}
 #    ;dtmfmode={rtpevent, info}
@@ -125,6 +126,13 @@ value: <module, device>
 Selects the audio player (the speaker) for the specified account. This override the setting `audio_player` in the config file.
 
 default: not set
+
+## `autelev_pt`
+value: int
+
+Payload type for telephone-event.
+
+default: 101
 
 ## `sip_autoanswer`
 value: `yes, no`
