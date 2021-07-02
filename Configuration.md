@@ -68,7 +68,14 @@ typical value: `/etc/ssl/certs/ca-certificates.crt`
 TLS trusted certificate file that may contain multiple CA certificates in PEM
 format.
 
-default: not set.
+default: not set
+
+### `sip_capath`
+typical value: `/etc/ssl/certs`
+
+TLS trusted certificate path that may contain multiple CA certificate files in PEM format.
+
+default: not set
 
 ### `sip_transports`
 typical value: tls,wss
