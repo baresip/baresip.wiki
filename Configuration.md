@@ -70,25 +70,19 @@ format.
 
 default: not set.
 
+### `sip_transports`
+typical value: tls,wss
+
+A comma separated list of supported transport protocols.
+
+default: udp,tcp,tls,ws,wss
+
 ### `sip_trans_def`
 values: `udp, tcp, tls, ws, wss`
 
 The default transport protocol for outgoing peer-to-peer calls. This is used
 only if there are multiple local accounts (regint=0) with different transport
 protocols.
-
-E.g. If you want to allow for outgoing peer-to-peer calls only TLS, then
-specify an account:
-
-```
-<sip:foo@localhost;transport=tls>;regint=0
-```
-
-Then set `sip_trans_def` to `tls` in order to suppose TLS for each dial
-URI without having to specify parameter `transport=tls` for each call.
-```
-sip_trans_def		tls
-```
 
 default: `udp`
 
