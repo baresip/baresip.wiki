@@ -9,8 +9,7 @@ You are welcome to add entries, please add your name next to it [My name]
 
 ## Video
 
-* Save send/receive video-stream using video filter (hardware encoding?)
-  Can .y4m file be used as container?
+* 
 
 
 ## Media
@@ -54,7 +53,7 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 
 ## Applications
 
-* Add support for audio conference [Ralf Weinbrecher / https://github.com/rwbr] [PR](https://github.com/baresip/baresip/pull/1411)
+* ~~Add support for audio conference [Ralf Weinbrecher / https://github.com/rwbr] [PR](https://github.com/baresip/baresip/pull/1411)~~
 
 
 ## Security
