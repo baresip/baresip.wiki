@@ -67,7 +67,6 @@ Modules without a maintainer name is maintained by @alfredh.
 | pulse         | Pulseaudio driver | |
 | presence      | Presence module | |
 | rtcpsummary   | RTCP summary module | |
-| rst           | Radio streamer using mpg123 | |
 | sdl           | Simple DirectMedia Layer v2 (SDL2) video output driver | |
 | selfview      | Video selfview module | |
 | serreg        | Serial registration mode | [cspiel1](https://github.com/cspiel1) |
