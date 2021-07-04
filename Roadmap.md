@@ -21,8 +21,8 @@ You are welcome to add entries, please add your name next to it [My name]
 
 * Improve packetloss handling for video and/or add support for FEC/retransmission.
 
-* Add support for tunneling of RTP/UDP over TURN over TCP/TLS.
-  (UDP transport from TURN Server to Peer).
+* ~~Add support for tunneling of RTP/UDP over TURN over TCP/TLS.
+  (UDP transport from TURN Server to Peer).~~
 
 * Add support for loss-tolerant RTP payload for ISO MPEG-1/2 Layer III Audio "MPA-ROBUST" (RFC 5219)
 https://tech.ebu.ch/docs/tech/tech3326.pdf
