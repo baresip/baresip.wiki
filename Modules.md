@@ -16,7 +16,7 @@ Modules without a maintainer name is maintained by @alfredh.
 | audiounit     | AudioUnit audio driver for MacOSX/iOS | |
 | aufile        | Audio module for using a WAV-file as audio input | |
 | ausine        |  Audio sine wave input module | [sreimers](https://github.com/sreimers/) |
-| auloop        | Audio-loop test module | |
+| auloop        | Audio-loop test module | [sreimers](https://github.com/sreimers/) |
 | avcapture     | Video source using iOS AVFoundation video capture | |
 | avcodec       | Video codec using FFmpeg/libav libavcodec         | @alfredh |
 | avfilter      | Video filter using FFmpeg/libav libavfilter       | [mkurkov](https://github.com/mkurkov/) |
@@ -53,6 +53,7 @@ Modules without a maintainer name is maintained by @alfredh.
 | l16           | L16 audio codec | |
 | menu          | Interactive menu | |
 | mixausrc      | Audio source mixer | [cspiel1](https://github.com/cspiel1) |
+| mixminus      | Mixes N-1 audio streams for conferencing | [sreimers](https://github.com/sreimers/) |
 | mpa           | MPA Speech and Audio Codec | |
 | mqtt          | MQTT (Message Queue Telemetry Transport) module | |
 | multicast     | Multicast RTP streaming | [cHuberCoffee](https://github.com/cHuberCoffee) |
