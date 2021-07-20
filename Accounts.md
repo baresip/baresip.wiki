@@ -353,6 +353,11 @@ value: `<vcodec1>,<vcodec2>,...`
 You may specify multiple codecs separated by comma. Specify the codecs to
 restrict the supported video codecs (offered in SDP).
 
+In order to disable video for the account, specify an empty value:
+```
+;video_codecs=
+```
+
 default: All available video codecs are offered in SDP.
 
 ## `extra`
