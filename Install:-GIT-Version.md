@@ -14,9 +14,10 @@ To build baresip core and the modules we are using GNU Make. External dependenci
 
 *Libre is a portable and generic library for real-time communications with async IO support and a complete SIP stack with support for SDP, RTP/RTCP, STUN/TURN/ICE, BFCP and DNS Client.*
 
-Download & Unpack the latest stable package from http://creytiv.com/pub/
-
-*Example: re-latest.tar.gz*
+Clone the latest GIT version:
+```
+  $ git clone https://github.com/baresip/re
+```
 
 ```
   $ cd re
@@ -29,9 +30,10 @@ Download & Unpack the latest stable package from http://creytiv.com/pub/
 ### 2. LIBREM
 *Librem is a portable and generic library for real-time audio and video processing.*
 
-Download & Unpack the latest stable package from http://creytiv.com/pub/
-
-*Example: rem-latest.tar.gz*
+Clone the latest GIT version:
+```
+  $ git clone https://github.com/baresip/rem
+```
 
 ```
   $ cd rem
@@ -46,7 +48,7 @@ Download & Unpack the latest stable package from http://creytiv.com/pub/
 
 Clone the latest GIT version:
 ```
-  $ git clone https://github.com/alfredh/baresip
+  $ git clone https://github.com/baresip/baresip
 ```
 
 Compile and Install from source:
