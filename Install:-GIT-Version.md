@@ -80,3 +80,15 @@ Sample configurations:
 * [accounts](https://github.com/alfredh/baresip/blob/master/docs/examples/accounts)
 * [config](https://github.com/alfredh/baresip/blob/master/docs/examples/config)
 * [contacts](https://github.com/alfredh/baresip/blob/master/docs/examples/contacts)
+
+
+## Static Build
+
+```
+git clone https://github.com/baresip/re
+git clone https://github.com/baresip/rem
+git clone https://github.com/baresip/baresip
+make -C re libre.a
+make -C rem librem.a
+make -C baresip baresip STATIC=1
+```
