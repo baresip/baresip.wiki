@@ -34,6 +34,12 @@ With the call priority, a user can define multicast streams which does have a hi
 To ensure the highest priority for a call, just remove the config parameter or assign the value 0.
 If a stream is running with higher priority than a call, the module prevent all incoming calls by returning the SIP code 480. In the same time the module prevents the user to initiate outgoing calls. Call which are already established are set onhold until the high priority stream is done. The call is resumed automatically.
 
+## Multicast TTL (Time-To-Live)
+Sending on a multicast IP class address will have a IP TTL value of 1. The standard value of 1 limits the packages to the local network. A device behind a router is therefore not able to get the packages. The reason is the router decrements the TTL of the package and if the TTL reaches 0 the router drops the package. A user can change the value of the TTL field with the following line in the baresip config file.
+* multicast_ttl <0-255>
+
+This allows the user to configure the range of the multicast packages. Assigning the value 0 or 1 or removing the config line completely will result in the standard TTL value of 1.
+
 ## Supported Audio codecs:
 * PCMU (codec module G711)
 * PCMA (codec module G711)
