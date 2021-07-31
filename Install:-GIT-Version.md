@@ -92,3 +92,32 @@ make -C re libre.a
 make -C rem librem.a
 make -C baresip baresip STATIC=1
 ```
+
+Global Makefile example
+```makefile
+MAKE += -j4
+
+.PHONY: baresip
+baresip: Makefile librem.a libre.a
+        @rm -f baresip/baresip baresip/src/static.c
+        $(MAKE) baresip -C baresip STATIC=1 \
+                LIBRE_SO=$(PWD)/re LIBREM_PATH=$(PWD)/rem
+
+libre.a: Makefile
+        @rm -f re/libre.*
+        $(MAKE) $@ -C re
+
+librem.a: Makefile libre.a
+        @rm -f rem/librem.*
+        $(MAKE) $@ -C rem
+
+.PHONY: clean
+clean:
+        $(MAKE) distclean -C baresip
+        $(MAKE) distclean -C rem
+        $(MAKE) distclean -C re
+
+.PHONY: info
+info:
+        $(MAKE) -C baresip bareinfo
+```
