@@ -97,7 +97,6 @@ Global Makefile example
 ```makefile
 MAKE += -j4
 
-.PHONY: baresip
 baresip: Makefile librem.a libre.a
         @rm -f baresip/baresip baresip/src/static.c
         $(MAKE) baresip -C baresip STATIC=1 \
