@@ -47,6 +47,8 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 
 * Add support for attended call transfer
 
+* Add support for WebSocket outbound URI ws[s]://www.example.com:[port][/path]
+
 
 ## Security
 
