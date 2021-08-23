@@ -8,7 +8,7 @@ To build baresip core and the modules we are using GNU Make. External dependenci
 | [About](https://github.com/baresip/re) | [About](https://github.com/baresip/rem) | [About](https://github.com/baresip/baresip) |
 | [Download](https://github.com/baresip/re/archive/master.zip)  | [Download](https://github.com/baresip/rem/archive/master.zip) | [Download](https://github.com/baresip/baresip/archive/master.zip) |
 
-*Note: GIT version of baresip should work with the latest stable versions of libre+librem*
+*Note: GIT version of baresip should work with the latest dev versions of libre+librem*
 
 ### 1. LIBRE
 
