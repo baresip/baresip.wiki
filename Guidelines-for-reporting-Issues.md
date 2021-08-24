@@ -5,11 +5,10 @@ Guidelines for reporting issues.
 Defects should be reported to the github Issues tracker.
 Important information to include:
 
-- Version information
+- Version information (like `make bareinfo`)
 - A good description of the defect
 - Logs
 - Trace of network traffic (Wireshark/ngrep)
-- `make bareinfo`
 
 Please dont open multiple issues. Create one issue first and wait for it to be resolved.
 
