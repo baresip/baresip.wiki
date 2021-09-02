@@ -5,7 +5,7 @@ Comparision table for WebRTC features
 | --------------------- | ------ | ------- |
 | Audio devices         | Yes    | Yes     |
 | Audio levels          | Yes    | Yes     |
-| Bundle                | Yes    | -       |
+| Bundle                | Yes    | Yes     |
 | Congestion Control    | Yes    | -       |
 | DTLS-SRTP             | Yes    | Yes     |
 | Data Channel          | Yes    | -       |
@@ -13,6 +13,7 @@ Comparision table for WebRTC features
 | G.722 audio codec     | Yes    | Yes     |
 | H.264 video codec     | Yes    | Yes     |
 | ICE                   | Yes    | Yes     |
+| Trickle ICE           | Yes    | Yes     |
 | Multi audio/video     | Yes    | Yes     |
 | Native API            | Yes    | Yes     |
 | Opus audio codec      | Yes    | Yes     |
