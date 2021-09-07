@@ -13,6 +13,7 @@ Comparision table for WebRTC features
 | G.722 audio codec     | Yes    | Yes     |
 | H.264 video codec     | Yes    | Yes     |
 | ICE                   | Yes    | Yes     |
+| Insertable Streams    | Yes    | -       |
 | Trickle ICE           | Yes    | Yes     |
 | Multi audio/video     | Yes    | Yes     |
 | Native API            | Yes    | Yes     |
@@ -23,5 +24,6 @@ Comparision table for WebRTC features
 | Transport Congestion Control | Yes | -   |
 | Unified Plan (SDP)    | Yes    | Yes     |
 | VP8 video codec       | Yes    | Yes     |
+| VP9 video codec       | Yes    | Yes     |
 | Video devices         | Yes    | Yes     |
 
