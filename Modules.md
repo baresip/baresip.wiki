@@ -90,6 +90,7 @@ Modules without a maintainer name is maintained by @alfredh.
 | vp9           | VP9 video codec | |
 | vumeter       | Display audio levels in console | |
 | webrtc_aec    | Acoustic Echo Cancellation (AEC) using WebRTC SDK | |
+| webrtc_aecm   | Acoustic Echo Cancellation (AEC) Mobile Mode using WebRTC SDK | [juha-h](https://github.com/juha-h) |
 | wincons       | Console input driver for Windows | |
 | winwave       | Audio driver for Windows | |
 | x11           | X11 video output driver | |
