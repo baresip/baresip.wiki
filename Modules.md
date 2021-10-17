@@ -16,7 +16,6 @@ Modules without a maintainer name is maintained by @alfredh.
 | audiounit     | AudioUnit audio driver for MacOSX/iOS | |
 | aufile        | Audio module for using a WAV-file as audio input | |
 | ausine        |  Audio sine wave input module | [sreimers](https://github.com/sreimers/) |
-| auloop        | Audio-loop test module | [sreimers](https://github.com/sreimers/) |
 | avcapture     | Video source using iOS AVFoundation video capture | |
 | avcodec       | Video codec using FFmpeg/libav libavcodec         | @alfredh |
 | avfilter      | Video filter using FFmpeg/libav libavfilter       | [mkurkov](https://github.com/mkurkov/) |
@@ -82,14 +81,12 @@ Modules without a maintainer name is maintained by @alfredh.
 | turn          | Obtaining Relay Addresses from STUN (TURN) module | |
 | uuid          | UUID generator and loader | |
 | v4l2          | Video4Linux2 video source | |
-| v4l2_codec    | Video4Linux2 video codec module (H264 hardware encoding) | |
 | vidbridge     | Video bridge module | |
 | vidinfo       | Video info overlay module | |
-| vidloop       | Video-loop test module | |
 | vp8           | VP8 video codec | |
 | vp9           | VP9 video codec | |
 | vumeter       | Display audio levels in console | |
-| webrtc_aec    | Acoustic Echo Cancellation (AEC) using WebRTC SDK | |
+| webrtc_aec    | Acoustic Echo Cancellation (AEC) using WebRTC SDK | alfredh |
 | webrtc_aecm   | Acoustic Echo Cancellation (AEC) Mobile Mode using WebRTC SDK | [juha-h](https://github.com/juha-h) |
 | wincons       | Console input driver for Windows | |
 | winwave       | Audio driver for Windows | |
