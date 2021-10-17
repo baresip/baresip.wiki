@@ -1,8 +1,10 @@
-List of all baresip modules with description and maintainer,
+List of all core baresip modules with description and maintainer,
 in alphabetical order.
 
 If you want to maintain a module please add your name to the Maintainer section.
 Modules without a maintainer name is maintained by @alfredh.
+
+More modules maintained by the community can be found here: https://github.com/baresip/baresip-apps
 
 
 | Module        | Description                                        | Maintainer |
