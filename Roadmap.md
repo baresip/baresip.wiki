@@ -5,6 +5,7 @@ You are welcome to add entries, please add your name next to it [My name]
 ## Audio
 
 * audiounit: upgrade to latest iOS AVAudioSession API
+* aaudio: Implement new https://developer.android.com/ndk/guides/audio/aaudio/aaudio
 
 
 ## Video
