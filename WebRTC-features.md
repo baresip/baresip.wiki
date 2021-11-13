@@ -5,6 +5,7 @@ Comparision table for WebRTC features
 | --------------------- | ------ | ------- |
 | Audio devices         | Yes    | Yes     |
 | Audio levels          | Yes    | Yes     |
+| AV1 video codec       | Yes    | Yes     |
 | Bundle                | Yes    | Yes     |
 | Congestion Control    | Yes    | -       |
 | DTLS-SRTP             | Yes    | Yes     |
