@@ -51,6 +51,18 @@ Download & Unpack the latest stable package from https://github.com/baresip/bare
   $ sudo make install
 ```
 
+### Update ldconfig cache
+```
+$ sudo ldconfig
+```
+On some distributions, /usr/local/lib may not be included in ld.so.conf.
+You can check with `grep "/usr/local/lib" /etc/ld.so.conf.d/*.conf`
+and add if necessary:
+```
+$ echo "/usr/local/lib" | sudo tee /etc/ld.so.conf.d/libc.conf
+$ sudo ldconfig
+```
+
 
 ## Configure Baresip
 Default templates for configuration files will be created on first execution in: 
