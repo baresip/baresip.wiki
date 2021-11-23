@@ -18,6 +18,7 @@ More modules maintained by the community can be found here: https://github.com/b
 | audiounit     | AudioUnit audio driver for MacOSX/iOS | |
 | aufile        | Audio module for using a WAV-file as audio input | |
 | ausine        |  Audio sine wave input module | [sreimers](https://github.com/sreimers/) |
+| av1           | AV1 Video Codec                                   | @alfredh |
 | avcapture     | Video source using iOS AVFoundation video capture | |
 | avcodec       | Video codec using FFmpeg/libav libavcodec         | @alfredh |
 | avfilter      | Video filter using FFmpeg/libav libavfilter       | [mkurkov](https://github.com/mkurkov/) |
