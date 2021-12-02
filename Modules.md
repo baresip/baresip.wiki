@@ -55,7 +55,7 @@ More modules maintained by the community can be found here: https://github.com/b
 | l16           | L16 audio codec | |
 | menu          | Interactive menu | |
 | mixausrc      | Audio source mixer | [cspiel1](https://github.com/cspiel1) |
-| [mixminus](https://github.com/baresip/baresip/wiki/Module:-Mixminus-Conference-Call)      | Mixes N-1 audio streams for conferencing | [sreimers](https://github.com/sreimers/) |
+| [mixminus](https://github.com/baresip/baresip/wiki/Conference-Call)      | Mixes N-1 audio streams for conferencing | [sreimers](https://github.com/sreimers/) |
 | mpa           | MPA Speech and Audio Codec | |
 | mqtt          | MQTT (Message Queue Telemetry Transport) module | |
 | multicast     | Multicast RTP streaming | [cHuberCoffee](https://github.com/cHuberCoffee) |
