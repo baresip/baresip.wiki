@@ -6,6 +6,7 @@ You are welcome to add entries, please add your name next to it [My name]
 
 * audiounit: upgrade to latest iOS AVAudioSession API
 * aaudio: https://developer.android.com/ndk/guides/audio/aaudio/aaudio
+* Start audio source only if SDP negotiation results in sending of audio
 
 
 ## Video
