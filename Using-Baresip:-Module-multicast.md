@@ -16,6 +16,8 @@ The module/multicast is an easy to use tool to send and receive RTP streams with
 * `/mcunregall`: Remove and destroy all multicast receiver at once
 * `/mcchprio addr=<IPv4|IPv6>:<PORT> prio=<NEW PRIORITY NUMBER>`: Change the priority of **addr** to **prio**. A hot swap of the current playing multicast is possible. 
 * `/mcprioen prio=<PRIORITY NUMBER>`: Enable / Disable all multicast receiver with priority <= **prio** without removing them from the receiver list
+* `/mcprioren range=<0-255> enable=<0|1>`: Enable / Disable all multicast receiver in a specified priority range
+* `/mcignore prio=<0-255>`: Ignore an active stream on given priority until a new stream is received.
 * `/mcregen enable=<1|0>`: Enable / Disable all multicast receiver without removing them from the receiver list
 
 ## Receiver config via baresip config file:
