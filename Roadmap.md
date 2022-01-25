@@ -62,8 +62,6 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 
 * libre: A lot of small SIP speakers don't enforce even UDP port number for RTP, so should baresip?
 
-* ~~webrtc_aec: upgrade to the latest WebRTC SDK API (use webrtc::AudioProcessing api)~~
-
 * Add examples for the different control interfaces and outputs, for easier choice of web/tcp/event/CLI parsing. (Matthias Šubik)
 
 
