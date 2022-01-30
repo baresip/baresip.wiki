@@ -94,6 +94,7 @@ If you have used Baresip with a specific endpoint, please add your results to th
 | Chrome   | 93.0.4577.82  | OK    | Opus,G722      | H264,VP8,VP9 | DTLS-SRTP |           |
 | Chrome   | 94.0.4606.61  | OK    | Opus           | VP8          | DTLS-SRTP |           |
 | Chrome   | 95.0.4638.54  | OK    | G711,G722,Opus | VP8,H264     | DTLS-SRTP |           |
+| Chrome   | 97.0.4692.99  | OK    | Opus           | VP8          | DTLS-SRTP |           |
 | Firefox  | 68.0          | OK    | Opus           | VP8     | DTLS-SRTP | JsSIP 3.3.6  |
 | Firefox  | 70.0.1        | OK    | G711,G722,Opus | VP8     | DTLS-SRTP | JsSIP 3.3.11 |
 | Firefox  | 71.0          | OK    | G711,Opus      | VP8     | DTLS-SRTP | JsSIP 3.3.11 |
@@ -108,6 +109,7 @@ If you have used Baresip with a specific endpoint, please add your results to th
 | Firefox  | 87            | OK    | Opus           | H264    | DTLS-SRTP |              |
 | Firefox  | 88            | OK    | Opus           | H264    | DTLS-SRTP |              |
 | Firefox  | 91            | OK    | Opus           | VP8,VP9 | DTLS-SRTP |              |
+| Safari   | 15.2          | OK    | Opus           | H264    | DTLS-SRTP |              |
 
 
 ----
