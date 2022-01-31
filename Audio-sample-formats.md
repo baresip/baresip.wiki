@@ -16,7 +16,6 @@ at any time. Modules in alphabetical order.
 | opensles     | S16 | -       | n/a   |
 | portaudio    | S16 | -       | Float |
 | pulse        | S16 | -       | Float |
-| rst          | S16 | S24_3LE | Float |
 | sndio        | S16 | n/a     | n/a   |
 | winwave      | S16 | -       | Float |
 
@@ -51,9 +50,13 @@ at any time. Modules in alphabetical order.
 
 | audio filter | S16 | S24_3LE | Float |
 | ------------ | --- | ------- | ----- |
+| auconv       | S16 | S24_3LE | Float |
 | gtk_mod      | S16 | -       | -     |
+| mixausrc     | S16 | -       |       |
+| mixminus     | S16 | -       |       |
 | plc          | S16 | -       | -     |
 | sndfile      | S16 | -       | Float |
-| speex_pp     | S16 | -       | -     |
 | vumeter      | S16 | -       | Float |
 | webrtc_aec   | S16 | -       | Float |
+| webrtc_aecm  | S16 | -       | Float |
+
