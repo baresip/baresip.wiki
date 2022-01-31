@@ -12,7 +12,8 @@ You are welcome to add entries, please add your name next to it [My name]
 
 ## Video
 
-* (none)
+* deprecate x11grab module (avformat already supports x11grab format)
+* deprecate pixel formats RGB555 and RGB565 (bit depth is too low)
 
 
 ## Media
