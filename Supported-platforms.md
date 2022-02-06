@@ -8,13 +8,13 @@
 | Android 5.0+     | https://github.com/baresip/baresip-android   |              |
 | Arch Linux       | https://aur.archlinux.org/packages/baresip/  | [Dmitrij D. Czarkoff](http://github.com/czarkoff) |
 | CentOS 7         | `yum install epel-release`, then `yum install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
-| CentOS 8         | `dnf install epel-release`, then `dnf install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
+| CentOS Stream 8  | `dnf install epel-release`, then `dnf install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
 | Debian 9.0 (Stretch)| https://packages.debian.org/stretch/baresip   | Debian VoIP team |
 | Debian 10.0 (Buster)| https://packages.debian.org/buster/baresip    | Debian VoIP team |
 | Debian 11.0 (Bullseye)| https://packages.debian.org/bullseye/baresip    | Debian VoIP team |
-| Fedora 33        | `dnf install baresip`                        | [Robert Scheck](https://github.com/robert-scheck)  |
 | Fedora 34        | `dnf install baresip`                        | [Robert Scheck](https://github.com/robert-scheck)  |
 | Fedora 35        | `dnf install baresip`                        | [Robert Scheck](https://github.com/robert-scheck)  |
+| Fedora 36        | `dnf install baresip`                        | [Robert Scheck](https://github.com/robert-scheck)  |
 | Fedora Rawhide   | `dnf install baresip`                        | [Robert Scheck](https://github.com/robert-scheck)  |
 | FreeBSD 10.1     | http://www.freshports.org/audio/baresip/     |              |
 | iOS              | https://github.com/baresip/baresip-ios       |              |
@@ -24,7 +24,7 @@
 | OpenWRT          |  https://github.com/openwrt/telephony        | Jiri Slachta |
 | RHEL 7           | `yum install epel-release`, then `yum install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
 | RHEL 8           | `dnf install epel-release`, then `dnf install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
-| Rocky 8          | `dnf install epel-release`, then `dnf install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
+| Rocky Linux 8    | `dnf install epel-release`, then `dnf install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
 | Raspberry Pi OS  |                                              | [Andrew Webster](https://github.com/webstean)     |
 | Ubuntu 16.04 (Xenial) |                                            | (Not sup)        |
 | Ubuntu 17.04 (Zesty)  | https://packages.ubuntu.com/zesty/baresip  | Debian VoIP team |
