@@ -9,7 +9,6 @@
 | Arch Linux       | https://aur.archlinux.org/packages/baresip/  | [Dmitrij D. Czarkoff](http://github.com/czarkoff) |
 | CentOS 7         | `yum install epel-release`, then `yum install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
 | CentOS Stream 8  | `dnf install epel-release`, then `dnf install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
-| Debian 9.0 (Stretch)| https://packages.debian.org/stretch/baresip   | Debian VoIP team |
 | Debian 10.0 (Buster)| https://packages.debian.org/buster/baresip    | Debian VoIP team |
 | Debian 11.0 (Bullseye)| https://packages.debian.org/bullseye/baresip    | Debian VoIP team |
 | Fedora 34        | `dnf install baresip`                        | [Robert Scheck](https://github.com/robert-scheck)  |
@@ -26,14 +25,13 @@
 | RHEL 8           | `dnf install epel-release`, then `dnf install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
 | Rocky Linux 8    | `dnf install epel-release`, then `dnf install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
 | Raspberry Pi OS  |                                              | [Andrew Webster](https://github.com/webstean)     |
-| Ubuntu 16.04 (Xenial) |                                            | (Not sup)        |
 | Ubuntu 17.04 (Zesty)  | https://packages.ubuntu.com/zesty/baresip  | Debian VoIP team |
 | Ubuntu 18.04 (Bionic) | https://packages.ubuntu.com/bionic/baresip |                  |
 | Ubuntu 20.04 (Focal)  | https://packages.ubuntu.com/focal/baresip  |                  |
 | Ubuntu mobile (15.04) | http://www.unixarea.de/bq-baresip.tgz      | [Matthias Apitz](guru@unixarea.de) | 
 ----
 
-Not Supported: Cygwin,SymbianOS
+Not Supported: Cygwin,SymbianOS,Solaris
 
 
 ### Supported platforms:
