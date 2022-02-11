@@ -8,6 +8,7 @@ Important information to include:
 - Version information (like `make bareinfo`)
 - A good description of the defect
 - Logs
+- Config `~/.baresip/config`, `~/.baresip/accounts` (remove sensitive content, like passwords)
 - Trace of network traffic (Wireshark/ngrep)
 
 Please dont open multiple issues. Create one issue first and wait for it to be resolved.
