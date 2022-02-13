@@ -7,18 +7,14 @@ You are welcome to add entries, please add your name next to it [My name]
 * audiounit: upgrade to latest iOS AVAudioSession API
 * aaudio: https://developer.android.com/ndk/guides/audio/aaudio/aaudio
 * Start audio source only if SDP negotiation results in sending of audio
-* mpa: drop usage of speex resampler, use core/auresamp instead
+* mpa: drop usage of speex resampler, use core/auresamp instead [alfredh]
 
 
 ## Video
 
-* deprecate x11grab module (avformat already supports x11grab format)
+* deprecate x11grab module (avformat already supports x11grab format) [alfredh]
 * deprecate pixel formats RGB555 and RGB565 (bit depth is too low)
 
-
-## Media
-
-* Add support for audio/video playout with timestamp synchronization (lip sync)
 
 
 ## Media transport
@@ -43,13 +39,11 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 
 * Add support for Session Timers (RFC 4028)
 
-* Add support for Reliability of Provisional Responses (RFC 3262)
-
 * Add support for receiving and processing SIP UPDATE requests (RFC 3311)
 
-* Add support for SIP Replaces header (RFC 3891)
+* ~~Add support for SIP Replaces header (RFC 3891)~~
 
-* Add support for attended call transfer
+* ~~Add support for attended call transfer~~
 
 * Add support for WebSocket outbound URI ws[s]://www.example.com:[port][/path]
 
@@ -58,11 +52,10 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 
 * SIP/TLS Verify server certificate.
   https://tools.ietf.org/html/rfc5922
+  (already supported?)
 
 
 ## Various
-
-* libre: A lot of small SIP speakers don't enforce even UDP port number for RTP, so should baresip?
 
 * Add examples for the different control interfaces and outputs, for easier choice of web/tcp/event/CLI parsing. (Matthias Šubik)
 
