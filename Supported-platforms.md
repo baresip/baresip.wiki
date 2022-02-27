@@ -62,6 +62,7 @@ Not Supported: Cygwin,SymbianOS,Solaris
 - OpenSSL version 1.0.2 (Not supported)
 - OpenSSL version 1.1.0
 - OpenSSL version 1.1.1
+- OpenSSL version 3.0.0
 - LibreSSL version 2.x
 - BoringSSL is not supported
 
@@ -81,3 +82,7 @@ libswscale      4.  2.100
 libswresample   2.  3.100
 libpostproc    54.  1.100
 ```
+
+### Supported versions of CMake:
+
+CMake version 3.7 or later
