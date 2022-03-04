@@ -41,10 +41,6 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 
 * Add support for receiving and processing SIP UPDATE requests (RFC 3311)
 
-* ~~Add support for SIP Replaces header (RFC 3891)~~
-
-* ~~Add support for attended call transfer~~
-
 * Add support for WebSocket outbound URI ws[s]://www.example.com:[port][/path]
 
 
