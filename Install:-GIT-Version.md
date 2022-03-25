@@ -63,9 +63,12 @@ Compile and Install from source:
 $ sudo ldconfig
 ```
 On some distributions, /usr/local/lib may not be included in ld.so.conf.
-You can check with `grep "/usr/local/lib" /etc/ld.so.conf.d/*.conf`
-and add if necessary:
+You can check with 
+```bash
+$ grep "/usr/local/lib" /etc/ld.so.conf.d/*.conf
 ```
+and add if necessary:
+```bash
 $ echo "/usr/local/lib" | sudo tee /etc/ld.so.conf.d/libc.conf
 $ sudo ldconfig
 ```
