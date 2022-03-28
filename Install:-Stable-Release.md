@@ -13,7 +13,7 @@ To build baresip core and the modules we are using GNU Make. External dependenci
 
 Download & Unpack the latest stable package from https://github.com/baresip/re/releases
 
-*Example: v2.1.1.tar.gz*
+*Example: v2.2.0.tar.gz*
 
 ```
   $ cd re
@@ -43,7 +43,7 @@ Download & Unpack the latest stable package from https://github.com/baresip/rem/
 
 Download & Unpack the latest stable package from https://github.com/baresip/baresip/releases
 
-*Example: v2.0.0.tar.gz*
+*Example: v2.0.1.tar.gz*
 
 ```
   $ cd baresip
