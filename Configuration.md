@@ -417,7 +417,7 @@ Select the type of jitter buffer used for incoming RTP audio.
 - `off`: No jitter buffer is used.
 - `fixed`: The jitter buffer has fixed size.
 - `adaptive`: The jitter buffer has a dynamic size which depends on the
-   frequency of number of too late packets.
+   frequency of too late packets.
 
 Note: See also settings `audio_buffer_mode`!
 
