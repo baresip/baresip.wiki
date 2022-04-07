@@ -272,12 +272,23 @@ values: `<min>-<max>`
 
 Optionally change the default audio buffer for the remote speech located before
 the speaker device. The audio buffer has to be chosen large enough to
-compensate the expected network jitter, except the adaptive jitter buffer is
+compensate the expected network jitter, except the jitter buffer is
 used.
 
 Note: See also settings `jitter_buffer_type` and `jitter_buffer_delay`!
 
 default: 20-160		# ms
+
+
+### `audio_buffer_mode`
+value: `fixed, adaptive`
+
+This settings configures the mode of the RX audio buffer. This audio buffer
+compensates the network jitter. The two modes are:
+- `fixed`: The audio buffer has fixed size. The minimum value has to be chosen
+   large enough to compensate expected network jitter.
+- `adaptive`: The audio buffer has a dynamic size which depends on the computed
+   network jitter.
 
 ### `audio_telev_pt`
 values: int
@@ -388,16 +399,16 @@ default: no
 ### `jitter_buffer_type`
 value: `off, fixed, adaptive`
 
+The jitter buffer does packet reordering and thus have to be large enough to
+put RTP packets into correct order.
+
 Select the type of jitter buffer used for incoming RTP audio.
 - `off`: No jitter buffer is used.
-- `fixed`: The jitter buffer has fixed size and only does packet reordering.
-- `adaptive`: The jitter buffer has a dynamic size which is controlled by
-              the jitter computed from the packet arrival time.
+- `fixed`: The jitter buffer has fixed size.
+- `adaptive`: The jitter buffer has a dynamic size which depends on the
+   frequency of number of too late packets.
 
-In the adaptive mode the put and get to and from the jitter buffer are done in
-different threads. This helps to avoid buffer underruns during writing samples
-to the audio speaker device. This method also does packet reordering like in
-fixed mode.
+Note: See also settings `audio_buffer_mode`!
 
 default: `fixed`
 
