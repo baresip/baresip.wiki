@@ -61,7 +61,7 @@ More modules maintained by the community can be found here: https://github.com/b
 | multicast     | Multicast RTP streaming | [cHuberCoffee](https://github.com/cHuberCoffee) |
 | mwi           | Message Waiting Indication | |
 | natpmp        | NAT Port Mapping Protocol (NAT-PMP) module | |
-| omx           | OpenMAX IL video display module | |
+| omx           | OpenMAX IL video display module | (Unmaintained) |
 | opensles      | OpenSLES audio driver | |
 | opus          | OPUS Interactive audio codec | @alfredh |
 | pcp           | Port Control Protocol (PCP) module | |
