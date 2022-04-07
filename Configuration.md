@@ -290,6 +290,17 @@ compensates the network jitter. The two modes are:
 - `adaptive`: The audio buffer has a dynamic size which depends on the computed
    network jitter.
 
+default: fixed
+
+### `audio_silence`
+values: float in [dB]
+
+The audio level for silence as negative `dB` value. The adaptive audio buffer only does its latency adjustment during periods of silence. This avoids unwanted audio artifacts. Set this value to `0.0` in order to disable the silence detection.
+
+Note: If this value is chosen lower than the remote microphone noise floor, than the latency can't be adjusted according to the network jitter in adaptive mode.
+
+default: -35.0
+
 ### `audio_telev_pt`
 values: int
 
