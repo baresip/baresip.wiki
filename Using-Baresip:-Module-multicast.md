@@ -45,7 +45,9 @@ This allows the user to configure the range of the multicast packages. Assigning
 ## Multicast jitter buffer
 The multicast receiver and player uses the baresip/libre provided configurable jitter buffer. For the configuration, the following two lines are used:
 * multicast_jbuf_type <JBUF_OFF, JBUF_FIXED, JBUF_ADAPTIVE>
-* multicast_jbuf_delay <Number of RTP packages>
+* multicast_jbuf_delay <1 - upper bound>
+
+The delay configuration uses the number of RTP packages.
 
 ## Supported Audio codecs:
 * PCMU (codec module G711)
