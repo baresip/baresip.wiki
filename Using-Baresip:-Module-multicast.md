@@ -42,6 +42,11 @@ Sending on a multicast IP class address will have a IP TTL value of 1. The stand
 
 This allows the user to configure the range of the multicast packages. Assigning the value 0 or 1 or removing the config line completely will result in the standard TTL value of 1.
 
+## Multicast jitter buffer
+The multicast receiver and player uses the baresip/libre provided configurable jitter buffer. For the configuration, the following two lines are used:
+* multicast_jbuf_type <JBUF_OFF, JBUF_FIXED, JBUF_ADAPTIVE>
+* multicast_jbuf_delay <Number of RTP packages>
+
 ## Supported Audio codecs:
 * PCMU (codec module G711)
 * PCMA (codec module G711)
