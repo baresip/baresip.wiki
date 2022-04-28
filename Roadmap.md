@@ -58,3 +58,6 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 
 * Add support for CMake build system
 
+## WIN32 parsing args (getopt fallback)
+
+* https://github.com/baresip/baresip/issues/1820#issue-1218229212
