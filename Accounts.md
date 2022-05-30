@@ -85,7 +85,7 @@ The answer mode for incoming calls. See also `answerdelay` and `sip_autoanswer`!
             early media audio+video will be requested from the peer.
 - `early-audio`:  The user has to answer the call. The device is not ringing, instead early audio will be requested from the peer.
 - `early-video`:  The user has to answer the call. The device is ringing and early video will be requested from the peer.
-- `auto`:   The call is answered immediately. (For this mode `answerdelay` or `sip_auütoanswer` have no influence.)
+- `auto`:   The call is answered immediately. (For this mode `answerdelay` or `sip_autoanswer` have no influence.)
 
 default: `manual`
 
