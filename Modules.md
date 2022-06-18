@@ -68,6 +68,7 @@ More modules maintained by the community can be found here: https://github.com/b
 | plc           | Packet Loss Concealment (PLC) using spandsp | |
 | portaudio     | Portaudio driver | |
 | pulse         | Pulseaudio driver | |
+| pulse_async   | Pulseaudio driver using Async API | Christoph Huber |
 | presence      | Presence module | |
 | rtcpsummary   | RTCP summary module | |
 | sdl           | Simple DirectMedia Layer v2 (SDL2) video output driver | |
