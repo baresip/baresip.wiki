@@ -59,7 +59,7 @@ More modules maintained by the community can be found here: https://github.com/b
 | mpa           | MPA Speech and Audio Codec | |
 | mqtt          | MQTT (Message Queue Telemetry Transport) module | |
 | multicast     | Multicast RTP streaming | [cHuberCoffee](https://github.com/cHuberCoffee) |
-| mwi           | Message Waiting Indication | |
+| mwi           | Message Waiting Indication | Juha |
 | natpmp        | NAT Port Mapping Protocol (NAT-PMP) module | |
 | omx           | OpenMAX IL video display module | (Unmaintained) |
 | opensles      | OpenSLES audio driver | |
