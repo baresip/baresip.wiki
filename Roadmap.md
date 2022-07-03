@@ -10,6 +10,11 @@ You are welcome to add entries, please add your name next to it [My name]
 * mpa: drop usage of speex resampler, use core/auresamp instead [alfredh]
 
 
+## Build
+
+* Add support for CMake build system (In Progress)
+
+
 ## Media transport
 
 * Improve packetloss handling for video and/or add support for FEC/retransmission.
@@ -23,25 +28,15 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 
 ## Signaling
 
+* Add support for WebSocket outbound URI ws[s]://www.example.com:[port][/path]
+
+* Add support for receiving and processing SIP UPDATE requests (RFC 3311)
+
 * Private Extensions to the Session Initiation Protocol (SIP) for
   Asserted Identity within Trusted Networks
   https://tools.ietf.org/html/rfc3325
 
-* Locating Session Initiation Protocol (SIP) Servers in a Dual-Stack IP Network
-  https://tools.ietf.org/html/rfc7984 
-
 * Add support for Session Timers (RFC 4028)
-
-* Add support for receiving and processing SIP UPDATE requests (RFC 3311)
-
-* Add support for WebSocket outbound URI ws[s]://www.example.com:[port][/path]
-
-
-## Security
-
-* SIP/TLS Verify server certificate.
-  https://tools.ietf.org/html/rfc5922
-  (already supported?)
 
 
 ## Various
@@ -53,10 +48,6 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 
 * Congestion control. https://tools.ietf.org/html/draft-ietf-rmcat-gcc-02
 
-
-## Build
-
-* Add support for CMake build system
 
 ## CLI
 
