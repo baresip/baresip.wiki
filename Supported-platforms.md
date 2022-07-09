@@ -71,7 +71,7 @@ Not Supported: Cygwin,SymbianOS,Solaris
 
 ### Supported version of FFmpeg:
 
-FFmpeg 3.2.14 "Hypatia" or later
+FFmpeg 3.2.18 "Hypatia" or later
 
 ```
 libavutil      55. 34.100
