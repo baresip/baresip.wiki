@@ -1,4 +1,4 @@
-# Module: Mixminus Conference Call
+# Module: Mixminus Conference Call (audio only)
 
 Activate `mixminus` filter module in `~/.baresip/config`:
 ```
