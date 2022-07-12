@@ -1,6 +1,10 @@
 Wishlist and roadmap for Baresip in random order.
 You are welcome to add entries, please add your name next to it [My name]
 
+## Video
+
+* vidmix: add a video mixing module based on rem/vidmix (@sreimers)
+
 
 ## Audio
 
