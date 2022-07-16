@@ -34,8 +34,6 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 
 * Add support for WebSocket outbound URI ws[s]://www.example.com:[port][/path]
 
-* Add support for receiving and processing SIP UPDATE requests (RFC 3311)
-
 * Private Extensions to the Session Initiation Protocol (SIP) for
   Asserted Identity within Trusted Networks
   https://tools.ietf.org/html/rfc3325
