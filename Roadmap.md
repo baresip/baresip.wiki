@@ -46,10 +46,6 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 * Add examples for the different control interfaces and outputs, for easier choice of web/tcp/event/CLI parsing. (Matthias Šubik)
 
 
-## WebRTC Protocols
-
-* Congestion control. https://tools.ietf.org/html/draft-ietf-rmcat-gcc-02
-
 
 ## CLI
 
