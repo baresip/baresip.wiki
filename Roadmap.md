@@ -12,6 +12,7 @@ You are welcome to add entries, please add your name next to it [My name]
 * aaudio: https://developer.android.com/ndk/guides/audio/aaudio/aaudio
 * Start audio source only if SDP negotiation results in sending of audio
 * mpa: drop usage of speex resampler, use core/auresamp instead [alfredh]
+* webrtc_aec: merge two modules into one and upgrade api.
 
 
 ## Build
