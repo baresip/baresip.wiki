@@ -72,6 +72,7 @@ If you have used Baresip with a specific endpoint, please add your results to th
 | Endpoint | Version | Calls | Reg | Audio | Video | Sec | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | *Portech MV378* | n/a | OK |   | G711 |   |   |  GSM |
+| *Nuance Voice Platform* | 6.0.7 | OK |   | G711 |   |   |  GSM |
 
 
 ----
