@@ -42,11 +42,8 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 
 * Add support for Session Timers (RFC 4028)
 
-
-## Various
-
-* Add examples for the different control interfaces and outputs, for easier choice of web/tcp/event/CLI parsing. (Matthias Šubik)
-
+* dynamic_menu: Wait for hold acknowledgement before initiating transfer
+  https://github.com/baresip/baresip/issues/2083
 
 
 ## CLI
