@@ -95,5 +95,3 @@ More modules maintained by the community can be found here: https://github.com/b
 | wincons       | Console input driver for Windows | |
 | winwave       | Audio driver for Windows | |
 | x11           | X11 video output driver | |
-| x11grab       | X11 grabber video source | |
-| zrtp          | ZRTP media encryption module | |
