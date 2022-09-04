@@ -87,4 +87,5 @@ libpostproc    54.  1.100
 
 ### Supported versions of CMake:
 
-CMake version 3.7 or later
+CMake version 3.10 (Ubuntu 18.04) or later
+
