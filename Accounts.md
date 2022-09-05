@@ -83,6 +83,7 @@ values: `yes,no,required`
 - `no`: Reliable provisional responses are not supported.
 - `required`: Requires the use of reliable provisional responses. If the peer does not support them, no call can be set up.
 
+default: `yes` (use if peer supports them)
 
 ## `answermode`
 values: `manual,early,early-audio,early-video,auto`
