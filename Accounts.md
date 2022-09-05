@@ -79,11 +79,11 @@ default: `udp`
 ## `100rel`
 values: `yes,no,required`
 
-- `yes`: If the peer supports reliable provisional responses, sent 1xx responses reliable. Otherwise just indicate support for them.
+- `yes`: If the peer supports reliable provisional responses, send 1xx responses reliable. Otherwise just indicate support for them.
 - `no`: Reliable provisional responses are not supported.
 - `required`: Requires the use of reliable provisional responses. If the peer does not support them, no call can be set up.
 
-default: `yes` (use if peer supports them)
+default: `yes`
 
 ## `answermode`
 values: `manual,early,early-audio,early-video,auto`
