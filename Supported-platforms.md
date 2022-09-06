@@ -43,7 +43,7 @@ Not Supported: Cygwin,SymbianOS,Solaris
 * Apple iOS
 * Linux
 * OpenBSD
-* Windows (mingw and VS2015)
+* Windows 10 or better
 
 
 ### Supported compilers:
@@ -56,6 +56,8 @@ Not Supported: Cygwin,SymbianOS,Solaris
 - gcc 9.x
 - gcc 10.x
 - clang 3.x
+- VS2019
+- VS2022
 
 
 ### Supported versions of OpenSSL:
