@@ -46,7 +46,7 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
   https://github.com/baresip/baresip/issues/2083
 
 * Add support for SIP forking (fixes for 100rel if a SIP call is forked by a SIP proxy)
-  https://github.com/baresip/baresip/issues/2114
+  https://github.com/baresip/baresip/issues/2114#issuecomment-1247672363
 
 
 ## CLI
