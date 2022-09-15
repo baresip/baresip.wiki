@@ -45,6 +45,9 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 * dynamic_menu: Wait for hold acknowledgement before initiating transfer
   https://github.com/baresip/baresip/issues/2083
 
+* Add support for SIP forking
+  Fixes for 100rel if a SIP call is forked by a SIP proxy
+
 
 ## CLI
 
