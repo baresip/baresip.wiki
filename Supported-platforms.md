@@ -73,18 +73,17 @@ Not Supported: Cygwin,SymbianOS,Solaris
 
 ### Supported version of FFmpeg:
 
-FFmpeg 3.2.18 "Hypatia" or later
+FFmpeg 4.1.9 "al-Khwarizmi" or later
 
 ```
-libavutil      55. 34.100
-libavcodec     57. 64.101
-libavformat    57. 56.100
-libavdevice    57.  1.100
-libavfilter     6. 65.100
-libavresample   3.  1.  0
-libswscale      4.  2.100
-libswresample   2.  3.100
-libpostproc    54.  1.100
+libavutil      56. 22.100
+libavcodec     58. 35.100
+libavformat    58. 20.100
+libavdevice    58.  5.100
+libavfilter     7. 40.101
+libswscale      5.  3.100
+libswresample   3.  3.100
+libpostproc    55.  3.100
 ```
 
 ### Supported versions of CMake:
