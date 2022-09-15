@@ -83,7 +83,9 @@ values: `yes,no,required`
 - `no`: Reliable provisional responses are not supported.
 - `required`: Requires the use of reliable provisional responses. If the peer does not support them, no call can be set up.
 
-default: `yes`
+default: `no`
+
+Note: 100rel does not work if call gets parallel forked (e.g. by a SIP proxy). Reason: baresip does not support SIP forking where one SIP session can have multiple dialogs.
 
 ## `answermode`
 values: `manual,early,early-audio,early-video,auto`
