@@ -45,7 +45,7 @@ More modules maintained by the community can be found here: https://github.com/b
 | gsm           | GSM audio codec | |
 | gst           | Gstreamer 1.0 audio source | [RobertMi21](https://github.com/RobertMi21) |
 | gst_video     | Gstreamer 1.0 video codec | |
-| gtk           | GTK+ 2.0 UI | [mbattista](https://github.com/mbattista) |
+| gtk           | GTK+ 3 menu-based UI | [mbattista](https://github.com/mbattista) |
 | gzrtp         | ZRTP module using GNU ZRTP C++ library | |
 | httpd         | HTTP webserver UI-module | |
 | httpreq       | HTTP request client connection | [cspiel1](https://github.com/cspiel1) |
