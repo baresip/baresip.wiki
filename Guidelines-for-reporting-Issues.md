@@ -27,8 +27,10 @@ mailinglist.
 
 ## Questions and discussions
 
-Please use the Baresip mailing list for questions
+Please use the Discussions forum and/or Baresip mailing list for questions
 and discussions:
+
+https://github.com/baresip/baresip/discussions
 
 https://groups.google.com/forum/#!forum/baresip
 
