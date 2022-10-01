@@ -21,7 +21,7 @@ in the Wiki, preferably also add your name to the item:
 
 https://github.com/alfredh/baresip/wiki/Roadmap
 
-You can also send feature requests to the re-devel
+You can also send feature requests to the Baresip
 mailinglist.
 
 
