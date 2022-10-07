@@ -42,7 +42,7 @@ Not Supported: Cygwin,SymbianOS,Solaris
 * Android (5.0 or later)
 * Apple Mac OS X 10.12 and later
 * Apple iOS
-* Linux
+* Linux (kernel 3.0 or later, and glibc 2.5.X or later)
 * OpenBSD
 * Windows 10 or better
 
