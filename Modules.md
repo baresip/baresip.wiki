@@ -66,7 +66,7 @@ More modules maintained by the community can be found here: https://github.com/b
 | opus          | OPUS Interactive audio codec | @alfredh |
 | pcp           | Port Control Protocol (PCP) module | |
 | plc           | Packet Loss Concealment (PLC) using spandsp | |
-| portaudio     | Portaudio driver | |
+| portaudio     | Portaudio driver | [sreimers](https://github.com/sreimers) |
 | pulse         | Pulseaudio driver | |
 | pulse_async   | Pulseaudio driver using Async API | Christoph Huber |
 | presence      | Presence module | |
