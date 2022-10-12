@@ -497,7 +497,7 @@ default: not specified
 ### `dns_getaddrinfo`
 value: `yes or no`
 
-Use async `getaddrinfo` for `A` and `AAAA` records and parses `/etc/hosts`
+Use async `getaddrinfo` for `A` and `AAAA` records and considers `/etc/hosts`
 
 default: `no`
 
