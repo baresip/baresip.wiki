@@ -494,6 +494,13 @@ If no dns server is detected/available the `dns_fallback` is used (extends the s
 
 default: not specified
 
+### `dns_getaddrinfo`
+value: `yes or no`
+
+Use async `getaddrinfo` for `A` and `AAAA` records and parses `/etc/hosts`
+
+default: `no`
+
 ### `net_interface`
 - value: a string
 - typical value: `eth0`
