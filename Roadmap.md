@@ -16,12 +16,6 @@ You are welcome to add entries, please add your name next to it [My name]
 * webrtc_aec: merge two modules into one and upgrade api.
 * telephone-events and multiple clockrates (https://github.com/baresip/baresip/issues/2062)
 
-
-## Build
-
-* Add support for CMake build system (In Progress)
-
-
 ## Media transport
 
 * Improve packetloss handling for video and/or add support for FEC/retransmission.
