@@ -10,6 +10,7 @@ Comparision table for WebRTC features
 | Congestion Control    | Yes    | -       |
 | DTLS-SRTP             | Yes    | Yes     |
 | Data Channel          | Yes    | -       |
+| FEC                   | Yes    | -       |
 | G.711 audio codec     | Yes    | Yes     |
 | G.722 audio codec     | Yes    | Yes     |
 | H.264 video codec     | Yes    | Yes     |
@@ -21,6 +22,7 @@ Comparision table for WebRTC features
 | Opus audio codec      | Yes    | Yes     |
 | RTCP feedback         | Yes    | -       |
 | RTP/RTCP              | Yes    | Yes     |
+| RTP Header Extensions | Yes    | Yes     |
 | SDP                   | Yes    | Yes     |
 | Transport Congestion Control | Yes | -   |
 | Unified Plan (SDP)    | Yes    | Yes     |
