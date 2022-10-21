@@ -18,13 +18,13 @@ Comparision table for WebRTC features
 | Insertable Streams    | Yes    | -       |
 | Trickle ICE           | Yes    | Yes     |
 | Multi audio/video     | Yes    | Yes     |
-| Native API            | Yes    | Yes     |
+| Native API            | C++    | C       |
 | Opus audio codec      | Yes    | Yes     |
 | RTCP feedback         | Yes    | -       |
 | RTP/RTCP              | Yes    | Yes     |
 | RTP Header Extensions | Yes    | Yes     |
 | SDP                   | Yes    | Yes     |
-| Transport Congestion Control | Yes | -   |
+| Congestion Control    | Yes | -   |
 | Unified Plan (SDP)    | Yes    | Yes     |
 | VP8 video codec       | Yes    | Yes     |
 | VP9 video codec       | Yes    | Yes     |
