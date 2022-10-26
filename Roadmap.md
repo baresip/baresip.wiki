@@ -16,6 +16,7 @@ You are welcome to add entries, please add your name next to it [My name]
 * webrtc_aec: merge two modules into one and upgrade api.
 * telephone-events and multiple clockrates (https://github.com/baresip/baresip/issues/2062)
 * merge pulse.so and pulse_async.so modules
+* make it possible to dynamically turn sndfile filter on/off
 
 ## Media transport
 
