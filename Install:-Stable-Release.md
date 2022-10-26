@@ -5,7 +5,7 @@ To build baresip core and the modules we are using GNU Make. External dependenci
 
 | libre | librem | baresip |
 | --- | --- | --- | 
-| [Download](https://github.com/baresip/re/releases)  | [Download](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip) | [Download](https://github.com/baresip/baresip/releases) |
+| [Download](https://github.com/baresip/re/releases)  | [Download](https://github.com/baresip/rem/releases) | [Download](https://github.com/baresip/baresip/releases) |
 
 ### 1. LIBRE
 
