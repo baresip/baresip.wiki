@@ -20,6 +20,7 @@ You are welcome to add entries, please add your name next to it [My name]
 * make it possible to dynamically turn sndfile filter on/off
 * deprecate mpa module (alfredh)
 * merge opus and opus_multistream modules (alfredh)
+* amr: add support for `mode-set` parameter
 
 
 ## Media transport
