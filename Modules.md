@@ -47,7 +47,6 @@ More modules maintained by the community can be found here: https://github.com/b
 | gzrtp         | ZRTP module using GNU ZRTP C++ library | |
 | httpd         | HTTP webserver UI-module | |
 | httpreq       | HTTP request client connection | [cspiel1](https://github.com/cspiel1) |
-| i2s           | I2S (Inter-IC Sound) audio driver | [cspiel1](https://github.com/cspiel1) |
 | ice           | ICE protocol for NAT Traversal | @alfredh |
 | jack          | JACK Audio Connection Kit audio-driver | [srperens](https://github.com/srperens) |
 | l16           | L16 audio codec | |
