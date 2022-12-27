@@ -23,7 +23,6 @@ More modules maintained by the community can be found here: https://github.com/b
 | avcodec       | Video codec using FFmpeg/libav libavcodec         | @alfredh |
 | avfilter      | Video filter using FFmpeg/libav libavfilter       | [mkurkov](https://github.com/mkurkov/) |
 | avformat      | Video source using FFmpeg/libav libavformat       | |
-| b2bua         | Back-to-Back User-Agent (B2BUA) module | |
 | codec2        | Codec2 low bit rate speech codec | |
 | cons          | UDP/TCP console UI driver | |
 | contact       | Contacts module | |
