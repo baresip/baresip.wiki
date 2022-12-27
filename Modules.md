@@ -41,7 +41,6 @@ More modules maintained by the community can be found here: https://github.com/b
 | g722          | G.722 audio codec | |
 | g7221         | G.722.1 audio codec | |
 | g726          | G.726 audio codec | |
-| gsm           | GSM audio codec | |
 | gst           | Gstreamer 1.0 audio source | [RobertMi21](https://github.com/RobertMi21) |
 | gst_video     | Gstreamer 1.0 video codec | |
 | gtk           | GTK+ 3 menu-based UI | [mbattista](https://github.com/mbattista) |
@@ -66,7 +65,7 @@ More modules maintained by the community can be found here: https://github.com/b
 | pcp           | Port Control Protocol (PCP) module | |
 | plc           | Packet Loss Concealment (PLC) using spandsp | |
 | portaudio     | Portaudio driver | [sreimers](https://github.com/sreimers) |
-| pulse         | Pulseaudio driver | |
+| pulse_simple  | Pulseaudio driver | |
 | pulse_async   | Pulseaudio driver using Async API | Christoph Huber |
 | presence      | Presence module | |
 | rtcpsummary   | RTCP summary module | |
