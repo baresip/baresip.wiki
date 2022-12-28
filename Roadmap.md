@@ -14,12 +14,11 @@ You are welcome to add entries, please add your name next to it [My name]
 * aaudio: https://developer.android.com/ndk/guides/audio/aaudio/aaudio
 * Start audio source only if SDP negotiation results in sending of audio
 * mpa: drop usage of speex resampler, use core/auresamp instead [alfredh]
-* webrtc_aec: merge two modules into one and upgrade api.
+* webrtc_aec: merge two modules into one and upgrade api. (alfredh)
 * telephone-events and multiple clockrates (https://github.com/baresip/baresip/issues/2062)
-* merge pulse.so and pulse_async.so modules
+* merge pulse.so and pulse_async.so modules (alfredh)
 * make it possible to dynamically turn sndfile filter on/off
 * deprecate mpa module (alfredh)
-* merge opus and opus_multistream modules (alfredh)
 * amr: add support for `mode-set` parameter
 
 
