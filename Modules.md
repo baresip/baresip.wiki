@@ -58,14 +58,12 @@ More modules maintained by the community can be found here: https://github.com/b
 | multicast     | Multicast RTP streaming | [cHuberCoffee](https://github.com/cHuberCoffee) |
 | mwi           | Message Waiting Indication | Juha |
 | natpmp        | NAT Port Mapping Protocol (NAT-PMP) module | |
-| omx           | OpenMAX IL video display module | (Unmaintained) |
 | opensles      | OpenSLES audio driver | |
 | opus          | OPUS Interactive audio codec | @alfredh |
 | pcp           | Port Control Protocol (PCP) module | |
 | plc           | Packet Loss Concealment (PLC) using spandsp | |
 | portaudio     | Portaudio driver | [sreimers](https://github.com/sreimers) |
-| pulse_simple  | Pulseaudio driver | |
-| pulse_async   | Pulseaudio driver using Async API | Christoph Huber |
+| pulse         | Pulseaudio driver using Async API | Christoph Huber |
 | presence      | Presence module | |
 | rtcpsummary   | RTCP summary module | |
 | sdl           | Simple DirectMedia Layer v2 (SDL2) video output driver | |
