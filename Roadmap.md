@@ -16,9 +16,9 @@ You are welcome to add entries, please add your name next to it [My name]
 * mpa: drop usage of speex resampler, use core/auresamp instead [alfredh]
 * webrtc_aec: merge two modules into one and upgrade api. (alfredh)
 * telephone-events and multiple clockrates (https://github.com/baresip/baresip/issues/2062)
-* merge pulse.so and pulse_async.so modules (alfredh)
-* make it possible to dynamically turn sndfile filter on/off
-* deprecate mpa module (alfredh)
+* ~~Merge pulse.so and pulse_async.so modules~~
+* Make it possible to dynamically turn sndfile filter on/off
+* Deprecate mpa module (alfredh)
 * amr: add support for `mode-set` parameter
 
 
