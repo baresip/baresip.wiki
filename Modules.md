@@ -71,7 +71,6 @@ More modules maintained by the community can be found here: https://github.com/b
 | serreg        | Serial registration mode | [cspiel1](https://github.com/cspiel1) |
 | snapshot      | Save video-stream as PNG images | |
 | sndfile       | Audio dumper using libsndfile | |
-| sndio         | Audio driver for OpenBSD | |
 | srtp          | Secure RTP encryption (SDES) using libre SRTP-stack | |
 | stdio         | Standard input/output UI driver | |
 | stun          | Session Traversal Utilities for NAT (STUN) module | |
