@@ -22,3 +22,6 @@ Other projects using Baresip:
 
 - The Janus WebRTC gateway
   http://github.com/meetecho/janus-gateway/
+
+- SIPMediaGW
+  https://github.com/Renater/SIPMediaGW
