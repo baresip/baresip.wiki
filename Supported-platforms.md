@@ -56,7 +56,11 @@ Not Supported: Cygwin,SymbianOS,Solaris
 - gcc 8.x
 - gcc 9.x
 - gcc 10.x
-- clang 3.x
+- clang 10
+- clang 11
+- clang 12
+- clang 13
+- clang 14
 - VS2019
 - VS2022
 
