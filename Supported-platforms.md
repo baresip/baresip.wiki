@@ -53,7 +53,7 @@ Not Supported: Cygwin,SymbianOS,Solaris
 - gcc 6.x
 - gcc 7.x
 - gcc 8.x (e.g. Debian 10)
-- gcc 9.x
+- gcc 9.x (e.g. Ubuntu 20.04)
 - gcc 10.x (e.g. Debian 11)
 - clang 10
 - clang 11 (e.g. Debian 11)
