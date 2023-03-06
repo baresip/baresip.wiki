@@ -56,7 +56,7 @@ Not Supported: Cygwin,SymbianOS,Solaris
 - gcc 9.x
 - gcc 10.x (e.g. Debian 11)
 - clang 10
-- clang 11
+- clang 11 (e.g. Debian 11)
 - clang 12
 - clang 13
 - clang 14
