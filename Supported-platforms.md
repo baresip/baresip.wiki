@@ -60,7 +60,7 @@ Not Supported: Cygwin,SymbianOS,Solaris
 - clang 11 (e.g. Debian 11)
 - clang 12
 - clang 13
-- clang 14
+- clang 14 (e.g. macOS 12.5)
 - VS2019
 - VS2022
 
