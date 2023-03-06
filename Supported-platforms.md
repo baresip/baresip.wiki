@@ -49,11 +49,10 @@ Not Supported: Cygwin,SymbianOS,Solaris
 
 ### Supported compilers:
 
-- gcc 4.x
 - gcc 5.x
 - gcc 6.x
 - gcc 7.x
-- gcc 8.x
+- gcc 8.x (e.g. Debian 10)
 - gcc 9.x
 - gcc 10.x
 - clang 10
