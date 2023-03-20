@@ -3,9 +3,9 @@
 ## Download And Install from github
 To build baresip core and the modules we are using GNU Make. External dependencies are automatically detected by the makefile. **libre** and **librem** must be installed first (use always the latest release).
 
-| libre | librem | baresip |
+| libre | baresip |
 | --- | --- | --- | 
-| [Download](https://github.com/baresip/re/releases)  | [Download](https://github.com/baresip/rem/releases) | [Download](https://github.com/baresip/baresip/releases) |
+| [Download](https://github.com/baresip/re/releases) | [Download](https://github.com/baresip/baresip/releases) |
 
 ### 1. LIBRE
 
@@ -13,27 +13,13 @@ To build baresip core and the modules we are using GNU Make. External dependenci
 
 Download & Unpack the latest stable package from https://github.com/baresip/re/releases
 
-*Example: v2.4.0.tar.gz*
+*Example: v3.0.0.tar.gz*
 
 ```
-  $ cd re
-  $ make
-  $ sudo make install
-```
-
-----
-
-### 2. LIBREM
-*Librem is a portable and generic library for real-time audio and video processing.*
-
-Download & Unpack the latest stable package from https://github.com/baresip/rem/releases
-
-*Example: v2.4.0.tar.gz*
-
-```
-  $ cd rem
-  $ make
-  $ sudo make install
+$ cmake -B build -DCMAKE_BUILD_TYPE=Release 
+$ cmake --build build -j
+$ sudo cmake --install build
+$ sudo ldconfig
 ```
 
 ----
@@ -43,12 +29,12 @@ Download & Unpack the latest stable package from https://github.com/baresip/rem/
 
 Download & Unpack the latest stable package from https://github.com/baresip/baresip/releases
 
-*Example: v2.4.0.tar.gz*
+*Example: v3.0.0.tar.gz*
 
 ```
-  $ cd baresip
-  $ make
-  $ sudo make install
+$ cmake -B build -DCMAKE_BUILD_TYPE=Release 
+$ cmake --build build -j
+$ cmake --install build
 ```
 
 ### Update ldconfig cache
