@@ -4,7 +4,7 @@
 To build baresip core and the modules we are using GNU Make. External dependencies are automatically detected by the makefile. **libre** and **librem** must be installed first (use always the latest release).
 
 | libre | baresip |
-| --- | --- | --- | 
+| --- | --- | 
 | [Download](https://github.com/baresip/re/releases) | [Download](https://github.com/baresip/baresip/releases) |
 
 ### 1. LIBRE
