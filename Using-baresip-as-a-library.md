@@ -4,15 +4,6 @@ The baresip core can be compiled as libbaresip.a and used as a library
 from custom applications. The application must include the header file
 with the public API called `baresip.h`
 
-
-## Building libbaresip
-
-To build baresip as a library:
-
-```
-$ sudo make install-dev
-```
-
 ## Custom application
 
 The following custom application can be used as example code
