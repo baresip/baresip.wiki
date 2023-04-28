@@ -73,6 +73,7 @@ More modules maintained by the community can be found here: https://github.com/b
 | sndfile       | Audio dumper using libsndfile | |
 | srtp          | Secure RTP encryption (SDES) using libre SRTP-stack | |
 | stdio         | Standard input/output UI driver | |
+| sndio         | Sndio driver | @landryb |
 | stun          | Session Traversal Utilities for NAT (STUN) module | |
 | swscale       | Video scaling using libswscale | |
 | syslog        | Syslog module | |
