@@ -442,7 +442,7 @@ should be chosen big enough to compensate the network jitter. If the adaptive
 jitter buffer is used, the audio buffer can be chosen minimal for a low audio
 latency.
 
-default: `fixed`
+default: `5-10`
 
 ### `jitter_buffer_wish`
 value: integer for the number of packets
