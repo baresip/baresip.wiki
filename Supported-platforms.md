@@ -10,7 +10,6 @@
 | CentOS 7         | `yum install epel-release`, then `yum install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
 | CentOS Stream 8  | `dnf install epel-release`, then `dnf install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
 | CentOS Stream 9  | `dnf install epel-release`, then `dnf install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
-| Debian 10.0 (Buster)| https://packages.debian.org/buster/baresip    | Debian VoIP team |
 | Debian 11.0 (Bullseye)| https://packages.debian.org/bullseye/baresip    | Debian VoIP team |
 | Debian 12.0 (Bookworm)| https://packages.debian.org/bookworm/baresip    | Debian VoIP team |
 | Fedora 37        | `dnf install baresip`                        | [Robert Scheck](https://github.com/robert-scheck)  |
@@ -47,7 +46,6 @@ Not Supported: Cygwin,SymbianOS,Solaris
 
 ### Supported compilers:
 
-- gcc 5.x
 - gcc 6.x
 - gcc 7.x
 - gcc 8.x (e.g. Debian 10)
@@ -55,12 +53,13 @@ Not Supported: Cygwin,SymbianOS,Solaris
 - gcc 10.x (e.g. Debian 11)
 - gcc 11.x (e.g. Ubuntu 22.04)
 - gcc 12.x (e.g. Debian 12)
+- gcc 13.x
 - clang 9
 - clang 10
 - clang 11 (e.g. Debian 11)
 - clang 12
 - clang 13
-- clang 14 (e.g. macOS 12.5)
+- clang 14 (e.g. Debian 12, macOS 12.5)
 - clang 15
 - VS2019
 - VS2022
