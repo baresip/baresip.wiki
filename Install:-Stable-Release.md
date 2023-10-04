@@ -1,7 +1,7 @@
 # How-To Install Baresip (stable)
 
 ## Download And Install from github
-To build baresip core and the modules we are using GNU Make. External dependencies are automatically detected by the makefile. **libre** and **librem** must be installed first (use always the latest release).
+To build baresip core and the modules we are using CMake. External dependencies are automatically detected. **libre** must installed first (use always the latest release).
 
 | libre | baresip |
 | --- | --- | 
