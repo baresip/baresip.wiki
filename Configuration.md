@@ -319,7 +319,7 @@ default: not set
 
 ### `video_display`
 - value: `<module>,<device>`
-- typical value: `v4l2,/dev/video0`
+- typical value: `x11,-`
 
 The video display module and device used for SIP video calls.
 
