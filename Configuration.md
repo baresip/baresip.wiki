@@ -500,6 +500,13 @@ value: `yes or no`
 Use async `getaddrinfo` for `A` and `AAAA` records and considers `/etc/hosts`
 
 default: `no`
+### `net_af`
+- value: `ipv4 or ipv6`
+
+Optionally you may specify the address family (IPv4 or IPv6) that baresip is using.
+
+default: If not specified, baresip uses IPv4 if only IPv4 is available, IPv6 if only IPv6 is available, and both
+if both are available.
 
 ### `net_interface`
 - value: a string
