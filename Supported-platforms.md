@@ -94,5 +94,5 @@ libpostproc    55.  3.100
 
 ### Supported versions of CMake:
 
-CMake version 3.13 (Debian 10) or later
+CMake version 3.14 or later
 
