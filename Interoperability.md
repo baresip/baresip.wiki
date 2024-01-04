@@ -107,6 +107,7 @@ If you have used Baresip with a specific endpoint, please add your results to th
 | Chrome   | 114.0.5735.106 | OK   | Opus           | VP8          | DTLS-SRTP AES_CM_128_HMAC_SHA1_80 | v3.2.0     |
 | Chrome   | 115.0.5790.114 | OK   | Opus           | H264         | DTLS-SRTP AES_CM_128_HMAC_SHA1_80 | v3.3.0     |
 | Chrome   | 117.0.5938.88  | OK   | Opus           | H264         | DTLS-SRTP AES_CM_128_HMAC_SHA1_80 | v3.5.0     |
+| Chrome   | 120.0.6099.199 | OK   | Opus           | H264         | DTLS-SRTP AES_CM_128_HMAC_SHA1_80 | v3.8.0     |
 | Firefox  | 68.0          | OK    | Opus           | VP8     | DTLS-SRTP | JsSIP 3.3.6  |
 | Firefox  | 70.0.1        | OK    | G711,G722,Opus | VP8     | DTLS-SRTP | JsSIP 3.3.11 |
 | Firefox  | 71.0          | OK    | G711,Opus      | VP8     | DTLS-SRTP | JsSIP 3.3.11 |
