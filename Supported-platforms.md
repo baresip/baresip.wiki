@@ -46,7 +46,6 @@ Not Supported: Cygwin,SymbianOS,Solaris
 
 ### Supported compilers:
 
-- gcc 6.x
 - gcc 7.x
 - gcc 8.x (e.g. Debian 10)
 - gcc 9.x (e.g. Ubuntu 20.04)
@@ -61,6 +60,7 @@ Not Supported: Cygwin,SymbianOS,Solaris
 - clang 13
 - clang 14 (e.g. Debian 12, macOS 12.5)
 - clang 15
+- clang 16
 - VS2019
 - VS2022
 
@@ -73,7 +73,9 @@ Not Supported: Cygwin,SymbianOS,Solaris
 - OpenSSL version 1.1.1
 - OpenSSL version 3.0.x
 - OpenSSL version 3.1.x
+- OpenSSL version 3.2.x
 - LibreSSL version 2.x
+- LibreSSL version 3.x
 - BoringSSL is not supported
 
 
