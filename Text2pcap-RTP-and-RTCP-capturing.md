@@ -2,7 +2,7 @@ text2pcap is useful for debugging encrypted connections like DTLS_SRTP from appl
 
 See: https://blog.mozilla.org/webrtc/debugging-encrypted-rtp-is-more-fun-than-it-used-to-be/
 
-## Build options (libre and baresip)
+## Build options (libre and baresip) - needs at least baresip v3.10.0 (current main)
 ```bash
 cmake -B build -DUSE_TRACE=ON -DCMAKE_C_FLAGS="-DRE_RTP_PCAP"
 cmake --build build
