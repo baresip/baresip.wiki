@@ -1,5 +1,3 @@
-# Text2pcap RTP/RTCP capturing
-
 text2pcap is useful for debugging encrypted connections like DTLS_SRTP from application context.
 
 See: https://blog.mozilla.org/webrtc/debugging-encrypted-rtp-is-more-fun-than-it-used-to-be/
