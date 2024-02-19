@@ -4,6 +4,5 @@ no libraries that are compatible with the BSD license.
 If someone provides a high-quality G.729 encoder/decoder library with
 a liberal license, then we will consider to add it.
 
-You can also build it yourself using a GPL library. Example code is here:
+You can also build it yourself using a GPL library.  See, for example, this project: https://github.com/juha-h/libbaresip-android.
 
-https://github.com/juha-h/libbaresip-android/tree/master/baresip-g729
