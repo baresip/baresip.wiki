@@ -49,6 +49,7 @@ The top of the example tells:
 #    ;stunuser=STUN/TURN/ICE-username
 #    ;stunpass=STUN/TURN/ICE-password
 #    ;stunserver=stun:[user:pass]@host[:port]
+#    ;inreq_allowed={yes, no}  # default: no
 #    ;video_codecs=h264,h263,...
 #    ;extra="extra parameters"
 ```
@@ -357,7 +358,13 @@ value: `<stun:[user:pass]@host[:port]>`
 
 The  STUN server used for stun, turn, ice which can be chosen with parameter
 `medianat`.
+## `inreq_allowed`
+values: `yes, no`
 
+- `yes`: Incoming MESSAGE requests can be accepted.
+- `no`: Incoming MESSAGE requests are denied.
+
+default: `no`
 ## `video_codecs`
 value: `<vcodec1>,<vcodec2>,...`
 
