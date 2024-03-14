@@ -195,7 +195,7 @@ default: not set
 
 typical values: `16000, 32000, 48000, ...`
 
-Optionally bind the audio sample rate for the microphone recording to a
+Optionally bind the audio sample rate for the audio player to a
 specified value. If not set, the sample rate is chosen to fit the codecs sample
 rate. Thus no re-sampling has to be done.
 
