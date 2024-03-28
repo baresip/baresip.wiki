@@ -178,6 +178,7 @@ value: `rtpevent, info`
 The DTMF mode used by this User-Agent for outgoing DTMF keys.
 - `rtpevent`: The DTMF keys are sent inbound the RTP (RFC-4733).
 - `info`: The DTMF keys are sent via a SIP INFO packet.
+- `auto`: It depends on the remote SDP which method is used. If there is a SDP format with name "telephone-event" then inbound DTMF is used, otherwise SIP INFO.
 
 default: `rtpevent`
 
