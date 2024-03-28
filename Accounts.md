@@ -27,7 +27,7 @@ The top of the example tells:
 #    ;autelev_pt=101
 #    ;sip_autoanswer={yes, no}
 #    ;sip_autoanswer_beep={on, off, local}
-#    ;dtmfmode={rtpevent, info}
+#    ;dtmfmode={rtpevent, info, auto}
 #    ;auth_user=username
 #    ;auth_pass=password
 #    ;call_transfer=no
@@ -173,7 +173,7 @@ Decides if a local beep should be played before a call with a SIP auto answer he
 default: `on`
 
 ## `dtmfmode`
-value: `rtpevent, info`
+value: `rtpevent, info, auto`
 
 The DTMF mode used by this User-Agent for outgoing DTMF keys.
 - `rtpevent`: The DTMF keys are sent inbound the RTP (RFC-4733).
