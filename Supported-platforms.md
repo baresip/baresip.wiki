@@ -46,13 +46,13 @@ Not Supported: Cygwin,SymbianOS,Solaris
 
 ### Supported compilers:
 
-- gcc 7.x
 - gcc 8.x (e.g. Debian 10)
 - gcc 9.x (e.g. Ubuntu 20.04)
 - gcc 10.x (e.g. Debian 11)
 - gcc 11.x (e.g. Ubuntu 22.04)
 - gcc 12.x (e.g. Debian 12)
 - gcc 13.x
+- gcc 14.x
 - clang 9
 - clang 10
 - clang 11 (e.g. Debian 11)
