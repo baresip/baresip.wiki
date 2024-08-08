@@ -399,14 +399,6 @@ audio is set to a fixed value of `128 kbit/s`. The video gets the bandwidth
 
 default: not set
 
-### `rtcp_mux`
-value: `yes, no`
-
-Flag for RFC-5761 RTCP multiplexing. This enables multiplexing of RTP data and
-control packets on a single port.
-
-default: no
-
 ### `jitter_buffer_type`
 value: `off, fixed, adaptive`
 
