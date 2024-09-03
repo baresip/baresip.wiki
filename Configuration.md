@@ -470,6 +470,14 @@ incoming RTP is kept running until terminated manually.
 
 default: 0
 
+### `rtp_rxmode`
+values: `main, thread`
+
+Selects if incoming RTP packets should be processed in the main thread or in a
+separate thread. This is currently used only for audio streams.
+
+default: `main`
+
 ## Network
 ### `dns_server`
 value: `<IP>:<port>`
