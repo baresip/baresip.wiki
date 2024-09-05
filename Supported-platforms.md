@@ -53,7 +53,7 @@ Not Supported: Cygwin,SymbianOS,Solaris
 - gcc 13.x
 - gcc 14.x
 - clang 9
-- clang 10
+- clang 10 (e.g. Ubuntu 20.04)
 - clang 11 (e.g. Debian 11)
 - clang 12
 - clang 13
