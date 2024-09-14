@@ -7,14 +7,12 @@
 | ---------------- | -------------------------------------------- | ------------ |
 | Android 5.0+     | https://github.com/baresip/baresip-android   |              |
 | Arch Linux       | https://aur.archlinux.org/packages/baresip/  | [Dmitrij D. Czarkoff](http://github.com/czarkoff) |
-| CentOS 7         | `yum install epel-release`, then `yum install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
-| CentOS Stream 8  | `dnf install epel-release`, then `dnf install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
 | CentOS Stream 9  | `dnf install epel-release`, then `dnf install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
 | Debian 11.0 (Bullseye)| https://packages.debian.org/bullseye/baresip    | Debian VoIP team |
 | Debian 12.0 (Bookworm)| https://packages.debian.org/bookworm/baresip    | Debian VoIP team |
-| Fedora 38        | `dnf install baresip`                        | [Robert Scheck](https://github.com/robert-scheck)  |
 | Fedora 39        | `dnf install baresip`                        | [Robert Scheck](https://github.com/robert-scheck)  |
 | Fedora 40        | `dnf install baresip`                        | [Robert Scheck](https://github.com/robert-scheck)  |
+| Fedora 41        | `dnf install baresip`                        | [Robert Scheck](https://github.com/robert-scheck)  |
 | Fedora Rawhide   | `dnf install baresip`                        | [Robert Scheck](https://github.com/robert-scheck)  |
 | FreeBSD 10.1     | http://www.freshports.org/audio/baresip/     |              |
 | iOS              | https://github.com/baresip/baresip-ios       |              |
