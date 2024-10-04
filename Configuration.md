@@ -58,7 +58,7 @@ default: not set.
 ### `sip_certificate`
 typical value: `cert.pem`
 
-TLS certificate used to identify this device.
+TLS certificate and private key used to identify this device.
 
 default: not set.
 
