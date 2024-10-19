@@ -53,3 +53,8 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 ## CLI
 
 * WIN32 parsing args (getopt fallback) https://github.com/baresip/baresip/issues/1820#issue-1218229212
+
+
+## Misc
+
+* gtk: Add Wayland backend
