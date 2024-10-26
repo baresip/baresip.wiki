@@ -55,10 +55,11 @@ Not Supported: Cygwin,SymbianOS,Solaris
 - clang 11 (e.g. Debian 11)
 - clang 12
 - clang 13
-- clang 14 (e.g. Debian 12, macOS 12.5)
+- clang 14 (e.g. Debian 12)
 - clang 15
 - clang 16
 - clang 17
+- clang 18 (e.g. Ubuntu 24.04)
 - VS2019
 - VS2022
 
