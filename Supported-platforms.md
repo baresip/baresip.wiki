@@ -74,6 +74,7 @@ Not Supported: Cygwin,SymbianOS,Solaris
 - OpenSSL version 3.1.x
 - OpenSSL version 3.2.x
 - OpenSSL version 3.3.x
+- OpenSSL version 3.4.x
 - LibreSSL version 2.x
 - LibreSSL version 3.x
 - BoringSSL is not supported
