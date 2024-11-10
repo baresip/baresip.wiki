@@ -86,6 +86,7 @@ More modules maintained by the community can be found here: https://github.com/b
 | vp8           | VP8 video codec | |
 | vp9           | VP9 video codec | |
 | vumeter       | Display audio levels in console | |
+| wasapi        | Windows Audio Session API (WASAPI) | [sreimers](https://github.com/sreimers)
 | webrtc_aec    | Acoustic Echo Cancellation (AEC) using WebRTC SDK | alfredh |
 | webrtc_aecm   | Acoustic Echo Cancellation (AEC) Mobile Mode using WebRTC SDK | [juha-h](https://github.com/juha-h) |
 | wincons       | Console input driver for Windows | |
