@@ -336,11 +336,17 @@ default: `640,480`
 ### `video_bitrate`
 value: a integer in `[bit/s]`
 
-The upper limit for bit rate of the outgoing video stream used by the encoder
-and to compute a burst value to limit the number of RTP packets sent in one
-burst.
+The upper limit for bit rate of the outgoing video stream used by the encoder.
 
 default: `1000000`
+
+### `video_sendrate`
+value: a integer in `[bit/s]`
+
+Bandwidth limit bitrate. Needs to be bigger than `video_bitrate` since 
+packetization/fragmentation adds a overhead.
+
+default: `0`
 
 ### `video_fps`
 value: a float in `[frames/s]`
