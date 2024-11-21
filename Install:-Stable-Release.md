@@ -7,6 +7,14 @@ To build baresip core and the modules we are using CMake. External dependencies 
 | --- | --- | 
 | [Download](https://github.com/baresip/re/releases) | [Download](https://github.com/baresip/baresip/releases) |
 
+## Requirements
+
+### Debian/Ubuntu
+
+```bash
+apt install make cmake pkg-config git clang ca-certificates libopus-dev libasound2-dev libmosquitto-dev libspandsp-dev libpulse-dev libssl-dev libz-dev
+```
+
 ### 1. LIBRE
 
 *Libre is a portable and generic library for real-time communications with async IO support and a complete SIP stack with support for SDP, RTP/RTCP, STUN/TURN/ICE, BFCP and DNS Client.*
