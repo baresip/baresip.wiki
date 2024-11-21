@@ -7,7 +7,7 @@ To build baresip core and the modules we are using CMake. External dependencies 
 | --- | --- | 
 | [Download](https://github.com/baresip/re/releases) | [Download](https://github.com/baresip/baresip/releases) |
 
-## Requirements
+## Example Requirements
 
 ### Debian/Ubuntu
 
