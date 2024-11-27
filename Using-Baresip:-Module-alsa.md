@@ -140,3 +140,21 @@ audio_source            alsa,hw:0,1
 
 ### Test
 Call your Baresip loopback instance and verify inbound audio being looped back to you.
+
+
+---
+
+### Troubleshooting
+
+#### Lost Samples When an ALSA Playback Channel is Closed
+
+The playback module drops any samples still in the ALSA pipeline when closing the channel.
+
+On some platforms, this can lead to the last audio samples in the stream being lost and not played out.
+This is usually most noticeable when playing short tones using the tone player.
+
+Some possible workarounds:
+
+- Add silence padding to the end of the tone files.
+- Revert the call to `snd_pcm_drop` to `snd_pcm_drain` (see #520).
+  - Warning: this blocks the main thread until the samples are drained, and may lead to lock-ups on some platforms (see #1135).
