@@ -36,9 +36,9 @@ Not Supported: Cygwin,SymbianOS,Solaris
 ### Supported platforms:
 
 * Android (7.0 or later)
-* Apple MacOS 10.12 and later (Xcode 9 or later)
+* Apple MacOS 11 and later (Xcode 9 or later)
 * Apple iOS (10.0 or later)
-* Linux (kernel 4.0 or later, and glibc 2.5.X or later)
+* Linux (kernel 4.0 or later, and glibc 2.5.x or later)
 * Windows 10 or better
 
 
@@ -50,7 +50,6 @@ Not Supported: Cygwin,SymbianOS,Solaris
 - gcc 12.x (e.g. Debian 12)
 - gcc 13.x
 - gcc 14.x
-- clang 9
 - clang 10 (e.g. Ubuntu 20.04)
 - clang 11 (e.g. Debian 11)
 - clang 12
