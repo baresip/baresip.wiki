@@ -10,6 +10,7 @@ More modules maintained by the community can be found here: https://github.com/b
 | Module        | Description                                        | Maintainer |
 | ------------- | -------------------------------------------------- | ---------- |
 | aac           | Advanced Audio Codec                               |            |
+| aaudio        | Audio audio driver for Android                     | @juha-h    |
 | account       | Account loader | |
 | alsa          | ALSA audio driver | |
 | amr           | Adaptive Multi-Rate (AMR) audio codec | |
