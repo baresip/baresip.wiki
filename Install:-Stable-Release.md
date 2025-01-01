@@ -71,3 +71,11 @@ You can now edit the files *"config"* and *"accounts"* to customize your install
   - [accounts](https://github.com/baresip/baresip/blob/master/docs/examples/accounts)
   - [config](https://github.com/baresip/baresip/blob/master/docs/examples/config)
   - [contacts](https://github.com/baresip/baresip/blob/master/docs/examples/contacts)
+
+
+## Generate Debian Package
+
+```bash
+cmake -B build && cmake --build build -j 
+cd build && cpack -G DEB
+```
