@@ -12,7 +12,7 @@ docs/examples/accounts
 
 The top of the example tells:
 ```
-# Displayname <sip:user:password@domain;uri-params>;addr-params
+# Displayname <sip:user:password@domain:port;uri-params>;addr-params
 #
 #  uri-params:
 #    ;transport={udp,tcp,tls}
@@ -59,6 +59,8 @@ All parameters listed are optional.
 Note: URI parameters (currently there is only `transport`) are put inside
 the angle brackets where as the address parameters are put after the right
 angle bracket: `<...;uri-params>;addr-params`
+
+Also `:port` after domain is optional. The default port number is `5060`.
 
 The accounts can be split into two main groups that are separated by the
 address parameter `regint`.
