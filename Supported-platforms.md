@@ -95,5 +95,5 @@ libpostproc    55.  9.100
 
 ### Supported versions of CMake:
 
-CMake version 3.15 or later
+CMake version 3.18...4.0
 
