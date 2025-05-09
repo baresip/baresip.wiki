@@ -49,6 +49,8 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 * Add support for SIP forking (fixes for 100rel if a SIP call is forked by a SIP proxy)
   https://github.com/baresip/baresip/issues/2114#issuecomment-1247672363
 
+* Feature-Request: Show Cancel reason in menu #3363
+
 
 ## CLI
 
