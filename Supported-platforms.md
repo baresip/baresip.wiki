@@ -5,7 +5,7 @@
 
 | Platform/OS:     | Package:                                     |  Maintainer: |
 | ---------------- | -------------------------------------------- | ------------ |
-| Android 5.0+     | https://github.com/baresip/baresip-android   |              |
+| Android          | https://github.com/juha-h/baresip-studio     | Juha         |
 | Arch Linux       | https://aur.archlinux.org/packages/baresip/  | [Dmitrij D. Czarkoff](http://github.com/czarkoff) |
 | CentOS Stream 9  | `dnf install epel-release`, then `dnf install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
 | CentOS Stream 10 | `dnf install epel-release`, then `dnf install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
