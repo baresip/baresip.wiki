@@ -58,6 +58,8 @@ Not Supported: Cygwin,SymbianOS,Solaris
 - clang 16
 - clang 17
 - clang 18 (e.g. Ubuntu 24.04)
+- clang 19
+- clang 20
 - VS2019
 - VS2022
 
