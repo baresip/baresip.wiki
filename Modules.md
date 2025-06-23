@@ -79,7 +79,7 @@ More modules maintained by the community can be found here: https://github.com/b
 | swscale       | Video scaling using libswscale | |
 | syslog        | Syslog module | |
 | turn          | Obtaining Relay Addresses from STUN (TURN) module | |
-| uuid          | UUID generator and loader | https://github.com/maximilianfridrich |
+| uuid          | UUID generator and loader | @maximilianfridrich |
 | v4l2          | Video4Linux2 video source | |
 | vidbridge     | Video bridge module | |
 | vidinfo       | Video info overlay module | |
