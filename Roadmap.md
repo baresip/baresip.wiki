@@ -9,7 +9,7 @@ You are welcome to add entries, please add your name next to it [My name]
 
 ## Audio
 
-* aaudio: https://developer.android.com/ndk/guides/audio/aaudio/aaudio
+* ~~aaudio: https://developer.android.com/ndk/guides/audio/aaudio/aaudio~~
 * Start audio source only if SDP negotiation results in sending of audio
 * Optimization of audio TX thread for low latency and stability against underruns
 * mpa: drop usage of speex resampler, use core/auresamp instead [alfredh]
@@ -27,8 +27,6 @@ You are welcome to add entries, please add your name next to it [My name]
 * Add support for loss-tolerant RTP payload for ISO MPEG-1/2 Layer III Audio "MPA-ROBUST" (RFC 5219)
 https://tech.ebu.ch/docs/tech/tech3326.pdf
 https://www.rfc-editor.org/rfc/rfc5219.txt
-
-* Add support for SCTP in addition to UDP, TCP and TLS.
 
 
 ## Signaling
