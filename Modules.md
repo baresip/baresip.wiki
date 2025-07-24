@@ -35,7 +35,6 @@ More modules maintained by the community can be found here: https://github.com/b
 | directfb      | DirectFB video display module | Gary Metalle |
 | dshow         | Windows DirectShow video source | |
 | dtls_srtp     | DTLS-SRTP end-to-end encryption               | @alfredh |
-| ebuacip       | EBU ACIP (Audio Contribution over IP) Profile | Ola Palm, Jim Eld |
 | echo          | Echo server module | [sreimers](https://github.com/sreimers/) |
 | evdev         | Linux input driver | [cspiel1](https://github.com/cspiel1) |
 | fakevideo     | Fake video input/output driver | Gary Metalle |
