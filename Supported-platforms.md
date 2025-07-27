@@ -35,7 +35,7 @@ Not Supported: Cygwin,SymbianOS,Solaris
 
 ### Supported platforms:
 
-* Android (5.0 or later)
+* Android 8 (API level 26) or later
 * Apple MacOS 11 and later (Xcode 10 or later)
 * Apple iOS (10.0 or later)
 * Linux (kernel 4.0 or later, and glibc 2.28 or later)
@@ -44,11 +44,13 @@ Not Supported: Cygwin,SymbianOS,Solaris
 
 ### Supported compilers:
 
+- gcc 9.x
 - gcc 10.x (e.g. Debian 11)
 - gcc 11.x (e.g. Ubuntu 22.04)
 - gcc 12.x (e.g. Debian 12)
 - gcc 13.x (e.g. Ubuntu 24.04)
 - gcc 14.x
+- clang 9
 - clang 10 (e.g. Ubuntu 20.04)
 - clang 11 (e.g. Debian 11)
 - clang 12
@@ -60,7 +62,6 @@ Not Supported: Cygwin,SymbianOS,Solaris
 - clang 18 (e.g. Ubuntu 24.04)
 - clang 19
 - clang 20
-- VS2019
 - VS2022
 
 
@@ -69,12 +70,13 @@ Not Supported: Cygwin,SymbianOS,Solaris
 - OpenSSL version 1.0.1 (Not supported)
 - OpenSSL version 1.0.2 (Not supported)
 - OpenSSL version 1.1.0 (Not supported)
-- OpenSSL version 1.1.1
+- OpenSSL version 1.1.1 (Not supported)
 - OpenSSL version 3.0.x
 - OpenSSL version 3.1.x
 - OpenSSL version 3.2.x
 - OpenSSL version 3.3.x
 - OpenSSL version 3.4.x
+- OpenSSL version 3.5.x
 - LibreSSL version 2.x
 - LibreSSL version 3.x
 - BoringSSL is not supported
