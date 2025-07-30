@@ -38,7 +38,7 @@ Not Supported: Cygwin,SymbianOS,Solaris
 * Android 8 (API level 26) or later
 * Apple MacOS 11 and later (Xcode 10 or later)
 * Apple iOS (10.0 or later)
-* Linux (kernel 4.0 or later, and glibc 2.28 or later)
+* Linux (kernel 4.0 or later, and glibc 2.31 or later)
 * Windows 10 or better
 
 
