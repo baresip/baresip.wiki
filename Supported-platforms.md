@@ -11,7 +11,6 @@
 | CentOS Stream 10 | `dnf install epel-release`, then `dnf install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
 | Debian 11.0 (Bullseye)| https://packages.debian.org/bullseye/baresip    | Debian VoIP team |
 | Debian 12.0 (Bookworm)| https://packages.debian.org/bookworm/baresip    | Debian VoIP team |
-| Fedora 40        | `dnf install baresip`                        | [Robert Scheck](https://github.com/robert-scheck)  |
 | Fedora 41        | `dnf install baresip`                        | [Robert Scheck](https://github.com/robert-scheck)  |
 | Fedora 42        | `dnf install baresip`                        | [Robert Scheck](https://github.com/robert-scheck)  |
 | Fedora Rawhide   | `dnf install baresip`                        | [Robert Scheck](https://github.com/robert-scheck)  |
@@ -23,9 +22,11 @@
 | OpenWRT          |  https://github.com/openwrt/telephony        | Jiri Slachta |
 | RHEL 8           | `dnf install epel-release`, then `dnf install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
 | RHEL 9           | `dnf install epel-release`, then `dnf install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
+| RHEL 10           | `dnf install epel-release`, then `dnf install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
 | Raspberry Pi OS  |                                              | [Andrew Webster](https://github.com/webstean)     |
 | Rocky Linux 8    | `dnf install epel-release`, then `dnf install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
 | Rocky Linux 9    | `dnf install epel-release`, then `dnf install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
+| Rocky Linux 10    | `dnf install epel-release`, then `dnf install baresip`  | [Robert Scheck](https://github.com/robert-scheck)  |
 | Ubuntu 18.04 (Bionic) | https://packages.ubuntu.com/bionic/baresip |                  |
 | Ubuntu 20.04 (Focal)  | https://packages.ubuntu.com/focal/baresip  |                  |
 ----
