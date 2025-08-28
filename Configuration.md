@@ -408,22 +408,26 @@ default: not set
 ### `audio_jitter_buffer_ms`
 
 Defines min./max. audio buffer delay in milliseconds 
-default: 100-200
+
+default: `100-200`
 
 ### `audio_jitter_buffer_size`
 
 Defines max. buffer size in packages (pre-allocated)
-default: 50
+
+default: `50`
 
 ### `video_jitter_buffer_ms`
 
 Defines min./max buffer delay in milliseconds 
-default: 100-200
+
+default: `100-200`
 
 ### `video_jitter_buffer_size`
 
 Defines max. buffer size in packages (pre-allocated)
-default: 250
+
+default: `250`
 
 ### `audio_jitter_buffer_type` and `video_jitter_buffer_type`
 value: `off, fixed, adaptive`
