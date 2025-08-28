@@ -405,7 +405,27 @@ audio is set to a fixed value of `128 kbit/s`. The video gets the bandwidth
 
 default: not set
 
-### `jitter_buffer_type`
+### `audio_jitter_buffer_ms`
+
+Defines min./max. audio buffer delay in milliseconds 
+default: 100-200
+
+### `audio_jitter_buffer_size`
+
+Defines max. buffer size in packages (pre-allocated)
+default: 50
+
+### `video_jitter_buffer_ms`
+
+Defines min./max buffer delay in milliseconds 
+default: 100-200
+
+### `video_jitter_buffer_size`
+
+Defines max. buffer size in packages (pre-allocated)
+default: 250
+
+### `audio_jitter_buffer_type` and `video_jitter_buffer_type`
 value: `off, fixed, adaptive`
 
 The jitter buffer does packet reordering and thus have to be large enough to
@@ -420,45 +440,6 @@ Select the type of jitter buffer used for incoming RTP audio.
 Note: See also settings `audio_buffer_mode`!
 
 default: `fixed`
-
-### `jitter_buffer_delay`
-value: `<min>-<max>` in number of packets
-
-The size of the jitter buffer. If a `fixed` jitter buffer type is used then
-most of the time there will be `min` or `min + 1` packets in the jitter buffer.
-After a packet is put into the jitter buffer immediately one packet is taken
-out of it and decoded. Re-ordering can be done only if enough packets are in
-the buffer. So `min` has to be big enough.
-
-If the adaptive jitter buffer is used, then the `min` value can be `1` to have
-a low latency. If the incoming RTP packets have a high jitter, then the number
-of packets will be increased up to `max`.
-
-Note: After the jitter buffer packets are decoded they are put into an audio
-buffer. If the fixed jitter buffer is used or none, then this audio buffer
-should be chosen big enough to compensate the network jitter. If the adaptive
-jitter buffer is used, the audio buffer can be chosen minimal for a low audio
-latency.
-
-default: `5-10`
-
-### `jitter_buffer_wish`
-value: integer for the number of packets
-
-The optional wish size of the jitter buffer is used in the adaptive jitter
-buffer mode.
-It waits at the start of the RTP stream until the specified number of packets
-had been collected before the first packet is provided to the audio decoder.
-
-This value should be in the range of the `jitter_buffer_delay`. This setting
-can be specified if the network or the incoming RTP stream is expect to have
-a high jitter. In this case buffer underruns at the beginning can be avoided
-by an adequate value for this setting.
-
-A value of zero means that `jitter_buffer_delay min` is used also for the wish
-size.
-
-default: 0
 
 ### `rtp_stats`
 values: `yes, no`
