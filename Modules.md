@@ -87,7 +87,7 @@ More modules maintained by the community can be found here: https://github.com/b
 | vumeter       | Display audio levels in console | |
 | wasapi        | Windows Audio Session API (WASAPI) | [sreimers](https://github.com/sreimers)
 | webrtc_aec    | Acoustic Echo Cancellation (AEC) using WebRTC SDK | alfredh |
-| webrtc_aecm   | Acoustic Echo Cancellation (AEC) Mobile Mode using WebRTC SDK | [juha-h](https://github.com/juha-h) |
+| webrtc_aecm   | Acoustic Echo Cancellation (AEC) Mobile Mode using WebRTC SDK | |
 | wincons       | Console input driver for Windows | |
 | winwave       | Audio driver for Windows | |
 | x11           | X11 video output driver | |
