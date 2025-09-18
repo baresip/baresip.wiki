@@ -435,13 +435,13 @@ value: `off, fixed, adaptive`
 The jitter buffer does packet reordering and thus have to be large enough to
 put RTP packets into correct order.
 
-Select the type of jitter buffer used for incoming RTP audio.
+Select the type of jitter buffer used for incoming RTP audio or video.
 - `off`: No jitter buffer is used.
 - `fixed`: The jitter buffer has fixed size.
 - `adaptive`: The jitter buffer has a dynamic size which depends on the
    frequency of too late packets.
 
-Note: See also settings `audio_buffer_mode`!
+Note: See also setting `audio_buffer_mode`!
 
 default: `fixed`
 
