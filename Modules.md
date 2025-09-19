@@ -53,7 +53,6 @@ More modules maintained by the community can be found here: https://github.com/b
 | menu          | Interactive menu | |
 | mixausrc      | Audio source mixer | [cspiel1](https://github.com/cspiel1) |
 | [mixminus](https://github.com/baresip/baresip/wiki/Conference-Call)      | Mixes N-1 audio streams for conferencing | [sreimers](https://github.com/sreimers/) |
-| mpa           | MPA Speech and Audio Codec | |
 | mqtt          | MQTT (Message Queue Telemetry Transport) module | |
 | multicast     | Multicast RTP streaming | [cHuberCoffee](https://github.com/cHuberCoffee) |
 | mwi           | Message Waiting Indication | Juha |
@@ -87,7 +86,6 @@ More modules maintained by the community can be found here: https://github.com/b
 | vumeter       | Display audio levels in console | |
 | wasapi        | Windows Audio Session API (WASAPI) | [sreimers](https://github.com/sreimers)
 | webrtc_aec    | Acoustic Echo Cancellation (AEC) using WebRTC SDK | alfredh |
-| webrtc_aecm   | Acoustic Echo Cancellation (AEC) Mobile Mode using WebRTC SDK | |
 | wincons       | Console input driver for Windows | |
 | winwave       | Audio driver for Windows | |
 | x11           | X11 video output driver | |
