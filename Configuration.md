@@ -123,6 +123,13 @@ default: `0xa0`=`160`
 - MBZ:  
  bit 0 - zero
 
+### `cuser_random`
+values: `yes, no`
+
+If `yes` adds a random suffix to the contact user for each UA. Per default (`cuser_random=no`) there is no contact user suffix as long if it is unique in the current runtime. Note: There are some SIP registrars that do not accept a SIP REGISTER with a contact user suffix. In such a case `cuser_random` must not be `yes` and the account user has to be set unique over all accounts to prevent that a suffix is added.
+
+default: `no`
+
 ## Call
 ### `call_local_timeout`
 values in seconds.
