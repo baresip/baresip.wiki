@@ -5,7 +5,7 @@ Guidelines for reporting issues.
 Defects should be reported to the github Issues tracker.
 Important information to include:
 
-- Version information (like `make bareinfo`)
+- Version information
 - A good description of the defect
 - Logs
 - Config `~/.baresip/config`, `~/.baresip/accounts` (remove sensitive content, like passwords)
