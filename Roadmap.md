@@ -9,10 +9,8 @@ You are welcome to add entries, please add your name next to it [My name]
 
 ## Audio
 
-* ~~Deprecate mpa module (alfredh)~~
 * Start audio source only if SDP negotiation results in sending of audio
 * Optimization of audio TX thread for low latency and stability against underruns
-* ~~webrtc_aec: deprecate webrtc_aec or webrtc_aecm (alfredh and Juha)~~
 * telephone-events and multiple clockrates (https://github.com/baresip/baresip/issues/2062)
 * Make it possible to dynamically turn sndfile filter on/off
 * amr: add support for `mode-set` parameter
@@ -54,4 +52,4 @@ https://www.rfc-editor.org/rfc/rfc5219.txt
 ## Misc
 
 * gtk: Add Wayland backend
-* ci: Get rid of Chocolatey for installing OpenSSL, use alternative like source or Conan
+* ci: Get rid of Chocolatey for installing OpenSSL, use alternative like source or Conan or image pre-installed
