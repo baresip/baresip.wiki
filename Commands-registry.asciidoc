@@ -29,6 +29,7 @@ are prefixed with slash `/`. Short commands are single ASCII characters.
 /memstat                     Memory status
 /message                     Message current contact
 /modules                     Module debug
+/mute                        Mute microphone
 /netstat                     Network debug
 /options                     Options
 /play                        Play audio file
