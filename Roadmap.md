@@ -14,15 +14,12 @@ You are welcome to add entries, please add your name next to it [My name]
 * telephone-events and multiple clockrates (https://github.com/baresip/baresip/issues/2062)
 * Make it possible to dynamically turn sndfile filter on/off
 * amr: add support for `mode-set` parameter
+* Deprecate G.726 audio codec
 
 
 ## Media transport
 
 * Improve packetloss handling for video and/or add support for FEC/retransmission (RFC 4588)
-
-* Add support for loss-tolerant RTP payload for ISO MPEG-1/2 Layer III Audio "MPA-ROBUST" (RFC 5219)
-https://tech.ebu.ch/docs/tech/tech3326.pdf
-https://www.rfc-editor.org/rfc/rfc5219.txt
 
 
 ## Signaling
