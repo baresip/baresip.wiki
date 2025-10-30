@@ -49,9 +49,10 @@ More modules maintained by the community can be found here: https://github.com/b
 | httpreq       | HTTP request client connection | [cspiel1](https://github.com/cspiel1) |
 | ice           | ICE protocol for NAT Traversal | @alfredh |
 | jack          | JACK Audio Connection Kit audio-driver | [srperens](https://github.com/srperens) |
-| l16           | L16 audio codec | |
-| menu          | Interactive menu | |
-| mixausrc      | Audio source mixer | [cspiel1](https://github.com/cspiel1) |
+| l16           | L16 audio codec                        |                                         |
+| libg722       | G.722 audio codec using libg722        | fosple                                  |
+| menu          | Interactive menu                       |                                         |
+| mixausrc      | Audio source mixer                     | [cspiel1](https://github.com/cspiel1)   |
 | [mixminus](https://github.com/baresip/baresip/wiki/Conference-Call)      | Mixes N-1 audio streams for conferencing | [sreimers](https://github.com/sreimers/) |
 | mqtt          | MQTT (Message Queue Telemetry Transport) module | |
 | multicast     | Multicast RTP streaming | [cHuberCoffee](https://github.com/cHuberCoffee) |
