@@ -46,11 +46,12 @@ Not Supported: Cygwin,SymbianOS,Solaris
 ### Supported compilers:
 
 - gcc 9.x
-- gcc 10.x (e.g. Debian 11)
+- gcc 10.x
 - gcc 11.x (e.g. Ubuntu 22.04)
 - gcc 12.x (e.g. Debian 12)
 - gcc 13.x (e.g. Ubuntu 24.04)
-- gcc 14.x
+- gcc 14.x (e.g. Debian 13)
+- gcc 15.x
 - clang 9
 - clang 10 (e.g. Ubuntu 20.04)
 - clang 11 (e.g. Debian 11)
@@ -61,7 +62,7 @@ Not Supported: Cygwin,SymbianOS,Solaris
 - clang 16
 - clang 17
 - clang 18 (e.g. Ubuntu 24.04)
-- clang 19
+- clang 19 (e.g. Debian 13)
 - clang 20
 - VS2022
 
