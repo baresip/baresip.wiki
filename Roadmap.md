@@ -1,20 +1,19 @@
 Wishlist and roadmap for Baresip in random order.
 You are welcome to add entries, please add your name next to it [My name]
 
-## Video
-
-* vidmix: add a video mixing module based on rem/vidmix (@sreimers)
-* avcodec: add support for Android mediacodec HW accelleration https://github.com/baresip/baresip/issues/2240
-
-
 ## Audio
 
+* Deprecate G.726 audio codec
 * Start audio source only if SDP negotiation results in sending of audio
 * Optimization of audio TX thread for low latency and stability against underruns
 * telephone-events and multiple clockrates (https://github.com/baresip/baresip/issues/2062)
 * Make it possible to dynamically turn sndfile filter on/off
-* amr: add support for `mode-set` parameter
-* Deprecate G.726 audio codec
+
+
+## Video
+
+* vidmix: add a video mixing module based on rem/vidmix (@sreimers)
+* avcodec: add support for Android mediacodec HW accelleration https://github.com/baresip/baresip/issues/2240
 
 
 ## Media transport
