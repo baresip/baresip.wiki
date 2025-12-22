@@ -87,7 +87,7 @@ default: udp,tcp,tls,ws,wss
 ### `filter_registrar`
 typical value: `tcp,tls`
 
-A comma separated list of transport protocols. For all transport protocols in this list, incoming requests of that transport protocol are verified to have originated from a registered server's IP address and all other incoming requests are not accepted. Further, no listening socket is opened for the connection-oriented transport protocols listed in `filter_registrar` (for UDP a listening socket is always required).
+A comma separated list of transport protocols. For all transport protocols in this list, incoming requests of that transport protocol are verified to have originated from a registered server's IP address and all other incoming requests are not accepted. Further, no listening socket is opened for the connection-oriented transport protocols listed in `filter_registrar`.
 
 default: not set
 
