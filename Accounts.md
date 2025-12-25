@@ -38,6 +38,7 @@ The top of the example tells:
 #    ;mwi=no
 #    ;outbound="sip:primary.example.com;transport=tcp"
 #    ;outbound2=sip:secondary.example.com
+#    ;check_origin={yes,no}
 #    ;ptime={10,20,30,40,...}
 #    ;regint=3600
 #    ;fbregint=120
@@ -259,6 +260,15 @@ for both outbound proxies. The SIP UAS is able to match both registrations to
 the single User-Agent if both registrations reach the UAS.
 
 default: not set
+
+## `check_origin`
+- values: `yes, no`
+
+If `yes` and if `filter_registrar` configuration setting is active for the transport of the 
+incoming out-of-dialog SIP request, check if source address of the SIP requests matches
+IP address where REGISTER requests are sent.
+
+default: yes
 
 ## `ptime`
 - value: int in `[ms]`
