@@ -7,7 +7,6 @@ You are welcome to add entries, please add your name next to it [My name]
 * Start audio source only if SDP negotiation results in sending of audio
 * Optimization of audio TX thread for low latency and stability against underruns
 * telephone-events and multiple clockrates (https://github.com/baresip/baresip/issues/2062)
-* ~~Make it possible to dynamically turn sndfile filter on/off [DONE]~~
 
 
 ## Video
