@@ -32,7 +32,6 @@ The top of the example tells:
 #    ;auth_pass=password
 #    ;call_transfer=no
 #    ;cert=cert.pem
-#    ;mediaaf={ipv4,ipv6,auto}
 #    ;mediaenc={srtp,srtp-mand,srtp-mandf,dtls_srtp,zrtp}
 #    ;medianat={stun,turn,ice}
 #    ;mwi=no
@@ -213,13 +212,6 @@ value: <pem-file>
 The SIP TLS client certificate+keyfile for the account.
 
 default: not set
-
-## `mediaaf`
-values: `ipv4,ipv6,auto`
-
-The preferred media address family of the account.
-
-default: `auto` which means same address family like the SIP registration, or `ipv4` for registrar-less accounts if `ipv4` is available.
 
 ## `mediaenc`
 values: `srtp,srtp-mand,srtp-mandf,dtls_srtp,zrtp`
