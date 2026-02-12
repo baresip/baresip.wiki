@@ -238,7 +238,7 @@ default: `yes`
 - value: `<sip-uri>`
 - typical value: `sip:primary.example.com;transport=tcp`
 
-SIP outbound proxy. If specified the SIP requests are sent to it instead of the registrar. Adds a `Route` header to the SIP REGISTER dialog. If also `sipnat=outbound` is set, then the User-Agent starts to send NAT keep alive packets to the outbound.
+SIP outbound proxy. If specified, then SIP requests will be sent there instead of to the registrar. Adds a `Route` header to the SIP REGISTER dialog. If also `sipnat=outbound` is set, then the User-Agent starts to send NAT keep alive packets to the outbound.
 
 default: not set
 ## `outbound2`
