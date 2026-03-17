@@ -73,7 +73,7 @@ address parameter `regint`.
 
 
 ## `transport`
-values: `udp,tcp,tls`
+values: `udp,tcp,tls,ws,wss`
 
 The transport protocol that should be used for SIP.
 
