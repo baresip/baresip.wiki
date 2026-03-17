@@ -15,7 +15,7 @@ The top of the example tells:
 # Displayname <sip:user:password@domain:port;uri-params>;addr-params
 #
 #  uri-params:
-#    ;transport={udp,tcp,tls}
+#    ;transport={udp,tcp,tls,ws,wss}
 #
 #  addr-params:
 #    ;100rel={yes,no,required}
