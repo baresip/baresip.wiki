@@ -99,14 +99,14 @@ The answer mode for incoming calls. See also `answerdelay` and `sip_autoanswer`!
             early media audio+video will be requested from the peer.
 - `early-audio`:  The user has to answer the call. The device is not ringing, instead early audio will be requested from the peer.
 - `early-video`:  The user has to answer the call. The device is ringing and early video will be requested from the peer.
-- `auto`:   The call is answered immediately. (For this mode `answerdelay` or `sip_autoanswer` have no influence.)
+- `auto`:   Implemented by module `menu`. The call is answered immediately. (For this mode `answerdelay` or `sip_autoanswer` have no influence.)
 
 default: `manual`
 
 ## `answerdelay`
 values: `0,100,200,...` in `[ms]`
 
-Except for mode `auto` it is possible to specify additionally an `answerdelay`. 
+This is implemented by module `menu`. Except for mode `auto` it is possible to specify additionally an `answerdelay`. 
 An incoming call will be answered after the specified delay. A value of zero
 disables the delayed answer. If specified, the user is still able to answer the
 call before the answer delay elapsed.
@@ -151,6 +151,7 @@ default: 101
 ## `sip_autoanswer`
 value: `yes, no`
 
+This is implemented by module `menu`.
 A `yes` turns the User-Agent into an "intercom device". More concretely an
 incoming SIP INVITE will be checked for a header that informs our User-Agent
 to automatically answer the incoming call immediately or after a specified
