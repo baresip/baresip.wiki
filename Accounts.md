@@ -211,7 +211,7 @@ default: `yes`
 ## `catchall`
 value: `yes, no`
 
-If the `catchall` flag is set the related account is used as fallback for incoming/outgoing SIP requests. First the user-ID of the SIP URI is tried to match the accounts user-ID. If there is no concrete match, then the first fallback account will be used. If there is no concrete match and no fallback account, then the incoming SIP request will be rejected with a SIP 404 "Not Found". The module `menu` has a command `dialdir` with an optional parameter `cuser=<user-id>`. This allows the application to choose a specific account for an outgoing call. If `cuser` is specified and no accounts user-ID matches, then the first `catchall` account will be used for the outgoing call.
+If the `catchall` flag is set the related account is used as fallback for incoming/outgoing SIP requests. First the user-ID of the SIP URI is tried to match the accounts user-ID. If there is no concrete match, then the first fallback account will be used. If there is no concrete match and no `catchall` account, then the incoming SIP request will be rejected with a SIP 404 "Not Found". The module `menu` has a command `dialdir` with an optional parameter `cuser=<user-id>`. This allows the application to choose a specific account for an outgoing call. If `cuser` is specified and no accounts user-ID matches, then the first `catchall` account will be used for the outgoing call.
 
 default: `no`
 
