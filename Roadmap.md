@@ -3,7 +3,7 @@ You are welcome to add entries, please add your name next to it [My name]
 
 ## Audio
 
-* Deprecate G.726 audio codec
+* ~~Deprecate G.726 audio codec~~
 * Start audio source only if SDP negotiation results in sending of audio
 * Optimization of audio TX thread for low latency and stability against underruns
 * telephone-events and multiple clockrates (https://github.com/baresip/baresip/issues/2062)
