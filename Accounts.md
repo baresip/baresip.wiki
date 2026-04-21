@@ -164,6 +164,18 @@ setting address parameter `sip_autoanswer_beep=no`.
 
 Note: If `answermode=auto` then this setting is ignored.
 
+Supported SIP headers:
+```
+# RFC-5373
+Answer-Mode: Auto
+Priv-Answer-Mode: Auto
+# polycom (HDA50), avaya, grandstream, snom, gigaset, yealink
+Call-Info: <notused>;answer-after=s
+Call-Info: <notused>;info=alert-autoanswer
+Call-Info: <notused>;info=alert-autoanswer;delay=s
+Alert-Info: ... (like Call-Info)
+```
+
 default: `no`
 
 ## `sip_autoanswer_beep`
