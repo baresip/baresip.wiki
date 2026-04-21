@@ -13,6 +13,7 @@ You are welcome to add entries, please add your name next to it [My name]
 
 * vidmix: add a video mixing module based on rem/vidmix (@sreimers)
 * avcodec: add support for Android mediacodec HW accelleration https://github.com/baresip/baresip/issues/2240
+* Deprecate directfb module
 
 
 ## Media transport
@@ -23,10 +24,6 @@ You are welcome to add entries, please add your name next to it [My name]
 ## Signaling
 
 * Add support for WebSocket outbound URI ws[s]://www.example.com:[port][/path]
-
-* Private Extensions to the Session Initiation Protocol (SIP) for
-  Asserted Identity within Trusted Networks
-  https://tools.ietf.org/html/rfc3325
 
 * Add support for Session Timers (RFC 4028)
 
@@ -48,3 +45,4 @@ You are welcome to add entries, please add your name next to it [My name]
 
 * gtk: Add Wayland backend
 * ci: Get rid of Chocolatey for installing OpenSSL, use alternative like source or Conan or image pre-installed
+* Increment minimum OpenSSL version to 3.0.0
