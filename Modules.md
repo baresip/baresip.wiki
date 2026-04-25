@@ -35,14 +35,13 @@ More modules maintained by the community can be found here: https://github.com/b
 | directfb      | DirectFB video display module | Gary Metalle |
 | dshow         | Windows DirectShow video source | |
 | dtls_srtp     | DTLS-SRTP end-to-end encryption               | @alfredh |
-| echo          | Echo server module | [sreimers](https://github.com/sreimers/) |
-| evdev         | Linux input driver | [cspiel1](https://github.com/cspiel1) |
+| echo          | Echo server module             | [sreimers](https://github.com/sreimers/) |
+| evdev         | Linux input driver             | [cspiel1](https://github.com/cspiel1) |
 | fakevideo     | Fake video input/output driver | Gary Metalle |
-| g711          | G.711 audio codec          | @alfredh     |
-| g722          | G.722 audio codec          |              |
-| g7221         | G.722.1 audio codec        |              |
-| g726          | G.726 audio codec          | (Deprecated) |
-| gst           | Gstreamer 1.0 audio source | [RobertMi21](https://github.com/RobertMi21) |
+| g711          | G.711 audio codec              | @alfredh     |
+| g722          | G.722 audio codec              |              |
+| g7221         | G.722.1 audio codec            |              |
+| gst           | Gstreamer 1.0 audio source     | [RobertMi21](https://github.com/RobertMi21) |
 | gtk           | GTK+ 3 menu-based UI | [mbattista](https://github.com/mbattista) |
 | gzrtp         | ZRTP module using GNU ZRTP C++ library | |
 | httpd         | HTTP webserver UI-module | |
