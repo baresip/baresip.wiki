@@ -3,7 +3,6 @@ You are welcome to add entries, please add your name next to it [My name]
 
 ## Audio
 
-* ~~Deprecate G.726 audio codec~~
 * Start audio source only if SDP negotiation results in sending of audio
 * Optimization of audio TX thread for low latency and stability against underruns
 * telephone-events and multiple clockrates (https://github.com/baresip/baresip/issues/2062)
@@ -13,7 +12,7 @@ You are welcome to add entries, please add your name next to it [My name]
 
 * vidmix: add a video mixing module based on rem/vidmix (@sreimers)
 * avcodec: add support for Android mediacodec HW accelleration https://github.com/baresip/baresip/issues/2240
-* Deprecate directfb module
+* Deprecate directfb module [alfredh]
 
 
 ## Media transport
@@ -33,7 +32,7 @@ You are welcome to add entries, please add your name next to it [My name]
 * Add support for SIP forking (fixes for 100rel if a SIP call is forked by a SIP proxy)
   https://github.com/baresip/baresip/issues/2114#issuecomment-1247672363
 
-* Feature-Request: Show Cancel reason in menu #3363
+* ~~Feature-Request: Show Cancel reason in menu #3363~~
 
 
 ## CLI
@@ -44,5 +43,5 @@ You are welcome to add entries, please add your name next to it [My name]
 ## Misc
 
 * gtk: Add Wayland backend
-* ci: Get rid of Chocolatey for installing OpenSSL, use alternative like source or Conan or image pre-installed
-* Increment minimum OpenSSL version to 3.0.0
+* ci: Get rid of Chocolatey for installing OpenSSL, use alternative like source or Conan or image pre-installed [alfredh]
+* Increment minimum OpenSSL version to 3.0.0 [alfredh]
