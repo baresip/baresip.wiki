@@ -141,6 +141,7 @@ If you have used Baresip with a specific endpoint, please add your results to th
 | Safari   | 16.5          | OK    | Opus           | H264    | DTLS-SRTP AES_CM_128_HMAC_SHA1_80 | v3.3.0 |
 | Safari   | 17.0          | OK    | Opus           | H264    | DTLS-SRTP AES_CM_128_HMAC_SHA1_80 | v3.5.0 |
 | Safari   | 18.6          | OK    | Opus           | H264,H265 | DTLS-SRTP AES_CM_128_HMAC_SHA1_80 | v4.2.0 |
+| Safari   | 26.4          | OK    | Opus           | VP8       | DTLS-SRTP AES_CM_128_HMAC_SHA1_80 | v4.8.0 |
 
 
 ----
