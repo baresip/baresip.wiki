@@ -5,7 +5,7 @@ You are welcome to add entries, please add your name next to it [My name]
 
 * Start audio source only if SDP negotiation results in sending of audio
 * Optimization of audio TX thread for low latency and stability against underruns
-* telephone-events and multiple clockrates (https://github.com/baresip/baresip/issues/2062)
+* telephone-events and multiple clockrates (https://github.com/baresip/baresip/issues/2062) [RFC 7160]
 
 
 ## Video
@@ -31,8 +31,6 @@ You are welcome to add entries, please add your name next to it [My name]
 
 * Add support for SIP forking (fixes for 100rel if a SIP call is forked by a SIP proxy)
   https://github.com/baresip/baresip/issues/2114#issuecomment-1247672363
-
-* ~~Feature-Request: Show Cancel reason in menu #3363~~
 
 
 ## CLI
