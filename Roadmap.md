@@ -12,7 +12,7 @@ You are welcome to add entries, please add your name next to it [My name]
 
 * vidmix: add a video mixing module based on rem/vidmix (@sreimers)
 * avcodec: add support for Android mediacodec HW accelleration https://github.com/baresip/baresip/issues/2240
-* Deprecate directfb module [alfredh]
+* ~Deprecate directfb module [alfredh]~
 
 
 ## Media transport
