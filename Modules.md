@@ -32,7 +32,6 @@ More modules maintained by the community can be found here: https://github.com/b
 | ctrl_dbus     | Communication channel to control and monitor Baresip via DBUS | [cspiel1](https://github.com/cspiel1) |
 | ctrl_tcp      | TCP control interface using JSON payload | [jmillan](https://github.com/jmillan/)|
 | debug_cmd     | Debug commands | |
-| directfb      | DirectFB video display module | Gary Metalle |
 | dshow         | Windows DirectShow video source | |
 | dtls_srtp     | DTLS-SRTP end-to-end encryption               | @alfredh |
 | echo          | Echo server module             | [sreimers](https://github.com/sreimers/) |
