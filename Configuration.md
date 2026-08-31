@@ -293,28 +293,6 @@ Note: See also settings `jitter_buffer_type` and `jitter_buffer_delay`!
 
 default: 20-160		# ms
 
-
-### `audio_buffer_mode`
-value: `fixed, adaptive`
-
-This settings configures the mode of the RX audio buffer. This audio buffer
-compensates the network jitter. The two modes are:
-- `fixed`: The audio buffer has fixed size. The minimum value has to be chosen
-   large enough to compensate expected network jitter.
-- `adaptive`: The audio buffer has a dynamic size which depends on the computed
-   network jitter.
-
-default: fixed
-
-### `audio_silence`
-values: float in [dB]
-
-The audio level for silence as negative `dB` value. The adaptive audio buffer only does its latency adjustment during periods of silence. This avoids unwanted audio artifacts. Set this value to `0.0` in order to disable the silence detection.
-
-Note: If this value is chosen lower than the remote microphone noise floor, than the latency can't be adjusted according to the network jitter in adaptive mode.
-
-default: -35.0
-
 ### `audio_telev_pt`
 values: int
 
@@ -454,8 +432,6 @@ Select the type of jitter buffer used for incoming RTP audio or video.
 - `fixed`: The jitter buffer has fixed size.
 - `adaptive`: The jitter buffer has a dynamic size which depends on the
    frequency of too late packets.
-
-Note: See also setting `audio_buffer_mode`!
 
 default: `fixed`
 
