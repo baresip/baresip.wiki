@@ -39,5 +39,5 @@ You are welcome to add entries, please add your name next to it [My name]
 ## Misc
 
 * gtk: Add Wayland backend
-* ci: Get rid of Chocolatey for installing OpenSSL, use alternative like source or Conan or image pre-installed [alfredh]
+* ~~ci: Get rid of Chocolatey for installing OpenSSL, use alternative like source or Conan or image pre-installed [alfredh]~~
 * Increment minimum OpenSSL version to 3.0.0 [alfredh]
