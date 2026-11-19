@@ -4,7 +4,7 @@ You are welcome to add entries, please add your name next to it [My name]
 ## Audio
 
 * Optimization of audio TX thread for low latency and stability against underruns
-* telephone-events and multiple clockrates (https://github.com/baresip/baresip/issues/2062) [RFC 7160]
+* ~telephone-events and multiple clockrates (https://github.com/baresip/baresip/issues/2062) [RFC 7160]~
 * Deprecation of Android opensles audio module, use aaudio module instead [alfredh]
 
 ## Video
